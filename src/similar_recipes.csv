@@ -1,0 +1,1259 @@
+title,rating,url,ingredients,meal_type
+"""Fried"" Chicken",3.75,https://www.epicurious.com/recipes/food/views/-fried-chicken-51238060,chicken,other
+Peanut Butter-Banana Muffins,3.75,https://www.epicurious.com/recipes/food/views/peanut-butter-banana-muffins-5456,banana|bread,breakfast
+Collard-and-Prosciutto Chicken Roulades Over Watercress Salad,5.0,https://www.epicurious.com/recipes/food/views/collard-and-prosciutto-chicken-roulades-over-watercress-salad,chicken,dinner
+Nut Butter,3.75,https://www.epicurious.com/recipes/food/views/nut-butter,almond,other
+Bacon Crackers,0.0,https://www.epicurious.com/recipes/food/views/bacon-crackers-classic-herbed-and-brown-sugar,bacon,other
+Roast Chicken With Sorghum and Squash,0.0,https://www.epicurious.com/recipes/food/views/roast-chicken-legs-with-sorghum-and-squash,chicken,dinner
+Chickpea Salad Sandwich With Creamy Carrot-Radish Slaw,3.75,https://www.epicurious.com/recipes/food/views/chickpea-salad-sandwich-with-creamy-carrot-radish-slaw,avocado|carrot,other
+Blueberry Streusel Cake,3.75,https://www.epicurious.com/recipes/food/views/blueberry-streusel-cake-354217,butter,lunch
+Roasted Root Vegetables,4.375,https://www.epicurious.com/recipes/food/views/roasted-root-vegetables,garlic|onion|potato,other
+Molten Peanut Butter and Chocolate Fondant Cakes,2.5,https://www.epicurious.com/recipes/food/views/molten-peanut-butter-and-chocolate-fondant-cakes-56390085,chocolate,other
+Baked Beans with Slab Bacon and Breadcrumbs,4.375,https://www.epicurious.com/recipes/food/views/baked-beans-with-slab-bacon-and-breadcrumbs-51264630,bacon,dinner
+Potato Gratin with Goat Cheese,0.0,https://www.epicurious.com/recipes/food/views/potato-gratin-with-goat-cheese-51259670,potato,other
+Calabrian Chile Butter,0.0,https://www.epicurious.com/recipes/food/views/calabrian-chile-butter,butter|chile pepper|garlic,other
+"""Seder Plate"" Salad",0.0,https://www.epicurious.com/recipes/food/views/seder-plate-salad,apple|egg,other
+Eggnog,2.5,https://www.epicurious.com/recipes/food/views/ba-syn-eggnog,egg|vanilla|milk,other
+Three-Chile Harissa,0.0,https://www.epicurious.com/recipes/food/views/three-chile-harissa,chile pepper|garlic,other
+The BA Patty Melt,4.375,https://www.epicurious.com/recipes/food/views/the-ba-patty-melt-51252650,beef,lunch
+Polenta With Mushrooms,0.0,https://www.epicurious.com/recipes/food/views/polenta-with-mushrooms,mushroom,dinner
+Breakfast Bowl With Quinoa and Berries,5.0,https://www.epicurious.com/recipes/food/views/breakfast-bowl-with-quinoa-and-berries,almond,breakfast
+Our Favorite Key Lime Pie,3.75,https://www.epicurious.com/recipes/food/views/our-favorite-key-lime-pie-56389684,lime,other
+Ghostly Chocolate-Nut Bark,5.0,https://www.epicurious.com/recipes/food/views/ghostly-chocolate-nut-bark-51254500,almond|chocolate,other
+Charred Broccoli Salad with Eggplant Purée,4.375,https://www.epicurious.com/recipes/food/views/charred-broccoli-salad-with-eggplant-puree,broccoli|chile pepper|eggplant,other
+"Corn Salad With Hazelnuts, Pecorino, and Mint",5.0,https://www.epicurious.com/recipes/food/views/corn-salad-with-hazelnuts-pecorino-and-mint,cheese|corn,lunch
+Stovetop Butterscotch Apples and Cranberries,0.0,https://www.epicurious.com/recipes/food/views/stovetop-butterscotch-apples-and-cranberries,apple,other
+Chicken and Artichoke Fricassée with Morel Mushrooms,4.375,https://www.epicurious.com/recipes/food/views/chicken-and-artichoke-fricassee-with-morel-mushrooms-237905,chicken|garlic|mushroom|milk,dinner
+Kamikaze,0.0,https://www.epicurious.com/recipes/food/views/kamikaze-vodka-cocktail,vodka,other
+Roasted Red Pepper Almond Dip,0.0,https://www.epicurious.com/recipes/food/views/roasted-red-pepper-almond-dip-56389881,almond,other
+"Fried Eggplant, Tomato, and Cucumber Salad",4.375,https://www.epicurious.com/recipes/food/views/fried-eggplant-tomato-and-cucumber-salad-51242130,cucumber|eggplant|tomato,lunch
+Dry-Rubbed Flank Steak with Grilled Corn Salsa,5.0,https://www.epicurious.com/recipes/food/views/dry-rubbed-flank-steak-with-grilled-corn-salsa-56389977,corn,other
+"Minty, Boozy Chicken",5.0,https://www.epicurious.com/recipes/food/views/minty-boozy-chicken,chicken,dinner
+Haricots Verts With Poached Eggs And Tarragon Vinaigrette,5.0,https://www.epicurious.com/recipes/food/views/haricots-verts-with-poached-eggs-and-tarragon-vinaigrette-51238690,egg,breakfast
+Giant Chocolate Candy Bar With Peanuts and Nougat,5.0,https://www.epicurious.com/recipes/food/views/giant-chocolate-candy-bar-with-peanuts-and-nougat,chocolate,other
+Shredded Root Vegetable Pancakes,0.0,https://www.epicurious.com/recipes/food/views/shredded-root-vegetable-pancakes,potato,other
+Hamburger Soup,5.0,https://www.epicurious.com/recipes/food/views/hamburger-soup,carrot|potato|tomato,lunch
+"Squid Ink Pasta with Shrimp, Nduja, and Tomato",5.0,https://www.epicurious.com/recipes/food/views/squid-ink-pasta-with-shrimp-nduja-and-tomato-51263900,pasta|shrimp|tomato,lunch
+"Red Wine-Braised Short Rib Stew with Potatoes, Carrots, and Mushrooms",4.375,https://www.epicurious.com/recipes/food/views/red-wine-braised-short-rib-stew-with-potatoes-carrots-and-mushrooms,carrot|mushroom|potato,dinner
+Moscow Mule,4.375,https://www.epicurious.com/recipes/food/views/ba-syn-moscow-mule,ginger|lime|vodka,other
+Roasted Garlic-Herb Sauce,4.375,https://www.epicurious.com/recipes/food/views/roasted-garlic-herb-sauce,basil|garlic,other
+"Apple, Pear, and Cranberry Coffee Cake",0.0,https://www.epicurious.com/recipes/food/views/apple-pear-and-cranberry-coffee-cake-51257400,apple,other
+Lentil Croquettes with Watercress and Kefir,0.0,https://www.epicurious.com/recipes/food/views/lentil-croquettes-with-watercress-and-kefir-56389365,yogurt,lunch
+Deep-Fried Turkey with Herbs,3.75,https://www.epicurious.com/recipes/food/views/deep-fried-turkey-with-herbs-51197830,turkey,dinner
+Chimichurri Sauce,4.375,https://www.epicurious.com/recipes/food/views/ba-syn-chimichurri-sauce-2,lemon,other
+Our Favorite Texas Beef Chili,5.0,https://www.epicurious.com/recipes/food/views/our-favorite-texas-beef-chili-51249010,beef|chile pepper,dinner
+Sweet Potato Macaroni and Cheese,3.75,https://www.epicurious.com/recipes/food/views/sweet-potato-macaroni-and-cheese,cheese,other
+Coffee Coffee Coffee Cake,3.125,https://www.epicurious.com/recipes/food/views/coffee-coffee-coffee-cake-56389466,chocolate,other
+Pull-Apart Bread With Pumpkin and Spinach,4.375,https://www.epicurious.com/recipes/food/views/pull-apart-bread-with-pumpkin-and-spinach,bread|cheese|spinach,other
+Tuscan Almond Cookies (Ricciarelli),0.0,https://www.epicurious.com/recipes/food/views/tuscan-almond-cookies-ricciarelli,almond|lemon,other
+Classic Tomato Toast with Mayonnaise and Chives,5.0,https://www.epicurious.com/recipes/food/views/classic-tomato-toast-with-mayonnaise-and-chives-56389808,tomato,other
+Belly Acres' Better Burger,0.0,https://www.epicurious.com/recipes/food/views/belly-acres-better-burger,ginger|mushroom,other
+Roast Lobster with Pink Butter Sauce (Langouste Rôtie au Beurre Rose Hostelleries Saint-Roch),0.0,https://www.epicurious.com/recipes/food/views/roast-lobster-with-pink-butter-sauce,butter,other
+Homemade Cultured Butter,5.0,https://www.epicurious.com/recipes/food/views/homemade-cultured-butter,butter|milk,other
+Honey-Turmeric Pork with Beet and Carrot Salad,5.0,https://www.epicurious.com/recipes/food/views/honey-turmeric-pork-with-beet-and-carrot-salad-56389766,carrot|yogurt,other
+Beef Bone Broth,4.375,https://www.epicurious.com/recipes/food/views/beef-bone-broth-51260700,beef|carrot|garlic|onion,other
+Green Bean Niçoise Salad,4.375,https://www.epicurious.com/recipes/food/views/green-bean-nicoise-salad,egg|potato,other
+Raw Nut Butter,0.0,https://www.epicurious.com/recipes/food/views/raw-nut-butter,almond|chocolate,other
+Classic Pesto,4.375,https://www.epicurious.com/recipes/food/views/classic-pesto-109802,basil,other
+Cherry Tomatoes Stuffed With Avocado,5.0,https://www.epicurious.com/recipes/food/views/cherry-tomatoes-stuffed-with-avocado,avocado|tomato,other
+Garlic Mashed Potatoes,4.375,https://www.epicurious.com/recipes/food/views/ba-syn-garlic-mashed-potatoes,garlic|onion|potato|milk,other
+Ginger Lime Cordial,0.0,https://www.epicurious.com/recipes/food/views/ginger-lime-cordial-51242610,ginger,other
+Yellow Rice,4.375,https://www.epicurious.com/recipes/food/views/yellow-rice-232707,ginger|rice,other
+The Sicilian Slush,4.375,https://www.epicurious.com/recipes/food/views/the-sicilian-slush,gin,other
+Shishito Pepper Potato Hash with Fried Eggs,5.0,https://www.epicurious.com/recipes/food/views/shishito-pepper-potato-hash-with-fried-eggs-51252300,egg|pepper|potato,breakfast
+Eggnog Ice Cream,5.0,https://www.epicurious.com/recipes/food/views/eggnog-ice-cream-claudia-fleming,egg|milk,other
+"Smoky Pumpkin, Spelt, Pomegranate, and Feta Salad",5.0,https://www.epicurious.com/recipes/food/views/smoky-pumpkin-spelt-pomegranate-and-feta-salad,onion,dinner
+Chocolate Plum Cake,4.375,https://www.epicurious.com/recipes/food/views/chocolate-plum-cake56390135,chocolate,other
+Diner-Style Western Omelet,5.0,https://www.epicurious.com/recipes/food/views/diner-style-western-omelet,cheese|egg|onion,breakfast
+French 75,3.75,https://www.epicurious.com/recipes/food/views/french-75-champagne-cocktail,gin,other
+Peach Parfait With Salted Graham Cracker Crumble,3.75,https://www.epicurious.com/recipes/food/views/peach-parfait-with-salted-graham-cracker-crumble,milk,other
+Charred Romaine with Tomatillo Dressing,5.0,https://www.epicurious.com/recipes/food/views/charred-romaine-with-tomatillo-dressing-51248020,avocado|lettuce,other
+Pistachio Cake,4.375,https://www.epicurious.com/recipes/food/views/pistachio-cake-recipe,egg|milk,other
+Smoked Pork in Pastry,0.0,https://www.epicurious.com/recipes/food/views/smoked-pork-in-pastry,egg|spinach,other
+"Chicken Cacciatore with Harissa, Bacon, and Rosemary",5.0,https://www.epicurious.com/recipes/food/views/chicken-cacciatore-with-harissa-bacon-and-rosemary-56390037,chicken|pasta|tomato,dinner
+Cold Soba Noodles with Miso and Smoked Tofu,3.75,https://www.epicurious.com/recipes/food/views/cold-soba-noodles-with-miso-and-smoked-tofu-56389798,pasta,dinner
+Salmon With Potato Salad and Horseradish Yogurt,4.375,https://www.epicurious.com/recipes/food/views/ba-syn-salmon-with-potato-salad-and-horseradish-yogurt,fish|potato|salmon|yogurt,dinner
+BA's Best Carrot Cake,5.0,https://www.epicurious.com/recipes/food/views/best-carrot-cake,carrot,other
+Salted Brown Butter Cookies,5.0,https://www.epicurious.com/recipes/food/views/salted-brown-butter-cookies,butter,other
+Yogurt-Peach Semifreddo,3.75,https://www.epicurious.com/recipes/food/views/yogurt-peach-semifreddo-56389739,yogurt,other
+Seeded Whole Grain Soda Bread,5.0,https://www.epicurious.com/recipes/food/views/ba-syn-seeded-whole-grain-soda-bread,bread,other
+Green Chile Charmoula,0.0,https://www.epicurious.com/recipes/food/views/green-chile-charmoula,basil|chile pepper,other
+Salsa Verde,4.375,https://www.epicurious.com/recipes/food/views/salsa-verde,lemon|onion,other
+Garlic and Herb Spatchcock Grilled Chicken,4.375,https://www.epicurious.com/recipes/food/views/garlic-and-herb-spatchcock-grilled-chicken-56389623,chicken|garlic,other
+Strozzapreti Carbonara With Radishes,0.0,https://www.epicurious.com/recipes/food/views/strozzapreti-carbonara-with-radishes,bacon|pasta,dinner
+Easy Slow-Cooker Pot Roast,3.125,https://www.epicurious.com/recipes/food/views/easy-slow-cooker-beef-pot-roast,beef|carrot|potato,dinner
+Avocado Cream,4.375,https://www.epicurious.com/recipes/food/views/avocado-cream-51264650,avocado,other
+Roasted Red Pepper Labneh,3.75,https://www.epicurious.com/recipes/food/views/roasted-red-pepper-labneh-51245280,honey|pepper|yogurt,other
+Ginger-Dill Pickles,0.0,https://www.epicurious.com/recipes/food/views/ginger-dill-pickles-56389773,cucumber|ginger,other
+Tacos al Pastor,4.375,https://www.epicurious.com/recipes/food/views/tacos-al-pastor-242132,onion,lunch
+Penne with Almond Pesto and Green Beans,4.375,https://www.epicurious.com/recipes/food/views/penne-with-almond-pesto-and-green-beans-56389804,almond|basil|pasta,dinner
+Blood Orange–Chia Pudding,3.75,https://www.epicurious.com/recipes/food/views/blood-orange-chia-pudding,honey|yogurt,other
+"Cauliflower ""Mac 'n' Cheese"" Casserole",4.375,https://www.epicurious.com/recipes/food/views/cauliflower-mac-n-cheese-casserole,cheese|milk,dinner
+Steak Pizzaiola,3.75,https://www.epicurious.com/recipes/food/views/steak-pizzaiola,beef|mushroom|onion|tomato,other
+Pan Bagnat,5.0,https://www.epicurious.com/recipes/food/views/ba-syn-pan-bagnat-healthyish,basil|onion|tomato,other
+Banana-Stuffed French Toast,3.75,https://www.epicurious.com/recipes/food/views/banana-stuffed-french-toast-14951,banana|egg,breakfast
+Roasted Short Ribs With Cauliflower And Celery,5.0,https://www.epicurious.com/recipes/food/views/roasted-short-ribs-with-cauliflower-and-celery,beef,dinner
+Double and By Double I Mean Triple Chocolate Cookies,5.0,https://www.epicurious.com/recipes/food/views/chocolate-sunflower-seed-coconut-cookies,chocolate|coconut,other
+Slow-Roasted Char with Fennel Salad,5.0,https://www.epicurious.com/recipes/food/views/ba-syn-slow-roasted-char-with-fennel-salad,fish,dinner
+Homemade Ricotta Cheese,5.0,https://www.epicurious.com/recipes/food/views/homemade-ricotta-cheese-51244020,milk,other
+Pavlovas with Fresh Berries,0.0,https://www.epicurious.com/recipes/food/views/pavlovas-with-fresh-berries-56389721,almond|egg,other
+Coconut-Clam Stock,0.0,https://www.epicurious.com/recipes/food/views/coconut-clam-stock,coconut,other
+Cold Brew Plum Iced Tea,5.0,https://www.epicurious.com/recipes/food/views/ba-syn-cold-brew-plum-iced-tea,lemon,other
+"Coconut-Marinated Short Rib Kebabs
+                With Peanut-Chile Oil",5.0,https://www.epicurious.com/recipes/food/views/coconut-marinated-short-rib-kebabs-with-peanut-chile-oil,beef|chile pepper|coconut|garlic|ginger,other
+"Linguine with Grilled Tuna, Capers and Parsley",4.375,https://www.epicurious.com/recipes/food/views/linguine-with-grilled-tuna-capers-and-parsley-51241210,pasta,other
+Steak Au Poivre,4.375,https://www.epicurious.com/recipes/food/views/steak-au-poivre,beef,dinner
+Orange-Spiced Rye Honey Cake,0.0,https://www.epicurious.com/recipes/food/views/orange-spiced-rye-honey-cake-gefilte-manifesto-recipe,honey,other
+Guacamole,4.375,https://www.epicurious.com/recipes/food/views/guacamole-recipe,avocado|lime|onion,other
+Broccoli-Quinoa Salad with Buttermilk Dressing,4.375,https://www.epicurious.com/recipes/food/views/broccoli-quinoa-salad-with-buttermilk-dressing,broccoli,other
+Caramel Corn Blondies,5.0,https://www.epicurious.com/recipes/food/views/caramel-corn-blondies-56389810,corn,other
+Zhoug (Spicy Herb Sauce),0.0,https://www.epicurious.com/recipes/food/views/zhoug-spicy-herb-sauce,chile pepper|garlic,other
+"Sourdough, Italian Sausage, and Chestnut Stuffing",4.375,https://www.epicurious.com/recipes/food/views/sourdough-italian-sausage-and-chestnut-stuffing-51255150,apple,other
+Fresh Egg Pasta,0.0,https://www.epicurious.com/recipes/food/views/fresh-egg-pasta-56389513,egg,other
+"Stuffed Lamb Breast With Lemon, Ricotta, And Oregano",0.0,https://www.epicurious.com/recipes/food/views/stuffed-lamb-breast-with-lemon-ricotta-and-oregano,lemon,dinner
+Radish and Carrot Salad with Tuna and Capers,4.375,https://www.epicurious.com/recipes/food/views/radish-and-carrot-salad-with-tuna-and-capers-56389493,carrot,lunch
+Dipped Dates,0.0,https://www.epicurious.com/recipes/food/views/dipped-dates-51255460,coconut|yogurt,other
+Stellar Quinoa Burger,5.0,https://www.epicurious.com/recipes/food/views/stellar-quinoa-burger,mushroom|zucchini,lunch
+"Roasted Pork with Sage, Rosemary, and Garlic",4.375,https://www.epicurious.com/recipes/food/views/roasted-pork-with-sage-rosemary-and-garlic-359649,garlic,dinner
+Braised and Brûléed Apples With Ice Cream,0.0,https://www.epicurious.com/recipes/food/views/braised-and-bruleed-apples-with-ice-cream,apple,other
+Shellfish Boil with Spicy Green Dipping Sauce,0.0,https://www.epicurious.com/recipes/food/views/shellfish-boil-with-spicy-green-dipping-sauce-56389866,corn|onion|potato|shrimp,dinner
+One-Bowl Milk Chocolate Cake With Chocolate-Caramel Frosting,3.125,https://www.epicurious.com/recipes/food/views/one-bowl-milk-chocolate-cake-with-chocolate-caramel-frosting,chocolate,other
+Pickled Shrimp,5.0,https://www.epicurious.com/recipes/food/views/pickled-shrimp-51243030,carrot|shrimp|zucchini,other
+BA's Best Fried Chicken Sandwich,4.375,https://www.epicurious.com/recipes/food/views/ba-syn-bas-best-fried-chicken-sandwich,chicken,lunch
+"Orzo with Beets, Olives, Feta, and Soft-Boiled Eggs",3.75,https://www.epicurious.com/recipes/food/views/orzo-with-beets-olives-feta-and-soft-boiled-eggs-56389803,pasta,lunch
+Flour Tortillas,4.375,https://www.epicurious.com/recipes/food/views/tortillas-de-harina-flour-tortillas,bread,other
+"Bitter Greens with Carrots, Turnips, and Oranges",0.0,https://www.epicurious.com/recipes/food/views/bitter-greens-with-carrots-turnips-and-oranges,carrot,lunch
+Sriracha Salt,0.0,https://www.epicurious.com/recipes/food/views/sriracha-salt,chile pepper,other
+Pork Banh Mi with Quick-Pickled Radishes and Carrots,0.0,https://www.epicurious.com/recipes/food/views/pork-banh-mi-with-quick-pickled-radishes-and-carrots-56389622,carrot,other
+Apple Cheese Wraps,0.0,https://www.epicurious.com/recipes/food/views/apple-cheese-wraps-56389888,apple,lunch
+Panna Cotta,5.0,https://www.epicurious.com/recipes/food/views/panna-cotta-14224,vanilla|milk,other
+Roasted Strawberry Trifles With Lemon Cream,5.0,https://www.epicurious.com/recipes/food/views/roasted-strawberry-trifles-with-lemon-cream,basil|lemon|strawberry|milk,other
+Garam Masala,3.75,https://www.epicurious.com/recipes/food/views/garam-masala-recipe,cinnamon,other
+Mango Salsa,4.375,https://www.epicurious.com/recipes/food/views/ba-syn-mango-salsa-recipe,lime|onion,other
+Country Fried Steak Salad With Blue Cheese Dressing,3.125,https://www.epicurious.com/recipes/food/views/country-fried-steak-salad-with-blue-cheese-dressing,lettuce|potato,dinner
+Shepherd's Pie,3.75,https://www.epicurious.com/recipes/food/views/ba-syn-shepherds-pie,beef|potato,other
+Ranch Dressing,4.375,https://www.epicurious.com/recipes/food/views/homemade-ranch-dressing,milk,other
+Sriracha Mayonnaise,0.0,https://www.epicurious.com/recipes/food/views/sriracha-mayonnaise,chile pepper|garlic,other
+3-Ingredient Orecchiette With Sausage and Fennel,4.375,https://www.epicurious.com/recipes/food/views/3-ingredient-orecchiette-with-sausage-and-fennel,pasta,dinner
+Broiled Cod With Fennel and Orange,0.0,https://www.epicurious.com/recipes/food/views/broiled-cod-with-fennel-and-orange,fish|garlic,dinner
+Classic Apple Pie,4.375,https://www.epicurious.com/recipes/food/views/classic-apple-pie,apple|cinnamon,other
+Spiced Marinated Lamb Chops with Garlicky Yogurt,5.0,https://www.epicurious.com/recipes/food/views/spiced-marinated-lamb-chops-with-garlicky-yogurt,garlic,dinner
+Red Curry–Marinated Japanese Eggplant,1.25,https://www.epicurious.com/recipes/food/views/red-curry-marinated-japanese-eggplant,chile pepper|eggplant|ginger,dinner
+Spiced Popcorn with Pecans and Raisins,5.0,https://www.epicurious.com/recipes/food/views/spiced-popcorn-with-pecans-and-raisins-51252740,corn,other
+Poached Cod With Potatoes and Leeks,3.75,https://www.epicurious.com/recipes/food/views/poached-cod-with-potatoes-and-leeks,fish|garlic|potato|milk,dinner
+Stir-Fried Asparagus With Bacon and Crispy Shallots,3.75,https://www.epicurious.com/recipes/food/views/stir-fried-asparagus-with-bacon-and-crispy-shallots,bacon,other
+"Watermelon With Yogurt, Poppy Seeds, and Fried Rosemary",0.0,https://www.epicurious.com/recipes/food/views/ba-syn-watermelon-with-yogurt-poppy-seeds-and-fried-rosemary,yogurt,lunch
+"Endive, Apple, and Celery Salad with Smoked Almonds and Cheddar",5.0,https://www.epicurious.com/recipes/food/views/endive-apple-and-celery-salad-with-smoked-almonds-and-cheddar,almond|apple,other
+Lamb-Bacon Burgers with Spicy Aioli,5.0,https://www.epicurious.com/recipes/food/views/lamb-bacon-burgers-with-spicy-aioli-56389527,bacon,lunch
+Blueberry–Chia Seed Jam,5.0,https://www.epicurious.com/recipes/food/views/blueberry-chia-seed-jam,jam,breakfast
+Pannelet Cookies with Sweet Potato and Coconut,0.0,https://www.epicurious.com/recipes/food/views/pannelet-cookies-with-sweet-potato-and-coconut,almond|coconut,other
+Chicken Tarragon,5.0,https://www.epicurious.com/recipes/food/views/french-chicken-tarragon,chicken,other
+Spaghetti with No-Cook Tomato Sauce and Hazelnuts,0.0,https://www.epicurious.com/recipes/food/views/spaghetti-with-no-cook-tomato-sauce-and-hazelnuts-56389869,pasta|tomato|zucchini,other
+Basil Pesto,5.0,https://www.epicurious.com/recipes/food/views/basil-pesto-51262200,basil|garlic,other
+Ox’s Chimichurri,3.75,https://www.epicurious.com/recipes/food/views/oxs-chimichurri,chile pepper|garlic|onion,other
+Slow-Cooker Macaroni and Cheese,0.0,https://www.epicurious.com/recipes/food/views/slow-cooker-macaroni-and-cheese,cheese|pasta,dinner
+Strawberry-Almond Cornmeal Cake,5.0,https://www.epicurious.com/recipes/food/views/strawberry-almond-cornmeal-cake-56389557,almond|strawberry,other
+Buttermilk Fried Shrimp,0.0,https://www.epicurious.com/recipes/food/views/buttermilk-fried-shrimp,shrimp,dinner
+"Orecchiette with Corn, Basil, and Pine Nuts",3.75,https://www.epicurious.com/recipes/food/views/orecchiette-with-corn-basil-and-pine-nuts-56389797,corn|pasta,dinner
+Berry Spinach Salad  With Toasted Hazelnuts,0.0,https://www.epicurious.com/recipes/food/views/berry-spinach-salad-with-toasted-hazelnuts,carrot|spinach,other
+Mustard-Crusted Pork Loin With Apple–Cabbage Slaw,3.125,https://www.epicurious.com/recipes/food/views/mustard-crusted-pork-loin-with-apple-cabbage-slaw,apple,dinner
+Carrot Cake with Cream Cheese Frosting,5.0,https://www.epicurious.com/recipes/food/views/carrot-cake-recipe-cream-cheese-frosting,carrot,other
+Rugelach,4.375,https://www.epicurious.com/recipes/food/views/rugelach-cookies,almond|butter|chocolate,other
+Chilaquiles,3.125,https://www.epicurious.com/recipes/food/views/egg-shop-chilaquiles,tomato,other
+Dashi Stracciatella,5.0,https://www.epicurious.com/recipes/food/views/dashi-stracciatella-soup,egg|fish|spinach,dinner
+Quaker Vanishing Oatmeal Raisin Cookies,0.0,https://www.epicurious.com/recipes/food/views/quaker-vanishing-oatmeal-raisin-cookies,butter|cinnamon,other
+Poached Salmon with Artichoke Confit,0.0,https://www.epicurious.com/recipes/food/views/poached-salmon-with-artichoke-confit-51236410,salmon,lunch
+Grilled Cheese With Peak Tomatoes,0.0,https://www.epicurious.com/recipes/food/views/ba-syn-grilled-cheese-with-peak-tomatoes,cheese|tomato,lunch
+"Flatbread With Smoked Trout, Radishes, and Herbs",5.0,https://www.epicurious.com/recipes/food/views/flatbread-with-smoked-trout-radishes-and-herbs,fish|yogurt,other
+"Braised Rotisserie Chicken With Bacon, Tomatoes, and Kale",5.0,https://www.epicurious.com/recipes/food/views/braised-rotisserie-chicken-with-bacon-tomatoes-and-kale,bacon|chicken|tomato,dinner
+Fish Stock,0.0,https://www.epicurious.com/recipes/food/views/homemade-fish-stock,fish|onion,other
+Yogurt and Lemon Dressing,3.125,https://www.epicurious.com/recipes/food/views/yogurt-and-lemon-salad-dressing,lemon|yogurt,other
+Roast Chicken with Crisp Toasts and Ricotta,5.0,https://www.epicurious.com/recipes/food/views/roast-chicken-with-crisp-toasts-and-ricotta-51248430,chicken,other
+Green Curry Pork Tenderloin,5.0,https://www.epicurious.com/recipes/food/views/green-curry-pork-tenderloin,lime,dinner
+Leek and Potato Galette With Pistachio Crust,5.0,https://www.epicurious.com/recipes/food/views/leek-and-potato-galette-with-pistachio-crust,honey|potato,dinner
+Gambas al Ajillo,0.0,https://www.epicurious.com/recipes/food/views/shrimp-with-garlic,chile pepper|garlic|shrimp,dinner
+Chicken Pot Tot Hotdish,4.375,https://www.epicurious.com/recipes/food/views/chicken-pot-tot-hotdish,chicken|potato,dinner
+Red Chile Hot Sauce,0.0,https://www.epicurious.com/recipes/food/views/red-chile-hot-sauce,chile pepper|garlic,other
+Salami and Pickle Grilled Cheese,0.0,https://www.epicurious.com/recipes/food/views/salami-and-pickle-grilled-cheese,cheese,lunch
+"Cheesy Grits With Poached Eggs, Greens, and Bacon",0.0,https://www.epicurious.com/recipes/food/views/cheesy-grits-with-poached-eggs-greens-and-bacon,bacon|cheese|egg,breakfast
+Hot Buttered Rum,4.375,https://www.epicurious.com/recipes/food/views/hot-buttered-rum,cinnamon,other
+Roasted Citrus and Avocado Salad,3.75,https://www.epicurious.com/recipes/food/views/roasted-citrus-and-avocado-salad-51260250,avocado|lemon,other
+"Flatbread with Fava Beans, Cucumbers, and Burrata",0.0,https://www.epicurious.com/recipes/food/views/flatbread-with-fava-beans-cucumbers-and-burrata,basil|cheese|cucumber,lunch
+Sweet Potato Pie,5.0,https://www.epicurious.com/recipes/food/views/sweet-potato-pie-recipe,egg|milk,other
+Duck-Fat Turkey Breasts with Green Onion Puree,0.0,https://www.epicurious.com/recipes/food/views/duck-fat-turkey-breasts-with-green-onion-puree-51257310,garlic|onion|turkey,other
+Turkey Meatloaf,4.375,https://www.epicurious.com/recipes/food/views/turkey-meatloaf-107599,egg|garlic|mushroom|turkey|milk,other
+Negroni,5.0,https://www.epicurious.com/recipes/food/views/negroni-351597,gin,other
+"Mushroom, Herb, and Goat Cheese Tart",0.0,https://www.epicurious.com/recipes/food/views/mushroom-herb-and-goat-cheese-tart-51238660,cheese|mushroom,other
+Frozen Raspberry-Ginger Margarita,3.125,https://www.epicurious.com/recipes/food/views/frozen-raspberry-ginger-margarita,ginger,other
+Grilled Bloody Mary,0.0,https://www.epicurious.com/recipes/food/views/grilled-bloody-mary-51237220,tomato|vodka,other
+Watermelon and Feta With Lime and Serrano Chili Peppers,5.0,https://www.epicurious.com/recipes/food/views/watermelon-and-feta-salad-with-lime-and-serrano-chili-peppers,chile pepper,lunch
+Milk Pudding with Rose Water Caramel and Figs,0.0,https://www.epicurious.com/recipes/food/views/milk-pudding-with-rose-water-caramel-and-figs-56390105,milk,other
+Daiquiri,0.0,https://www.epicurious.com/recipes/food/views/daiquiri-56390122,lime,other
+Artichokes Braised in Lemon and Olive Oil,4.375,https://www.epicurious.com/recipes/food/views/artichokes-braised-in-lemon-and-olive-oil-350606,lemon,dinner
+Queso Fundido,3.125,https://www.epicurious.com/recipes/food/views/ba-syn-queso-fundido-2,cheese|chile pepper|tomato,other
+Young Lettuces With Herbed Avocado,3.125,https://www.epicurious.com/recipes/food/views/young-lettuces-with-herbed-avocado-56389981,avocado|lettuce|yogurt,other
+Braised Brisket With Hot Sauce and Mixed Chiles,5.0,https://www.epicurious.com/recipes/food/views/ba-syn-braised-brisket-with-hot-sauce-and-mixed-chiles,beef|chile pepper,dinner
+Anchovy Pasta With Garlic Breadcrumbs,0.0,https://www.epicurious.com/recipes/food/views/anchovy-pasta-with-garlic-breadcrumbs,cheese|chile pepper|garlic|lemon|pasta,dinner
+Salted Coconut Granola,4.375,https://www.epicurious.com/recipes/food/views/salted-coconut-granola,cinnamon|coconut,other
+Vegetarian Tagine,3.75,https://www.epicurious.com/recipes/food/views/vegetarian-tagine-56389876,pasta|tomato,lunch
+"""Bloody Mary"" Tomato Toast with Celery and Horseradish",5.0,https://www.epicurious.com/recipes/food/views/-bloody-mary-tomato-toast-with-celery-and-horseradish-56389813,tomato,lunch
+Chocolate Glaze,0.0,https://www.epicurious.com/recipes/food/views/no-cook-chocolate-glaze,chocolate,other
+How To Temper Chocolate,5.0,https://www.epicurious.com/recipes/food/views/how-to-temper-chocolate-356869,chocolate,other
+Pineapple Macadamia Nut Meringue Pies,2.5,https://www.epicurious.com/recipes/food/views/pineapple-macadamia-nut-meringue-pies-235040,egg,other
+Toum (Garlic Sauce),2.5,https://www.epicurious.com/recipes/food/views/toum-garlic-sauce,garlic,other
+Hazelnut Butter and Coffee Meringues,4.375,https://www.epicurious.com/recipes/food/views/hazelnut-butter-and-coffee-meringues-51260360,egg,other
+Leek Soup with Shoestring Potatoes and Fried Herbs,3.75,https://www.epicurious.com/recipes/food/views/leek-soup-with-shoestring-potatoes-and-fried-herbs-51252490,potato,dinner
+Pikliz (Haitian Pickled Vegetable Relish),3.75,https://www.epicurious.com/recipes/food/views/pikliz-haitian-pickled-vegetable-relish,carrot,other
+Carrot Ginger Dressing,4.375,https://www.epicurious.com/recipes/food/views/ba-syn-carrot-ginger-dressing,carrot|ginger,other
+Summer Berry-Coconut Milk Ice Pops,4.375,https://www.epicurious.com/recipes/food/views/summer-berry-coconut-milk-ice-pops-51238890,coconut|strawberry,other
+3-Ingredient Peppermint Rocky Road Candies,0.0,https://www.epicurious.com/recipes/food/views/3-ingredient-peppermint-rocky-road-candies,chocolate,other
+Chopped Salad,2.5,https://www.epicurious.com/recipes/food/views/che-fico-chopped-salad,cucumber|lime,other
+Caesar Salad,0.0,https://www.epicurious.com/recipes/food/views/caesar-salad-51160630,lettuce,lunch
+Corn and Fregola with Grilled Halloumi Cheese,5.0,https://www.epicurious.com/recipes/food/views/corn-and-fregola-with-grilled-halloumi-cheese-56389730,basil|cheese|corn,lunch
+Creamy Polenta,4.375,https://www.epicurious.com/recipes/food/views/ba-syn-creamy-cheesy-polenta,milk,other
+Black Bass with Warm Rosemary-Olive Vinaigrette,5.0,https://www.epicurious.com/recipes/food/views/black-bass-with-warm-rosemary-olive-vinaigrette-51214820,fish,dinner
+Claret Cup,0.0,https://www.epicurious.com/recipes/food/views/claret-cup,wine,other
+Cosmopolitan,3.75,https://www.epicurious.com/recipes/food/views/ba-syn-cosmopolitan,vodka,other
+Sardines with Grilled Bread and Tomato,0.0,https://www.epicurious.com/recipes/food/views/sardines-with-grilled-bread-and-tomato-56389673,tomato,lunch
+Mediterranean Grilled Veggie Wraps,0.0,https://www.epicurious.com/recipes/food/views/mediterranean-grilled-veggie-wraps-56389875,mushroom|yogurt,lunch
+Chile-Cilantro Butter,0.0,https://www.epicurious.com/recipes/food/views/chile-cilantro-butter-56389551,butter,other
+Dashi,0.0,https://www.epicurious.com/recipes/food/views/dashi,fish,other
+Hasselback Carrots,0.0,https://www.epicurious.com/recipes/food/views/hasselback-carrots-56389971,carrot,other
+Layered Tex-Mex Lasagna,0.0,https://www.epicurious.com/recipes/food/views/layered-tex-mex-lasagna,corn|tomato,other
+Strawberry Yogurt Ice Pops,0.0,https://www.epicurious.com/recipes/food/views/strawberry-yogurt-ice-pops-56389883,strawberry|yogurt,other
+Jamón-Wrapped Spanish Tortilla With Piquillo Relish,0.0,https://www.epicurious.com/recipes/food/views/jamon-wrapped-spanish-tortilla-with-piquillo-relish,chile pepper|egg|potato,dinner
+Irish Soda Bread with Raisins,5.0,https://www.epicurious.com/recipes/food/views/irish-soda-bread-with-raisins-231580,bread,breakfast
+Sweet-and-Sour Tomato Chutney,5.0,https://www.epicurious.com/recipes/food/views/sweet-and-sour-tomato-chutney,chile pepper|garlic|onion|tomato,other
+Lemon-Herb Mayonnaise,0.0,https://www.epicurious.com/recipes/food/views/lemon-herb-mayonnaise,lemon,other
+Anchovy Mayonnaise,3.125,https://www.epicurious.com/recipes/food/views/anchovy-mayonnaise-51242260,fish|garlic|milk,other
+Gochujang Gazpacho,4.375,https://www.epicurious.com/recipes/food/views/gochujang-gazpacho-56389467,cucumber|tomato,other
+Mushroom And Leek Sauté,4.375,https://www.epicurious.com/recipes/food/views/mushroom-and-leek-saute-51238850,mushroom,other
+Weeknight Red Curry,3.75,https://www.epicurious.com/recipes/food/views/weeknight-red-curry,coconut|fish|garlic|tomato,dinner
+Peach and Blue Cheese Toasts,5.0,https://www.epicurious.com/recipes/food/views/peach-and-blue-cheese-toasts-51242050,bread|honey,other
+Glazed and Lacquered Roast Turkey,5.0,https://www.epicurious.com/recipes/food/views/glazed-and-lacquered-roast-turkey,turkey,dinner
+Smashed Fingerlings with Jalapeños,3.75,https://www.epicurious.com/recipes/food/views/smashed-fingerlings-with-jalapenos-51239670,potato,other
+Jollof Rice,3.75,https://www.epicurious.com/recipes/food/views/african-jollof-rice,chile pepper|onion|rice|tomato,other
+Lebkuchen,4.375,https://www.epicurious.com/recipes/food/views/lebkuchen-german-honey-bars,almond|honey,other
+Green Olive Tapenade,4.375,https://www.epicurious.com/recipes/food/views/green-olive-tapenade,garlic,other
+Beef and Broccoli Stir-Fry,4.375,https://www.epicurious.com/recipes/food/views/beef-and-broccoli-stir-fry-51262440,beef|broccoli,lunch
+"Red Chard, Avocado, and Blood Orange with Mango-Chutney Dressing",0.0,https://www.epicurious.com/recipes/food/views/red-chard-avocado-and-blood-orange-with-mango-chutney-dressing,avocado,other
+Cold Pea Soup With Herbed Oil Swirl,5.0,https://www.epicurious.com/recipes/food/views/cold-pea-soup-with-herbed-oil-swirl-56389734,yogurt,other
+Monte Cristo Sandwiches,3.75,https://www.epicurious.com/recipes/food/views/monte-cristo-sandwiches-237911,egg|turkey,other
+Hainanese Chicken Rice,4.375,https://www.epicurious.com/recipes/food/views/hainanese-chicken-rice,chicken|garlic|ginger|rice,other
+Superb English Plum Pudding,4.375,https://www.epicurious.com/recipes/food/views/superb-english-plum-pudding-20010,egg,other
+Slow-Cooker Beef and Two-Bean Chili,1.25,https://www.epicurious.com/recipes/food/views/slow-cooker-beef-and-two-bean-chili,garlic,other
+Homemade Herbed Paneer Cheese,5.0,https://www.epicurious.com/recipes/food/views/homemade-herbed-paneer-cheese-56389385,milk,other
+Rintaro's Beef Curry,4.375,https://www.epicurious.com/recipes/food/views/rintaros-beef-curry-56389992,beef|carrot|cucumber|potato|yogurt,other
+Bibimbap,3.75,https://www.epicurious.com/recipes/food/views/ba-syn-bibimbap,egg,dinner
+Fresh Corn Carbonara,4.375,https://www.epicurious.com/recipes/food/views/fresh-corn-carbonara-56390011,corn|pasta|milk,dinner
+"Chicken & Squash Cacciatore, Mushrooms, Tomatoes, Olives, Bread",5.0,https://www.epicurious.com/recipes/food/views/chicken-and-squash-cacciatore-mushrooms-tomatoes-olives-bread,bread|chicken|mushroom|tomato,other
+Saint-Florent Cocktail,5.0,https://www.epicurious.com/recipes/food/views/saint-florent-cocktail-51252660,honey,other
+Spiced Paprika Butter,0.0,https://www.epicurious.com/recipes/food/views/spiced-paprika-butter-56389678,butter,other
+New England Clam Chowder,3.75,https://www.epicurious.com/recipes/food/views/new-england-clam-chowder-104185,onion|potato|milk,other
+Toasted Garlic-Beef Stock,4.375,https://www.epicurious.com/recipes/food/views/toasted-garlic-beef-stock,beef|carrot|onion|tomato,other
+Butternut Squash Vegducken With Mushroom-Cranberry Stuffing,5.0,https://www.epicurious.com/recipes/food/views/butternut-squash-vegducken-with-mushroom-cranberry-stuffing-recipe,garlic|mushroom,other
+Tomato and Cannellini Bean Soup,5.0,https://www.epicurious.com/recipes/food/views/tomato-and-cannellini-bean-soup,garlic,other
+Chocolate Grasshopper Ice Cream Tart,5.0,https://www.epicurious.com/recipes/food/views/ba-syn-chocolate-grasshopper-ice-cream-tart,chocolate,other
+Pickled Pearl Onions,0.0,https://www.epicurious.com/recipes/food/views/pickled-pearl-onions,onion,other
+Chilled Avocado and Yogurt Soup with Tomato Salsa,0.0,https://www.epicurious.com/recipes/food/views/chilled-avocado-and-yogurt-soup-with-tomato-salsa-56389458,avocado|tomato|yogurt,lunch
+Chicken Bone Broth,0.0,https://www.epicurious.com/recipes/food/views/chicken-bone-broth,carrot|chicken|onion,other
+Sweet Potato Gnocchi with Brown Butter and Sage,4.375,https://www.epicurious.com/recipes/food/views/sweet-potato-gnocchi-with-brown-butter-and-sage-233379,pasta,other
+Charred Spring Onion and Sesame-Chile Butter,0.0,https://www.epicurious.com/recipes/food/views/charred-spring-onion-and-sesame-chile-butter,butter|chile pepper,other
+Back-Burner Stock,5.0,https://www.epicurious.com/recipes/food/views/back-burner-stock,onion,other
+Broccoli-Cheese Soup,0.0,https://www.epicurious.com/recipes/food/views/broccoli-cheese-soup,broccoli|cheese,dinner
+Candied Carrot Coins,0.0,https://www.epicurious.com/recipes/food/views/ba-syn-candied-carrot-coins,carrot,other
+Avocado Toast with Tomato-Corn Salsa,0.0,https://www.epicurious.com/recipes/food/views/avocado-toast-with-tomato-corn-salsa-56389819,avocado|tomato,lunch
+Pasta With Swordfish and Cherry Tomato Sauce,5.0,https://www.epicurious.com/recipes/food/views/pasta-with-swordfish-and-cherry-tomato-sauce-56389845,pasta,other
+Baked French Toast with Pecan Crumble,5.0,https://www.epicurious.com/recipes/food/views/baked-french-toast-with-pecan-crumble-51205040,bread,breakfast
+Broiled Salmon Steaks,2.5,https://www.epicurious.com/recipes/food/views/broiled-salmon-steaks-51255490,fish|salmon,other
+Lime-Marinated Onions With Pine Nuts and Mint,0.0,https://www.epicurious.com/recipes/food/views/lime-marinated-onions-with-pine-nuts-and-mint,chile pepper|onion,other
+"Hershey's ""Perfectly Chocolate"" Chocolate Cake",0.0,https://www.epicurious.com/recipes/food/views/hersheys-perfectly-chocolate-chocolate-cake,chocolate,other
+Molasses Cookies,4.375,https://www.epicurious.com/recipes/food/views/molasses-cookies,ginger,other
+Pizza Crust,5.0,https://www.epicurious.com/recipes/food/views/pizza-crust-56390040,bread,other
+Garlicky Blender Aioli,0.0,https://www.epicurious.com/recipes/food/views/garlicky-blender-aioli,almond|egg|garlic,other
+Grilled Tomato Salsa,0.0,https://www.epicurious.com/recipes/food/views/grilled-tomato-salsa-51240210,basil|tomato,other
+Gochujang-Braised Chicken and Crispy Rice,5.0,https://www.epicurious.com/recipes/food/views/gochujang-braised-chicken-and-crispy-rice,chicken|ginger|rice,dinner
+Watermelon Jell-O Shots,0.0,https://www.epicurious.com/recipes/food/views/watermelon-jell-o-shots,lime|strawberry,other
+White Chicken Chili,4.375,https://www.epicurious.com/recipes/food/views/best-white-chicken-chili,cheese|chicken|onion|pepper|milk,other
+Charred Padrón Chiles and Squid Salad,5.0,https://www.epicurious.com/recipes/food/views/charred-padron-chiles-and-squid-salad,basil|chile pepper,dinner
+Pickled Vegetables,5.0,https://www.epicurious.com/recipes/food/views/ba-syn-pickled-vegetables-recipe,carrot|cucumber,other
+Crispy Rice Cakes With Tarator Sauce,0.0,https://www.epicurious.com/recipes/food/views/crispy-rice-cakes-with-tarator-sauce,almond|garlic|rice,dinner
+Smoked Salmon with Horseradish Cream,3.125,https://www.epicurious.com/recipes/food/views/smoked-salmon-with-horseradish-cream-56389552,salmon|milk,dinner
+Spicy Honey Mustard Sauce,3.125,https://www.epicurious.com/recipes/food/views/spicy-honey-mustard-sauce-56389343,honey,other
+Herby Corn Salad,5.0,https://www.epicurious.com/recipes/food/views/herby-corn-salad-51242030,corn,other
+3-Ingredient Ice Box Cake,0.0,https://www.epicurious.com/recipes/food/views/3-ingredient-ice-box-cake,chocolate|milk,other
+Lemon Blueberry Cupcakes With a Citrus Glaze,5.0,https://www.epicurious.com/recipes/food/views/lemon-blueberry-cupcakes-with-citrus-glaze,lemon,other
+Rock Shrimp Pasta With Spicy Tomato Sauce,0.0,https://www.epicurious.com/recipes/food/views/rock-shrimp-pasta-with-spicy-tomato-sauce,chile pepper|pasta|shrimp|tomato,other
+"""Fish and Chips""",3.75,https://www.epicurious.com/recipes/food/views/fish-and-chips,fish|potato,other
+Jalapeño and Lime–Marinated Skirt Steak Tacos,5.0,https://www.epicurious.com/recipes/food/views/jalapeno-and-lime-marinated-skirt-steak-tacos,cheese,lunch
+Spicy Lamb Pizza With Parsley–Red Onion Salad,3.75,https://www.epicurious.com/recipes/food/views/spicy-lamb-pizza-with-parsleyred-onion-salad,onion,other
+Fresh Pineapple Upside-Down Cake,4.375,https://www.epicurious.com/recipes/food/views/fresh-pineapple-upside-down-cake-recipe,egg|vanilla,other
+"Feta, Spinach, and Basil Omelette Muffins",4.375,https://www.epicurious.com/recipes/food/views/feta-spinach-and-basil-omelette-muffins,egg|spinach|tomato,breakfast
+Pasta With 15-Minute Meat Sauce,4.375,https://www.epicurious.com/recipes/food/views/pasta-with-15-minute-meat-sauce-56390063,pasta|tomato,other
+"Tomato Toast with Peaches, Mozzarella, and Mint",5.0,https://www.epicurious.com/recipes/food/views/tomato-toast-with-peaches-mozzarella-and-mint-56389822,tomato,breakfast
+Bucatini with Sausage and Peppers,4.375,https://www.epicurious.com/recipes/food/views/bucatini-with-sausage-and-peppers-56389445,pasta|turkey,dinner
+Sidecar,5.0,https://www.epicurious.com/recipes/food/views/ba-syn-sidecar,lemon,other
+Chorizo-Lemon Butter,0.0,https://www.epicurious.com/recipes/food/views/chorizo-lemon-butter-51241480,butter|lemon,other
+Pimiento BLTs,0.0,https://www.epicurious.com/recipes/food/views/pimiento-blts-51252540,bacon,other
+Lemony Yogurt Sauce,4.375,https://www.epicurious.com/recipes/food/views/lemony-yogurt-sauce,lemon|yogurt,breakfast
+Banana-Pecan Ice Cream Bread,1.25,https://www.epicurious.com/recipes/food/views/banana-pecan-ice-cream-bread,banana|bread,breakfast
+Apple and Persimmon Tarte Tatin,5.0,https://www.epicurious.com/recipes/food/views/apple-and-persimmon-tarte-tatin,apple,other
+"Kale, Tomato, and Lemon Magic One-Pot Spaghetti",3.125,https://www.epicurious.com/recipes/food/views/kale-tomato-and-lemon-magic-one-pot-spaghetti,lemon|pasta|tomato,dinner
+Gimlet,3.75,https://www.epicurious.com/recipes/food/views/gimlet,gin|lime,other
+The Crunchiest Vegetable Salad,0.0,https://www.epicurious.com/recipes/food/views/the-crunchiest-vegetable-salad,cucumber,dinner
+Lettuce Soup,4.375,https://www.epicurious.com/recipes/food/views/lettuce-soup-231995,lettuce,other
+Grilled Potato Salad with Cornichons and Dill,5.0,https://www.epicurious.com/recipes/food/views/grilled-potato-salad-with-cornichons-and-dill-51237810,potato,other
+Fig-Braised Chicken with Spiced Walnuts,3.75,https://www.epicurious.com/recipes/food/views/fig-braised-chicken-with-spiced-walnuts,chicken,dinner
+Root Vegetable Tarte Tatin,5.0,https://www.epicurious.com/recipes/food/views/root-vegetable-tarte-tatin-51263490,carrot|onion|potato,other
+Corn-Jalapeño Fritters,5.0,https://www.epicurious.com/recipes/food/views/corn-jalapeno-fritters-51242020,corn,other
+Black Bottom Oatmeal Pie,5.0,https://www.epicurious.com/recipes/food/views/black-bottom-oatmeal-pie-51257320,chocolate,other
+"Cavatappi with Tomatoes, Arugula, and Ricotta",5.0,https://www.epicurious.com/recipes/food/views/cavatappi-with-tomatoes-arugula-and-ricotta-56389794,pasta|tomato,dinner
+Mashed Kohlrabi With Brown Butter,0.0,https://www.epicurious.com/recipes/food/views/mashed-kohlrabi-with-brown-butter,butter|potato|milk,other
+Egg Curry with Tomatoes and Cilantro,1.25,https://www.epicurious.com/recipes/food/views/egg-curry-with-tomatoes-and-cilantro,egg|ginger|rice|tomato,dinner
+"Chocolate, Cinnamon, and Hazelnut Thumbprints",4.375,https://www.epicurious.com/recipes/food/views/chocolate-cinnamon-and-hazelnut-thumbprints,chocolate|cinnamon,other
+Chicken Fajitas,1.875,https://www.epicurious.com/recipes/food/views/chicken-fajitas,chicken|honey,other
+"Poached Eggs with Mushroom, Tamarillo, and Sage",0.0,https://www.epicurious.com/recipes/food/views/poached-eggs-with-mushroom-tamarillo-and-sage-56389537,egg|mushroom,breakfast
+Peruvian-Style Roast Chicken With Tangy Green Sauce,5.0,https://www.epicurious.com/recipes/food/views/peruvian-style-roast-chicken-with-tangy-green-sauce,chicken|garlic,dinner
+Ropa Vieja,0.0,https://www.epicurious.com/recipes/food/views/ropa-vieja-56389610,onion|pepper|tomato,other
+Corsican Greens Pie with Butternut Squash and Three Cheeses,5.0,https://www.epicurious.com/recipes/food/views/corsican-greens-pie-with-butternut-squash-and-three-cheeses-51253450,cheese,other
+Nasturtium Butter,0.0,https://www.epicurious.com/recipes/food/views/nasturtium-butter-56389550,butter,other
+Fresh Whipped Cream,0.0,https://www.epicurious.com/recipes/food/views/fresh-whipped-cream-51262750,milk,other
+Mulled Wine,2.5,https://www.epicurious.com/recipes/food/views/mulled-red-wine,apple|cinnamon|wine,other
+Cucumber Raita,4.375,https://www.epicurious.com/recipes/food/views/cucumber-mint-raita,cucumber|yogurt,other
+Warm Cocoa Pudding With Candied Pecans,0.0,https://www.epicurious.com/recipes/food/views/warm-cocoa-pudding-with-candied-pecans,chocolate|milk,other
+Herb Roasted Lamb Chops,5.0,https://www.epicurious.com/recipes/food/views/ba-syn-herb-roasted-lamb-chops,garlic,dinner
+Crunchy Winter Slaw with Asian Pear and Manchego,0.0,https://www.epicurious.com/recipes/food/views/crunchy-winter-slaw-with-asian-pear-and-manchego,cheese,other
+Turkey Posole,4.375,https://www.epicurious.com/recipes/food/views/turkey-posole-51255500,turkey,other
+Slow-Cooker Marrakech Chicken Stew With Preserved Lemon and Olives,0.0,https://www.epicurious.com/recipes/food/views/marrakech-chicken-stew-with-preserved-lemon-and-olives,chicken|lemon,dinner
+Spiced Lamb Meatballs With Walnut Romesco,0.0,https://www.epicurious.com/recipes/food/views/spiced-lamb-meatballs-with-walnut-romesco,tomato,other
+Harvey Wallbanger,5.0,https://www.epicurious.com/recipes/food/views/harvey-wallbanger-cocktail,vodka,other
+Perfect Fish Tacos,4.375,https://www.epicurious.com/recipes/food/views/perfect-fish-tacos-51241860,fish|lime,other
+White Chocolate Pumpkin Mousse,0.0,https://www.epicurious.com/recipes/food/views/white-chocolate-pumpkin-mousse,cinnamon|milk,other
+Cranberry Sauce with Mustard Seeds and Orange,4.375,https://www.epicurious.com/recipes/food/views/cranberry-sauce-with-mustard-seeds-and-orange-51253010,cinnamon,other
+Pasta with Grilled Tomato and Scallion Sauce,2.5,https://www.epicurious.com/recipes/food/views/pasta-with-grilled-tomato-and-scallion-sauce-51241220,pasta|tomato,other
+Turkey Bone Broth,0.0,https://www.epicurious.com/recipes/food/views/turkey-bone-broth,turkey,other
+Yellow Squash Casserole,3.75,https://www.epicurious.com/recipes/food/views/yellow-squash-casserole,onion,other
+Sweet Potato Rolls,4.375,https://www.epicurious.com/recipes/food/views/ba-syn-sweet-potato-rolls,bread,other
+Maple-Cinnamon Toast With Citrus and Crème Fraîche,2.5,https://www.epicurious.com/recipes/food/views/ba-syn-maple-cinnamon-toast-with-citrus-and-creme-fraiche,bread|cinnamon|milk,breakfast
+Sichuan-Style Chicken With Rice Noodles,4.375,https://www.epicurious.com/recipes/food/views/sichuan-style-chicken-with-rice-noodles-56389890,chicken,dinner
+Barbecue Brisket With Pickled Fennel,0.0,https://www.epicurious.com/recipes/food/views/barbecue-brisket-with-pickled-fennel,beef,dinner
+Gin and Mint Tea Cocktail,0.0,https://www.epicurious.com/recipes/food/views/gin-and-mint-tea-cocktail,gin|ginger,other
+Spicy Confit Chiles,0.0,https://www.epicurious.com/recipes/food/views/spicy-confit-chiles,chile pepper,other
+Crab Toasts with Spicy Yogurt,0.0,https://www.epicurious.com/recipes/food/views/crab-toasts-with-spicy-yogurt-51246810,bread|yogurt,other
+White Beans and Charred Broccoli with Parmesan,5.0,https://www.epicurious.com/recipes/food/views/white-beans-and-charred-broccoli-with-parmesan-51252720,broccoli|lemon,other
+Basic Tehina Sauce,0.0,https://www.epicurious.com/recipes/food/views/basic-tehina-sauce,garlic,other
+Hushpuppies,0.0,https://www.epicurious.com/recipes/food/views/hushpuppies,bread,other
+Sesame-Lime Vinaigrette,0.0,https://www.epicurious.com/recipes/food/views/sesame-lime-vinaigrette,honey,other
+Pastrami and Potato Hash with Fried Eggs,0.0,https://www.epicurious.com/recipes/food/views/pastrami-and-potato-hash-with-fried-eggs,beef|egg|potato,breakfast
+Beet and Carrot Salad With Curry Dressing and Pistachios,5.0,https://www.epicurious.com/recipes/food/views/beet-and-carrot-salad-with-curry-dressing-and-pistachios,carrot,other
+"Coconut Tapioca With Pineapple, Mango, And Lime",0.0,https://www.epicurious.com/recipes/food/views/coconut-tapioca-with-pineapple-mango-and-lime-56389471,coconut|milk,other
+Mango Chutney,5.0,https://www.epicurious.com/recipes/food/views/mango-chutney,apple|ginger,other
+Crispy Baby Yukon Gold Potatoes,0.0,https://www.epicurious.com/recipes/food/views/crispy-baby-yukon-gold-potatoes,potato,other
+Grilled Mahi-Mahi Tacos,5.0,https://www.epicurious.com/recipes/food/views/grilled-mahi-mahi-tacos-366731,fish|onion|tomato,dinner
+English Chili Sauce,0.0,https://www.epicurious.com/recipes/food/views/english-chili-sauce,chile pepper|jam,other
+Epi's 50-Ingredient Super Bowl Nachos,4.375,https://www.epicurious.com/recipes/food/views/epis-50-ingredient-super-bowl-nachos,cheese|chicken|potato|spinach,other
+Pan Bagnat with Fennel,0.0,https://www.epicurious.com/recipes/food/views/pan-bagnat-with-fennel-56389761,cucumber|egg,lunch
+Braised Lamb Shanks With Fish Sauce,5.0,https://www.epicurious.com/recipes/food/views/braised-lamb-shanks-with-fish-sauce,carrot|chile pepper|garlic|lime,dinner
+Semolina Cake With Oranges,3.75,https://www.epicurious.com/recipes/food/views/ba-syn-semolina-cake-with-oranges,yogurt,other
+Duchess Baked Potatoes,3.75,https://www.epicurious.com/recipes/food/views/duchess-baked-potatoes,garlic|potato|milk,other
+Shredded Beef Tostadas with Chiles and Lime,0.0,https://www.epicurious.com/recipes/food/views/shredded-beef-tostadas-with-chiles-and-lime-56389831,beef,lunch
+Coconut Cream Pie with Macaroon Press-In Crust,5.0,https://www.epicurious.com/recipes/food/views/coconut-cream-pie-with-macaroon-press-in-crust-56389556,chocolate|coconut,other
+Green Juice with Baobab Powder,0.0,https://www.epicurious.com/recipes/food/views/green-juice-with-baobab-powder-56389536,apple,other
+"Chicken Skin With Peanuts, Chiles, and Lime",0.0,https://www.epicurious.com/recipes/food/views/chicken-skin-with-peanuts-chiles-and-lime-56390109,chicken|garlic,other
+Shrimp Creole,3.75,https://www.epicurious.com/recipes/food/views/shrimp-creole-14653,garlic|shrimp|tomato,other
+Chilled Coconut Corn Soup,3.75,https://www.epicurious.com/recipes/food/views/chilled-coconut-corn-soup-56390010,coconut|corn|ginger|onion,other
+Pasta Primavera,4.375,https://www.epicurious.com/recipes/food/views/pasta-primavera,basil|mushroom|pasta|tomato,other
+Thanksgiving Skillet Pizza,0.0,https://www.epicurious.com/recipes/food/views/thanksgiving-skillet-pizza,potato|turkey,other
+Chicken and Spelt Soup with Greens,4.375,https://www.epicurious.com/recipes/food/views/chicken-and-spelt-soup-with-greens-56390070,broccoli|carrot|chicken,other
+Ricotta-Pumpkin Gnocchi With Brown Butter,3.125,https://www.epicurious.com/recipes/food/views/ricotta-pumpkin-gnocchi-with-brown-butter,broccoli|pasta,dinner
+Eggplant Parmesan,5.0,https://www.epicurious.com/recipes/food/views/eggplant-parmesan,basil|egg|eggplant|tomato,other
+Lemon Olive-Oil Cake,4.375,https://www.epicurious.com/recipes/food/views/lemon-olive-oil-cake,egg,other
+Pesto From the Sea,0.0,https://www.epicurious.com/recipes/food/views/pesto-from-the-sea,basil,other
+Slow-Roasted Chicken With All the Garlic,0.0,https://www.epicurious.com/recipes/food/views/slow-roasted-chicken-with-all-the-garlic,chicken|garlic|lemon,other
+Mint-Chocolate Ice Cream Sandwich Cake,4.375,https://www.epicurious.com/recipes/food/views/mint-chocolate-ice-cream-sandwich-cake,chocolate,other
+Toast with Tomato-Butter and Marjoram,0.0,https://www.epicurious.com/recipes/food/views/toast-with-tomato-butter-and-marjoram-56389812,tomato,lunch
+Quick-Pickled Carrots,0.0,https://www.epicurious.com/recipes/food/views/quick-pickled-carrots-56389447,carrot,other
+Strawberry-Cucumber Salad with Lemon Cream,5.0,https://www.epicurious.com/recipes/food/views/strawberry-cucumber-salad-with-lemon-cream-56389861,cucumber|strawberry,other
+Turkish Grilled Turkey or Chicken with Tangy Herbed Yogurt,0.0,https://www.epicurious.com/recipes/food/views/turkish-grilled-turkey-or-chicken-with-tangy-herbed-yogurt-51237070,garlic|turkey|yogurt,other
+Citrus-Brined Pork Loin with Peach Mustard,5.0,https://www.epicurious.com/recipes/food/views/citrus-brined-pork-loin-with-peach-mustard-51239860,lemon,other
+Classic Mayonnaise,5.0,https://www.epicurious.com/recipes/food/views/mayonnaise-recipe,egg,other
+Nachos,1.25,https://www.epicurious.com/recipes/food/views/nachos-51262690,cheese,lunch
+Wee Gazpacho,0.0,https://www.epicurious.com/recipes/food/views/wee-gazpacho-51262640,cucumber|tomato,other
+Baked Minty Rice with Feta and Pomegranate Relish,5.0,https://www.epicurious.com/recipes/food/views/baked-minty-rice-with-feta-and-pomegranate-relish,rice,other
+Summer Crudités with Bagna Cauda,0.0,https://www.epicurious.com/recipes/food/views/summer-crudites-with-bagna-cauda-56389893,carrot,other
+Elvis-Inspired Peanut Butter Banana Waffles,0.0,https://www.epicurious.com/recipes/food/views/elvis-peanut-butter-banana-waffles,banana,breakfast
+3-Ingredient Red Snapper With Green Sauce and Scallions,0.0,https://www.epicurious.com/recipes/food/views/3-ingredient-red-snapper-with-green-sauce-and-scallions,fish,dinner
+Four-Cheese Manicotti,3.75,https://www.epicurious.com/recipes/food/views/four-cheese-manicotti,cheese|pasta|tomato,dinner
+Miso-Turmeric Dressing,4.375,https://www.epicurious.com/recipes/food/views/miso-turmeric-dressing,carrot|ginger,other
+Whole Wheat-Apple Crisp,0.0,https://www.epicurious.com/recipes/food/views/whole-wheat-apple-crisp-56390133,apple,other
+Rosemary-Concord Shrub,0.0,https://www.epicurious.com/recipes/food/views/rosemary-concord-shrub-56389972,vodka,other
+Chicory-Apple Salad with Brown Butter Dressing,0.0,https://www.epicurious.com/recipes/food/views/chicory-apple-salad-with-brown-butter-dressing-56390055,apple,lunch
+Chicken and Couscous with a Punchy Relish,2.5,https://www.epicurious.com/recipes/food/views/chicken-and-couscous-with-a-punchy-relish-56389470,chicken,dinner
+New York Sour,0.0,https://www.epicurious.com/recipes/food/views/new-york-sour-cocktail,wine,other
+"""Brown on Blonde"" Blondies",0.0,https://www.epicurious.com/recipes/food/views/blondies,almond,other
+Nellie & Joe's Key Lime Pie,0.0,https://www.epicurious.com/recipes/food/views/nellie-and-joes-key-lime-pie,lime|milk,other
+"Lentils with Cucumbers, Chard, and Poached Egg",5.0,https://www.epicurious.com/recipes/food/views/-lentils-with-cucumbers-chard-and-poached-egg-51260640,cucumber|egg,breakfast
+Smoked Turkey with Hot Pepper Jelly Glaze,0.0,https://www.epicurious.com/recipes/food/views/smoked-turkey-with-hot-pepper-jelly-glaze-51258630,turkey|jam,other
+"Cod en Cocotte with Tomatoes, Olives & Chorizo",4.375,https://www.epicurious.com/recipes/food/views/cod-en-cocotte-with-tomatoes-olives-chorizo-56390077,potato,dinner
+Smoky Tangy Greens And Beans,0.0,https://www.epicurious.com/recipes/food/views/smoky-tangy-greens-and-beans,bacon,other
+Roasted Onions With Vinegar,0.0,https://www.epicurious.com/recipes/food/views/roasted-onions-with-vinegar,onion,other
+Buttery Roast Chicken,3.75,https://www.epicurious.com/recipes/food/views/ba-syn-buttery-roast-chicken,butter|chicken,dinner
+Crème Anglaise,4.375,https://www.epicurious.com/recipes/food/views/creme-anglaise,egg|milk,other
+"Kale, Pecorino, and Walnut Salad",0.0,https://www.epicurious.com/recipes/food/views/kale-pecorino-and-walnut-salad-51251210,cheese,other
+Long Bean Salad,0.0,https://www.epicurious.com/recipes/food/views/long-bean-salad-51239030,coconut,other
+Harissa-Crusted Swordfish,2.5,https://www.epicurious.com/recipes/food/views/ba-syn-harissa-crusted-swordfish,fish|lemon,dinner
+Tom Collins Bar,0.0,https://www.epicurious.com/recipes/food/views/tom-collins-bar-56389723,cucumber|gin|ginger|lemon|strawberry,other
+Ricotta Cheese,0.0,https://www.epicurious.com/recipes/food/views/ricotta-cheese-51252760,milk,other
+Hot White Russian,5.0,https://www.epicurious.com/recipes/food/views/hot-white-russian-200621,vodka|milk,other
+Cucumber Gin Cocktail,0.0,https://www.epicurious.com/recipes/food/views/cucumber-gin-cocktail,cucumber|gin|lime,other
+Butternut Squash Vegducken,3.75,https://www.epicurious.com/recipes/food/views/vegducken,eggplant,other
+Chocolate Syrup,2.5,https://www.epicurious.com/recipes/food/views/chocolate-syrup,chocolate,other
+Wassail,4.375,https://www.epicurious.com/recipes/food/views/hot-wassail-recipe,apple|cinnamon|egg,other
+Turkey Tetrazzini,3.75,https://www.epicurious.com/recipes/food/views/turkey-tetrazzini-13377,mushroom|pasta|turkey,other
+Sautéed Chicken Breasts With Country Ham and Sage Sauce,3.75,https://www.epicurious.com/recipes/food/views/sauteed-chicken-breasts-with-country-ham-and-sage-sauce,chicken|milk,dinner
+Noodle Kugel,4.375,https://www.epicurious.com/recipes/food/views/noodle-kugel,egg|pasta|milk,other
+Spiced Sweet Potato and Parsnip Tian,4.375,https://www.epicurious.com/recipes/food/views/spiced-sweet-potato-and-parsnip-tian,apple,other
+Chicken and Cucumber Salad with Yogurt Dressing,0.0,https://www.epicurious.com/recipes/food/views/chicken-and-cucumber-salad-with-yogurt-dressing-56389782,chicken|cucumber|yogurt,lunch
+Slow Cooker Calico Beans,0.0,https://www.epicurious.com/recipes/food/views/slow-cooker-calico-beans,bacon,dinner
+Chioggia Beet Borani with Feta and Toasted Sesame Seeds,0.0,https://www.epicurious.com/recipes/food/views/chioggia-beet-borani-with-feta-and-toasted-sesame-seeds-51243230,garlic|yogurt,other
+Gin Basil Smash,0.0,https://www.epicurious.com/recipes/food/views/gin-basil-smash,basil|gin|lemon,other
+Creamy Black Bean Spread,0.0,https://www.epicurious.com/recipes/food/views/creamy-black-bean-spread-56389830,onion,other
+Hawaiian Rib-Eye Steak,5.0,https://www.epicurious.com/recipes/food/views/hawaiian-rib-eye-steak,butter|ginger,dinner
+Super Green Smoothie Bowl With Matcha and Ginger,3.125,https://www.epicurious.com/recipes/food/views/super-green-smoothie-bowl-with-matcha-and-ginger-56389443,almond|avocado|ginger|spinach,breakfast
+Classic Daiquiri,4.375,https://www.epicurious.com/recipes/food/views/classic-daiquiri-235570,lime,other
+Luxe French Potatoes,4.375,https://www.epicurious.com/recipes/food/views/luxe-french-potatoes,cheese|potato|milk,dinner
+Gluten-Free Orange Almond Coconut Muffins,3.125,https://www.epicurious.com/recipes/food/views/gluten-free-orange-almond-coconut-muffins-56389508,almond|coconut,breakfast
+Grilled Tomatoes,0.0,https://www.epicurious.com/recipes/food/views/grilled-tomatoes-51239780,tomato,other
+Crab Fat-Caramel Wings,5.0,https://www.epicurious.com/recipes/food/views/crab-fat-caramel-wings-51248610,chicken|vodka,dinner
+Shrimp Toasts With Sesame Seeds and Scallions,4.375,https://www.epicurious.com/recipes/food/views/shrimp-toasts-with-sesame-seeds-and-scallions,chile pepper|shrimp,other
+Fried Squid With Aioli,0.0,https://www.epicurious.com/recipes/food/views/fried-squid-with-aioli,garlic,other
+Tomatoes in Chile-Fennel Oil,3.75,https://www.epicurious.com/recipes/food/views/tomatoes-in-chile-fennel-oil-56389727,tomato,other
+"Lebanese Tomato ""Salsa""",0.0,https://www.epicurious.com/recipes/food/views/lebanese-tomato-salsa-51239830,garlic|tomato,other
+Broccoli Rabe Crostini,0.0,https://www.epicurious.com/recipes/food/views/broccoli-rabe-crostini-51250240,bread|garlic,other
+Fried Potatoes with Tomato-Chipotle Sauce and Aïoli,5.0,https://www.epicurious.com/recipes/food/views/fried-potatoes-with-tomato-chipotle-sauce-and-aioli,chile pepper|garlic|potato|tomato,other
+"Crème Fraîche Potato Salad With Salmon Roe, Green Cabbage Slaw, and Smoked Salmon",0.0,https://www.epicurious.com/recipes/food/views/creme-fraiche-potato-salad-with-salmon-roe-green-cabbage-slaw-and-smoked-salmon,salmon,dinner
+Roasted Garlic Chili Sauce,0.0,https://www.epicurious.com/recipes/food/views/roasted-garlic-chili-sauce,chile pepper,other
+Milk-Braised Pork With Lemon and Sage,5.0,https://www.epicurious.com/recipes/food/views/milk-braised-pork-with-lemon-and-sage-recipe,lemon|milk,dinner
+Sweet Potato–Miso Pie With Chocolate-Sesame Crust,5.0,https://www.epicurious.com/recipes/food/views/sweet-potato-miso-pie-with-chocolate-sesame-crust,chocolate|milk,other
+Herby Black Rice Salad with Radishes and Ricotta Salata,5.0,https://www.epicurious.com/recipes/food/views/herby-black-rice-salad-with-radishes-and-ricotta-salata-56389760,almond|rice,lunch
+Mexican Chicken Sliders,0.0,https://www.epicurious.com/recipes/food/views/mexican-chicken-sliders-56389885,chicken,lunch
+Pumpkin Bread,5.0,https://www.epicurious.com/recipes/food/views/pumpkin-bread,bread,breakfast
+Leek and Cannellini Bean Soup,5.0,https://www.epicurious.com/recipes/food/views/leek-and-cannellini-bean-soup,carrot,other
+"Squid, Lemon, and Zucchini Blossom Fritto Misto",0.0,https://www.epicurious.com/recipes/food/views/squid-lemon-and-zucchini-blossom-fritto-misto,garlic|lemon,other
+Orange Chiffon Cake,4.375,https://www.epicurious.com/recipes/food/views/orange-chiffon-cake-11583,egg,other
+Swedish Cardamom Rolls,4.375,https://www.epicurious.com/recipes/food/views/swedish-cardamom-rolls-14327,bread|cinnamon|egg,breakfast
+Dai Due's Master Brined Chicken,3.75,https://www.epicurious.com/recipes/food/views/dai-dues-master-brined-chicken-56389987,chicken,dinner
+Smoked Fish Chowder,5.0,https://www.epicurious.com/recipes/food/views/smoked-fish-chowder,bacon|corn|fish|onion|potato|milk,other
+Weeknight Mapo Tofu With Ground Pork,5.0,https://www.epicurious.com/recipes/food/views/ba-syn-weeknight-mapo-tofu-with-ground-pork,chile pepper|ginger,dinner
+"Bucatini with Tomato, Guanciale, and Chile",5.0,https://www.epicurious.com/recipes/food/views/bucatini-with-tomato-guanciale-and-chile-51248450,pasta|tomato,other
+Blue Hawaiian,4.375,https://www.epicurious.com/recipes/food/views/blue-hawaiian-cocktail,coconut,other
+Moroccan Skirt Steak Salad With Chermoula,3.75,https://www.epicurious.com/recipes/food/views/moroccan-skirt-steak-salad-with-chermoula,cucumber,dinner
+Saffron Quinoa with Dried Cherries and Almonds,4.375,https://www.epicurious.com/recipes/food/views/saffron-quinoa-with-dried-cherries-and-almonds,almond|saffron,other
+Beef Bourguignon,3.75,https://www.epicurious.com/recipes/food/views/beef-bourguignon-56389455,beef|mushroom|potato,other
+Salmon Tartare,5.0,https://www.epicurious.com/recipes/food/views/salmon-tartare-365150,fish|lime|salmon,other
+Corn and Zucchini Salad with Feta,5.0,https://www.epicurious.com/recipes/food/views/corn-and-zucchini-salad-with-feta-51242120,corn|zucchini,lunch
+Preserved Lemons,4.375,https://www.epicurious.com/recipes/food/views/preserved-lemons-231570,lemon,other
+T-Bone Steak with Thyme and Garlic Butter,5.0,https://www.epicurious.com/recipes/food/views/t-bone-steak-with-thyme-and-garlic-butter-56390091,garlic,other
+Sicilian-Style Pasta with Sardines,4.375,https://www.epicurious.com/recipes/food/views/sicilian-style-pasta-with-sardines-106272,fish|pasta|saffron,other
+Chicken Tortilla Soup,5.0,https://www.epicurious.com/recipes/food/views/chicken-tortilla-soup-51262770,chicken|onion|tomato,lunch
+Sloppy Joes,3.75,https://www.epicurious.com/recipes/food/views/ba-syn-sloppy-joe-recipe,beef|onion|tomato,other
+Chineasy Cucumber Salad,4.375,https://www.epicurious.com/recipes/food/views/chineasy-cucumber-salad-lucky-peach-recipe,cucumber,other
+3-Ingredient Peanut Butter Cookies,5.0,https://www.epicurious.com/recipes/food/views/3-ingredient-peanut-butter-cookies,egg,other
+"Blackberry ""Cobbler"" Maguire",4.375,https://www.epicurious.com/recipes/food/views/blackberry-cobbler-maguire-12382,cinnamon,other
+Gazpacho,4.375,https://www.epicurious.com/recipes/food/views/ba-syn-summer-gazpacho,cucumber|tomato,other
+Vanilla Chai Cupcakes,0.0,https://www.epicurious.com/recipes/food/views/vegan-vanilla-chai-cupcakes,cinnamon|ginger,other
+Spanish-Style Fried Chicken With Grilled Avocado,5.0,https://www.epicurious.com/recipes/food/views/spanish-style-fried-chicken-with-grilled-avocado,chicken,other
+Ribollita with Italian Sausage,5.0,https://www.epicurious.com/recipes/food/views/ribollita-with-italian-sausage-51263630,carrot,lunch
+Hasselback Potatoes,3.125,https://www.epicurious.com/recipes/food/views/hasselback-potatoes,potato,other
+Grilled Asparagus and Spring Onions With Lemon Dressing,2.5,https://www.epicurious.com/recipes/food/views/grilled-asparagus-and-spring-onions-with-lemon-dressing,lemon,other
+Miso-Rubbed Turkey with Turkey Gravy,5.0,https://www.epicurious.com/recipes/food/views/miso-rubbed-turkey-with-turkey-gravy-232984,turkey,dinner
+"Cranberry Chutney With Orange, Figs, and Mustard",3.75,https://www.epicurious.com/recipes/food/views/ba-syn-cranberry-chutney-with-orange-figs-and-mustard,ginger,other
+Grilled Kielbasa Tacos,3.125,https://www.epicurious.com/recipes/food/views/grilled-kielbasa-sausage-tacos,onion,other
+"Herb Salad with Pistachios, Fennel, and Horseradish",3.75,https://www.epicurious.com/recipes/food/views/herb-salad-with-pistachios-fennel-and-horseradish-51255270,lettuce,other
+Root Vegetable and Farmers Cheese Galette,5.0,https://www.epicurious.com/recipes/food/views/root-vegetable-and-farmers-cheese-galette-51259700,cheese,other
+The Ultimate Bolognese Sauce,3.125,https://www.epicurious.com/recipes/food/views/the-ultimate-bolognese-sauce-56389400,tomato,other
+Spicy Grilled Chicken with Lemon and Parsley,3.75,https://www.epicurious.com/recipes/food/views/spicy-grilled-chicken-with-lemon-and-parsley-56389666,chicken,other
+French Spiced Bread,5.0,https://www.epicurious.com/recipes/food/views/french-spiced-bread,almond|bread|cinnamon|ginger,other
+Vinegar-Marinated Chicken with Buttered Greens and Radishes,4.375,https://www.epicurious.com/recipes/food/views/vinegar-marinated-chicken-with-buttered-greens-and-radishes-56389531,chicken,dinner
+Yogurt Marinated Grilled Chicken,4.375,https://www.epicurious.com/recipes/food/views/yogurt-marinated-grilled-chicken-56389989,chicken|yogurt,dinner
+Turkey Shawarma With Crunchy Vegetables,0.0,https://www.epicurious.com/recipes/food/views/turkey-shawarma-with-crunchy-vegetables,cucumber|turkey|yogurt,other
+Charred Scallion Butter,0.0,https://www.epicurious.com/recipes/food/views/charred-scallion-butter,butter|fish|lime,other
+Butternut Squash and Apple Soup,3.75,https://www.epicurious.com/recipes/food/views/butternut-squash-soup-apple-bacon-recipe,apple,other
+Baja Fish Tacos,4.375,https://www.epicurious.com/recipes/food/views/baja-fish-tacos,fish,lunch
+Garlic Broth,3.75,https://www.epicurious.com/recipes/food/views/ba-syn-garlic-broth,garlic,other
+Crispy Salt-and-Pepper Chicken Skin,0.0,https://www.epicurious.com/recipes/food/views/crispy-salt-and-pepper-chicken-skin-56390108,chicken,other
+3-Ingredient Steak With Crispy Parmesan Potatoes,4.375,https://www.epicurious.com/recipes/food/views/3-ingredient-steak-with-crispy-parmesan-potatoes,potato,dinner
+Ginger Pudding,1.25,https://www.epicurious.com/recipes/food/views/easy-ginger-pudding,ginger|milk,other
+Mulled Apple Cider with Orange and Ginger,5.0,https://www.epicurious.com/recipes/food/views/mulled-apple-cider-with-orange-and-ginger-200609,apple|cinnamon|ginger,other
+Twice-Roasted Sweet Potatoes With Hot Honey,5.0,https://www.epicurious.com/recipes/food/views/twice-roasted-sweet-potatoes-with-hot-honey,chile pepper|honey,other
+Rouille,5.0,https://www.epicurious.com/recipes/food/views/rouille-sauce,garlic,other
+Horseradish-Yogurt Sauce,0.0,https://www.epicurious.com/recipes/food/views/horseradish-yogurt-sauce,garlic|yogurt,other
+Coriander Chicken Thighs with Miso-Glazed Root Vegetables,4.375,https://www.epicurious.com/recipes/food/views/coriander-chicken-thighs-with-miso-glazed-root-vegetables-51248820,carrot|chicken|honey,dinner
+Pastitsio,3.125,https://www.epicurious.com/recipes/food/views/ba-syn-pastitsio,cheese|pasta,other
+Grilled Scallops with Lemony Salsa Verde,5.0,https://www.epicurious.com/recipes/food/views/ba-syn-grilled-scallops-lemony-salsa-verde,lemon,other
+Marbled Mint-Chocolate Pudding,3.75,https://www.epicurious.com/recipes/food/views/marbled-mint-chocolate-pudding-51263850,chocolate|milk,other
+"Linguine with Pancetta, Peas, and Zucchini",4.375,https://www.epicurious.com/recipes/food/views/linguine-with-pancetta-peas-and-zucchini-56389446,pasta,lunch
+Red Snapper With Coconut-Clam Broth,0.0,https://www.epicurious.com/recipes/food/views/red-snapper-with-coconut-clam-broth,coconut,lunch
+Pork Walnut Stuffing with Squash and Sage,3.75,https://www.epicurious.com/recipes/food/views/pork-walnut-stuffing-with-squash-and-sage,carrot|onion,other
+Shawarma-Spiced Braised Leg of Lamb,3.125,https://www.epicurious.com/recipes/food/views/shawarma-spiced-braised-leg-of-lamb,chile pepper|cinnamon|tomato,other
+Sweet Potato and Caramelized Onion Hash with Baked Eggs,5.0,https://www.epicurious.com/recipes/food/views/sweet-potato-and-caramelized-onion-hash-with-baked-eggs-51256840,egg|onion,other
+Vegan Chocolate Tart With Salted Oat Crust,4.375,https://www.epicurious.com/recipes/food/views/vegan-chocolate-tart-with-salted-oat-crust-56390114,chocolate,other
+Green Curry Paste,0.0,https://www.epicurious.com/recipes/food/views/green-thai-curry-paste,chile pepper|garlic|ginger,other
+Carrot Tart with Ricotta and Herbs,0.0,https://www.epicurious.com/recipes/food/views/carrot-tart-with-ricotta-and-herbs-56389377,carrot,other
+Chocolate Chunk Share Cookie,5.0,https://www.epicurious.com/recipes/food/views/chocolate-chunk-share-cookie-56390161,chocolate,other
+Strawberry Rhubarb Crumble Smoothie,0.0,https://www.epicurious.com/recipes/food/views/strawberry-rhubarb-crumble-smoothie-51258030,strawberry,breakfast
+Apple Bok Choy Salad,5.0,https://www.epicurious.com/recipes/food/views/apple-bok-choy-salad-56389418,apple|carrot|onion,lunch
+Campari Affogato With Lemon Sorbet,0.0,https://www.epicurious.com/recipes/food/views/campari-affogato-with-lemon-sorbet,lemon,other
+Strawberry Vinegar,5.0,https://www.epicurious.com/recipes/food/views/strawberry-vinegar-56389924,strawberry,other
+Hot-Smoked Salmon with Tarragon Crème Fraîche,0.0,https://www.epicurious.com/recipes/food/views/hot-smoked-salmon-with-tarragon-creme-fraiche-56389865,salmon,other
+The Boy Scouts Campfire Quesadilla,0.0,https://www.epicurious.com/recipes/food/views/the-boy-scouts-campfire-quesadilla-56389770,chicken,lunch
+Vanilla Sugar (Vanillezucker),0.0,https://www.epicurious.com/recipes/food/views/vanilla-sugar-vanillezucker,vanilla,other
+Diner-Style Rice Pudding,4.375,https://www.epicurious.com/recipes/food/views/best-rice-pudding,rice|milk,other
+Falafel-Spiced Tomatoes and Chickpeas on Flatbread,5.0,https://www.epicurious.com/recipes/food/views/falafel-spiced-tomatoes-and-chickpeas-on-flatbread-56389870,cucumber|tomato|yogurt,lunch
+"Wonton Soup With Mushroom-Zucchini ""Meatballs""",3.125,https://www.epicurious.com/recipes/food/views/wonton-soup-with-mushroom-zucchini-meatballs,ginger|mushroom|zucchini,dinner
+Simple Lemon Dressing,0.0,https://www.epicurious.com/recipes/food/views/simple-lemon-dressing-56389465,lemon,other
+Banoffee Pie,3.125,https://www.epicurious.com/recipes/food/views/banoffee-pie-recipe,banana,other
+Roast Pork Belly Toasts with Blood-Orange BBQ Sauce and Pickled Red Onion,5.0,https://www.epicurious.com/recipes/food/views/roast-pork-belly-toasts-with-blood-orange-bbq-sauce-and-pickled-red-onion-51259690,bread|onion,other
+Apricot-Almond Gift Bread,0.0,https://www.epicurious.com/recipes/food/views/apricot-almond-gift-bread-240346,almond|bread,breakfast
+Gravy,5.0,https://www.epicurious.com/recipes/food/views/gravy-51257470,carrot|onion|turkey,other
+Shrimp-Salad Tostadas with Tomatoes and Cucumber,0.0,https://www.epicurious.com/recipes/food/views/shrimp-salad-tostadas-with-tomatoes-and-cucumber-56389832,shrimp,lunch
+Asian Rice Noodle Salad,0.0,https://www.epicurious.com/recipes/food/views/asian-rice-noodle-salad,ginger|rice,dinner
+Mustard Seed Gravy,0.0,https://www.epicurious.com/recipes/food/views/mustard-seed-gravy,chicken|garlic|turkey,other
+Margarita,3.75,https://www.epicurious.com/recipes/food/views/margarita-tequila-cocktail,lime,other
+"Thai Coconut, Broccoli and Coriander Soup",4.375,https://www.epicurious.com/recipes/food/views/thai-coconut-broccoli-and-coriander-soup-56390092,coconut|spinach,dinner
+Quick-Pickled Strawberries,0.0,https://www.epicurious.com/recipes/food/views/quick-pickled-strawberries,strawberry,breakfast
+Creamed Pearl Onions and Fennel with Crispy Spiced Breadcrumbs,2.5,https://www.epicurious.com/recipes/food/views/creamed-pearl-onions-and-fennel-with-crispy-spiced-breadcrumbs,onion|milk,other
+Spicy Lobster Pasta,5.0,https://www.epicurious.com/recipes/food/views/spicy-lobster-pasta-51241830,pasta|tomato,other
+Roasted Carrots and Parsnips with Citrus Butter,5.0,https://www.epicurious.com/recipes/food/views/roasted-carrots-and-parsnips-with-citrus-butter-51262740,carrot,other
+Ratatouille Sandwich,0.0,https://www.epicurious.com/recipes/food/views/ratatouille-sandwich-56389613,eggplant|onion|tomato,lunch
+Pine Nut and Feta Cheese Ball,3.125,https://www.epicurious.com/recipes/food/views/pine-nut-and-feta-cheese-ball-51252360,cheese,other
+Whole-Egg Lemon Buttercream,3.75,https://www.epicurious.com/recipes/food/views/whole-egg-lemon-buttercream-56389523,lemon,other
+Shakshuka (Baked Eggs With Spicy Tomato Sauce),0.0,https://www.epicurious.com/recipes/food/views/shakshuka-baked-eggs-with-spicy-tomato-sauce,egg|tomato,dinner
+"Udon Noodles with Shrimp, Snow Peas, and Peanuts",4.375,https://www.epicurious.com/recipes/food/views/udon-noodles-with-shrimp-snow-peas-and-peanuts-56389801,shrimp,lunch
+Caramelized Onions,0.0,https://www.epicurious.com/recipes/food/views/step-by-step-caramelized-onions,onion,other
+"Grilled Corn, Zucchini, and Black Bean Quesadillas",4.375,https://www.epicurious.com/recipes/food/views/grilled-corn-zucchini-and-black-bean-quesadillas-56389624,avocado|tomato,lunch
+Truffled Toast with Radicchio and Egg,3.75,https://www.epicurious.com/recipes/food/views/truffled-toast-with-radicchio-and-egg-236003,cheese,other
+Petit Trois's French Onion Soup,0.0,https://www.epicurious.com/recipes/food/views/petit-troiss-french-onion-soup-56389985,carrot|cheese|garlic|onion,other
+Charred Rosemary–Infused Vodka,0.0,https://www.epicurious.com/recipes/food/views/charred-rosemary-infused-vodka-51259250,vodka,other
+Sautéed Collard Greens with Slab Bacon,0.0,https://www.epicurious.com/recipes/food/views/sauteed-collard-greens-with-slab-bacon,bacon,other
+Spicy Garlic Pickles,1.25,https://www.epicurious.com/recipes/food/views/spicy-garlic-pickles-56389774,chile pepper|garlic|mushroom,other
+Steak On a Hot Rock with Wild Herb Butter,0.0,https://www.epicurious.com/recipes/food/views/steak-on-a-hot-rock-with-wild-herb-butter-56389757,butter|garlic,dinner
+"Crab With Romaine, Dill Sauce, and Sunflower Seeds",0.0,https://www.epicurious.com/recipes/food/views/crab-with-romaine-dill-sauce-and-sunflower-seeds,lettuce,other
+Caramel Sauce,5.0,https://www.epicurious.com/recipes/food/views/caramel-sauce-ken-haedrich,milk,other
+"Sausage, Greens, and Beans Pasta",4.375,https://www.epicurious.com/recipes/food/views/sausage-greens-and-beans-pasta,pasta,other
+"Mixed Beans with Peanuts, Ginger, and Lime",5.0,https://www.epicurious.com/recipes/food/views/mixed-beans-with-peanuts-ginger-and-lime-56389867,ginger|lime,other
+Tiny Corn Muffins,1.875,https://www.epicurious.com/recipes/food/views/tiny-corn-muffins-51262720,bread,other
+Chiles Rellenos,3.75,https://www.epicurious.com/recipes/food/views/chiles-rellenos-cheese-stuffed-poblano-peppers,cheese|pepper,other
+Blackened Leeks With Asparagus and Boiled Eggs,0.0,https://www.epicurious.com/recipes/food/views/blackened-leeks-with-asparagus-and-boiled-eggs,egg,other
+Steamed Clams With Chickpeas and Green Garlic,5.0,https://www.epicurious.com/recipes/food/views/steamed-clams-with-chickpeas-and-green-garlic,garlic|lemon,dinner
+Braised Artichokes With Tomatoes and Mint,0.0,https://www.epicurious.com/recipes/food/views/braised-artichokes-with-tomatoes-and-mint,lemon|tomato,other
+"Caramelized Garlic, Spinach, and Cheddar Tart",4.375,https://www.epicurious.com/recipes/food/views/caramelized-garlic-spinach-and-cheddar-tart-51263670,egg|spinach,breakfast
+"Pasta with Grilled Sausage, Peppers and Eggplant",5.0,https://www.epicurious.com/recipes/food/views/pasta-with-grilled-sausage-peppers-and-eggplant-51241410,eggplant|pasta,other
+Ode to Halo-Halo,1.25,https://www.epicurious.com/recipes/food/views/ode-to-halo-halo,banana|coconut,other
+Roast Half Chicken With Cashew Tarator and Celery,0.0,https://www.epicurious.com/recipes/food/views/roast-half-chicken-with-cashew-tarator-and-celery,chicken,dinner
+"Cauliflower ""Rice"" Tabbouleh",4.375,https://www.epicurious.com/recipes/food/views/cauliflower-rice-tabbouleh,cucumber|tomato,lunch
+Yogurt-Lime Sorbet,5.0,https://www.epicurious.com/recipes/food/views/yogurt-lime-sorbet-51245250,lime|vanilla,other
+Lemon Cream + Lavender Sugar,0.0,https://www.epicurious.com/recipes/food/views/lemon-cream-lavender-sugar-56389719,lemon|milk,other
+Carrot Pancakes with Salted Yogurt,3.75,https://www.epicurious.com/recipes/food/views/carrot-pancakes-with-salted-yogurt-51236280,carrot,breakfast
+Coconut Macaroons,2.5,https://www.epicurious.com/recipes/food/views/coconut-macaroons,chocolate|coconut|egg,other
+Frozen Watermelon Margarita,5.0,https://www.epicurious.com/recipes/food/views/frozen-watermelon-margarita,lime,other
+Apricot-Mustard Baked Chicken,4.375,https://www.epicurious.com/recipes/food/views/apricot-mustard-baked-chicken-56390038,chicken,dinner
+Blueberry and Corn Crisp,4.375,https://www.epicurious.com/recipes/food/views/ba-syn-blueberry-and-corn-crisp,corn,other
+Zucchini-Herb Fritters with Garlic Yogurt,5.0,https://www.epicurious.com/recipes/food/views/zucchini-herb-fritters-with-garlic-yogurt-56389547,yogurt|zucchini,other
+Crispiest Potato Chips,4.375,https://www.epicurious.com/recipes/food/views/crispiest-potato-chips-51252630,potato,other
+Roast Chicken with Rhubarb Butter and Asparagus,5.0,https://www.epicurious.com/recipes/food/views/roast-chicken-with-rhubarb-butter-and-asparagus-56389535,chicken|lemon,dinner
+Almond Tart with Stone Fruit and Lime Meringue,0.0,https://www.epicurious.com/recipes/food/views/almond-tart-with-stone-fruit-and-lime-meringue-56389902,almond,other
+Leg of Lamb With Garlic and Rosemary,5.0,https://www.epicurious.com/recipes/food/views/leg-of-lamb-with-garlic-and-rosemary-105020,garlic,other
+"Crunchy Turnip, Apple, and Brussels Sprout Slaw",3.75,https://www.epicurious.com/recipes/food/views/crunchy-turnip-apple-and-brussels-sprout-slaw-51260300,apple,lunch
+French Buttercream,5.0,https://www.epicurious.com/recipes/food/views/french-buttercream,butter,other
+3-Ingredient Cacio e Pepe (Pasta With Cheese and Pepper),3.75,https://www.epicurious.com/recipes/food/views/3-ingredient-cacio-e-pepe-pasta-with-cheese-and-pepper,cheese|pasta|pepper,dinner
+Tadka Dhal,3.125,https://www.epicurious.com/recipes/food/views/tadka-dhal,garlic|ginger,dinner
+"Crispy Chicken Stew With Lemon, Artichokes, Capers, and Olives",3.75,https://www.epicurious.com/recipes/food/views/crispy-chicken-stew-with-lemon-artichokes-capers-and-olives,chicken,other
+Shrimp Salad with Cucumber and Fennel,4.375,https://www.epicurious.com/recipes/food/views/shrimp-salad-with-cucumber-and-fennel-56389729,cucumber|shrimp,lunch
+"French Bread Pizzas With Ricotta, Roasted Tomatoes, and Pesto",5.0,https://www.epicurious.com/recipes/food/views/french-bread-pizzas-with-ricotta-roasted-tomatoes-and-pesto-56390007,tomato,lunch
+Strip Steak With Lemony Yogurt and Radishes,4.375,https://www.epicurious.com/recipes/food/views/strip-steak-with-lemony-yogurt-and-radishes,yogurt,dinner
+Easy Fish Tacos,3.75,https://www.epicurious.com/recipes/food/views/fish-tacos,fish|lime|onion|tomato,other
+Bittersweet Chocolate Truffles,4.375,https://www.epicurious.com/recipes/food/views/bittersweet-chocolate-truffles,chocolate,other
+Grilled Beef Skirt Steak With Onion Marinade,0.0,https://www.epicurious.com/recipes/food/views/grilled-beef-skirt-steak-with-onion-marinade,beef|onion,dinner
+3-Ingredient Thanksgiving Turkey With Orange and Sage,3.75,https://www.epicurious.com/recipes/food/views/3-ingredient-thanksgiving-turkey-with-orange-and-sage,turkey,other
+Chorizo Bolognese with Buffalo Mozzarella,3.75,https://www.epicurious.com/recipes/food/views/chorizo-bolognese-with-buffalo-mozzarella-56390074,pasta|tomato,lunch
+Slow Cooker Amaretto-Poached Peaches,5.0,https://www.epicurious.com/recipes/food/views/slow-cooker-amaretto-poached-peaches,basil,other
+Almond Aioli,0.0,https://www.epicurious.com/recipes/food/views/almond-aioli,almond,other
+Green Bean and Tomato Salad with Buttermilk Dressing,0.0,https://www.epicurious.com/recipes/food/views/green-bean-and-tomato-salad-with-buttermilk-dressing-51245260,tomato,other
+Gratineed Gnocchi with Spinach and Ricotta,3.75,https://www.epicurious.com/recipes/food/views/gratineed-gnocchi-with-spinach-and-ricotta-234669,pasta|potato|spinach|milk,other
+Dinner Rolls Six Ways,5.0,https://www.epicurious.com/recipes/food/views/dinner-rolls-six-ways,bread|garlic,dinner
+Coconut Rice,4.375,https://www.epicurious.com/recipes/food/views/coconut-rice-leela-punyaratabandhu,coconut|rice,other
+Bacon Jalapeño Popcorn,0.0,https://www.epicurious.com/recipes/food/views/bacon-jalapeno-popcorn,bacon|chile pepper|corn,other
+"Lime, Ginger, and Lemongrass Sorbet",3.75,https://www.epicurious.com/recipes/food/views/lime-ginger-and-lemongrass-sorbet-56389791,ginger,other
+Salsa Verde With Toasted Breadcrumbs,0.0,https://www.epicurious.com/recipes/food/views/salsa-verde-with-toasted-breadcrumbs,bread|garlic,other
+White Russian,1.25,https://www.epicurious.com/recipes/food/views/white-russian-simonson-3-ingredient-cocktails,vodka|milk,other
+Winter Squash and Short-Rib Enchiladas,5.0,https://www.epicurious.com/recipes/food/views/winter-squash-and-short-rib-enchiladas,beef|cheese,dinner
+Raspberry Lemonade,3.75,https://www.epicurious.com/recipes/food/views/raspberry-lemonade,lemon,other
+Grilled Oregano Chicken,5.0,https://www.epicurious.com/recipes/food/views/grilled-oregano-chicken-56389728,chicken|tomato,other
+Mussels in Light Broth,0.0,https://www.epicurious.com/recipes/food/views/mussels-in-light-broth,garlic|tomato,dinner
+3-Ingredient Pesto Fried Chicken,0.0,https://www.epicurious.com/recipes/food/views/3-ingredient-pesto-fried-chicken,basil|chicken,dinner
+Zucchini Salad With Ajo Blanco Dressing & Spiced Nuts,0.0,https://www.epicurious.com/recipes/food/views/zucchini-salad-with-ajo-blanco-dressing-spiced-nuts-56389847,almond|zucchini,lunch
+Mexican Rice Balls,0.0,https://www.epicurious.com/recipes/food/views/mexican-rice-balls-51261230,cheese|rice,other
+Crispy Spiced Potato Wedges,0.0,https://www.epicurious.com/recipes/food/views/crispy-spiced-potato-wedges-56390102,potato,other
+Mexican-Style Spicy Sweet Potato and Chicken Bowl,1.25,https://www.epicurious.com/recipes/food/views/mexican-style-spicy-sweet-potato-and-chicken-bowl,avocado|chicken,dinner
+"Tortellini with Italian Sausage, Fennel, and Mushroom",4.375,https://www.epicurious.com/recipes/food/views/tortellini-with-italian-sausage-fennel-and-mushroom-362553,mushroom|pasta|spinach|milk,dinner
+Ancho Chile–Rubbed Grilled Corn,0.0,https://www.epicurious.com/recipes/food/views/ancho-chile-rubbed-grilled-corn,cheese|chile pepper|corn|lime,other
+Maple-Roasted Tomato Toast with Goat Cheese and Mint,4.375,https://www.epicurious.com/recipes/food/views/maple-roasted-tomato-toast-with-goat-cheese-and-mint-56389824,tomato,lunch
+Corn and Jalapeño Chili Flatbread,0.0,https://www.epicurious.com/recipes/food/views/corn-and-jalapeno-chili-flatbread-56390076,corn,other
+Stewed Cannellini Beans With Chiles and Thyme,0.0,https://www.epicurious.com/recipes/food/views/stewed-cannellini-beans-with-chiles-and-thyme,chile pepper|garlic,dinner
+Pizza Sauce,3.75,https://www.epicurious.com/recipes/food/views/pizza-sauce-56390041,tomato,other
+Deviled Green Eggs With Roasted Red Pepper and Capers,5.0,https://www.epicurious.com/recipes/food/views/deviled-green-eggs-with-roasted-red-pepper-and-capers,egg,other
+Fudgy Chocolate Banana Flax Muffins,5.0,https://www.epicurious.com/recipes/food/views/fudgy-chocolate-banana-flax-muffins,banana|chocolate,breakfast
+"Fettuccine with Asparagus, Beet Green Pesto, and Poached Egg",3.75,https://www.epicurious.com/recipes/food/views/fettuccine-with-asparagus-beet-green-pesto-and-poached-egg-56389490,pasta,lunch
+Grilled Halloumi With Watercress,0.0,https://www.epicurious.com/recipes/food/views/ba-syn-grilled-halloumi-with-watercress,cheese|lemon,lunch
+Spiced Poached Pears with Crème Fraîche and Amaretto Cookies,4.375,https://www.epicurious.com/recipes/food/views/spiced-poached-pears-with-creme-fraiche-and-amaretto-cookies-51255330,cinnamon|vanilla|yogurt,other
+Panzanella Tomato Toast with Crispy Capers and Basil Leaves,0.0,https://www.epicurious.com/recipes/food/views/panzanella-tomato-toast-with-crispy-capers-and-basil-leaves-56389826,basil|cucumber|tomato,breakfast
+Ultimate Hydrating Iced Tea,0.0,https://www.epicurious.com/recipes/food/views/ultimate-hydrating-iced-tea,cucumber,other
+"Seared Scallops With Mint, Peas, and Bacon",4.375,https://www.epicurious.com/recipes/food/views/seared-scallops-with-mint-peas-and-bacon,bacon,dinner
+Chicken Schnitzel with Chile Cherry Tomatoes and Mozzarella,0.0,https://www.epicurious.com/recipes/food/views/chicken-schnitzel-with-chile-cherry-tomatoes-and-mozzarella-56390069,chicken|tomato,lunch
+Wok-Fried Rice Noodles with Chicken and Squid,0.0,https://www.epicurious.com/recipes/food/views/wok-fried-rice-noodles-with-chicken-and-squid-56389545,chicken,lunch
+Green Beans With Mushroom XO Sauce,0.0,https://www.epicurious.com/recipes/food/views/green-beans-with-mushroom-xo-sauce,chile pepper|mushroom,other
+Slow-Cooked Garlicky Greens,0.0,https://www.epicurious.com/recipes/food/views/slow-cooked-garlicky-greens,chile pepper|garlic,other
+"Zucchini ""Noodles"" With Eggplant and Tomatoes",4.375,https://www.epicurious.com/recipes/food/views/zucchini-noodles-with-eggplant-and-tomatoes,eggplant|pasta|tomato|zucchini,dinner
+Vegetarian Spring Rolls,0.0,https://www.epicurious.com/recipes/food/views/vegetarian-spring-rolls-56389478,carrot|mushroom|onion,lunch
+Chocolate-Chicory Sauce,2.5,https://www.epicurious.com/recipes/food/views/chocolate-chicory-sauce-51256690,chocolate,dinner
+"Lobster Catalan, Revisited",0.0,https://www.epicurious.com/recipes/food/views/lobster-catalan-revisited,tomato,other
+Kung Pao Chicken,5.0,https://www.epicurious.com/recipes/food/views/kung-pao-chicken,chicken|chile pepper,dinner
+Seedy Oat Crackers,3.75,https://www.epicurious.com/recipes/food/views/seedy-oat-crackers,bread,other
+Our Favorite Cinnamon Rolls,5.0,https://www.epicurious.com/recipes/food/views/our-favorite-cinnamon-rolls-51251020,cinnamon,breakfast
+Sweet Corn Ice Cream With Butterscotch,5.0,https://www.epicurious.com/recipes/food/views/sweet-corn-ice-cream-with-butterscotch,corn|milk,other
+Steakhouse Salad with Red Chile Dressing and Peanuts,5.0,https://www.epicurious.com/recipes/food/views/steakhouse-salad-with-red-chile-dressing-and-peanuts-56389405,cucumber|lettuce,lunch
+"Hibiscus, Orange, and Vanilla Agua Fresca",0.0,https://www.epicurious.com/recipes/food/views/hibiscus-orange-and-vanilla-agua-fresca,chile pepper|vanilla,other
+Artichoke and Feta Tarts,4.375,https://www.epicurious.com/recipes/food/views/artichoke-and-feta-tarts-51160680,milk,other
+Iron-Skillet Cornbread,5.0,https://www.epicurious.com/recipes/food/views/hillstone-iron-skillet-cornbread,bread|cheese|chile pepper|corn,other
+Herb-and-Garlic Rye Breadcrumbs,0.0,https://www.epicurious.com/recipes/food/views/herb-and-garlic-rye-breadcrumbs,bread,other
+Strozzapreti with Mushrooms and Ricotta,4.375,https://www.epicurious.com/recipes/food/views/strozzapreti-with-mushrooms-and-ricotta-51245810,mushroom,other
+Savoy Cabbage Wedges With Buttermilk Dressing,0.0,https://www.epicurious.com/recipes/food/views/savoy-cabbage-wedges-with-buttermilk-dressing,yogurt,lunch
+Chile-Rubbed Turkey,5.0,https://www.epicurious.com/recipes/food/views/chile-rubbed-turkey-51198910,chile pepper|pepper|turkey,dinner
+Strawberry Cream Cheese Waffle Sandwiches,0.0,https://www.epicurious.com/recipes/food/views/strawberry-cream-cheese-waffle-sandwiches-56389889,strawberry,other
+Beef Stew in the Crock Pot,4.375,https://www.epicurious.com/recipes/food/views/beef-stew-in-the-crock-pot-51262880,beef|carrot|onion,lunch
+3-Ingredient Gingersnap Icebox Cake,0.0,https://www.epicurious.com/recipes/food/views/3-ingredient-gingersnap-icebox-cake,ginger|milk,other
+Fennel Gratin with Walnut-Thyme Breadcrumbs,5.0,https://www.epicurious.com/recipes/food/views/fennel-gratin-with-walnut-thyme-breadcrumbs,onion,other
+Poblano-Cilantro Relish,0.0,https://www.epicurious.com/recipes/food/views/poblano-cilantro-relish-51240010,chile pepper,other
+Turmeric-Ginger Tonic With Chia Seeds,0.0,https://www.epicurious.com/recipes/food/views/turmeric-ginger-tonic-with-chia-seeds,ginger|honey,other
+Salt-As-You-Go Pasta,5.0,https://www.epicurious.com/recipes/food/views/salt-as-you-go-pasta,broccoli|garlic|pasta,dinner
+Yellow Chicken Adobo,3.75,https://www.epicurious.com/recipes/food/views/yellow-chicken-adobo,chicken|coconut|ginger,dinner
+Meyer Lemon Bars,3.75,https://www.epicurious.com/recipes/food/views/meyer-lemon-bars-51256850,lemon,other
+Honey-Glazed Carrots with Carrot Top Gremolata,5.0,https://www.epicurious.com/recipes/food/views/honey-glazed-carrots-with-carrot-top-gremolata,carrot,dinner
+Fried Chicken Thighs with Cheesy Grits,0.0,https://www.epicurious.com/recipes/food/views/fried-chicken-thighs-with-cheesy-grits,cheese|chicken,dinner
+Papadums With Whipped Dal,0.0,https://www.epicurious.com/recipes/food/views/papadums-with-whipped-dal,ginger,other
+3-Ingredient Shakshuka,3.125,https://www.epicurious.com/recipes/food/views/3-ingredient-shakshuka,cheese|egg|tomato,breakfast
+Black Barley With Mushroom Broth,0.0,https://www.epicurious.com/recipes/food/views/black-barley-with-mushroom-broth,mushroom,other
+Buttermilk Fried Chicken,0.0,https://www.epicurious.com/recipes/food/views/buttermilk-fried-chicken,chicken,dinner
+French Toast Fingers With Chocolate Hazelnut Spread and Blueberries,0.0,https://www.epicurious.com/recipes/food/views/french-toast-fingers-with-chocolate-hazelnut-spread-and-blueberries,bread|chocolate,other
+Boathouse Punch,0.0,https://www.epicurious.com/recipes/food/views/boathouse-punch-56389846,gin,other
+"Peanut Butter, Banana, and Jelly ""Ice Cream""",0.0,https://www.epicurious.com/recipes/food/views/peanut-butter-banana-and-jelly-ice-cream-56389940,banana,other
+Clover Leaf,0.0,https://www.epicurious.com/recipes/food/views/clover-leaf-cocktail,egg|gin|lime,other
+"Microwave Lasagna With Spinach, Mushrooms, and Three Cheeses",3.75,https://www.epicurious.com/recipes/food/views/microwave-lasagna-with-spinach-mushrooms-and-three-cheeses,cheese|mushroom|pasta|spinach|tomato,dinner
+Spicy Broccoli Rabe with Parmesan and Pine Nuts,5.0,https://www.epicurious.com/recipes/food/views/spicy-broccoli-rabe-with-parmesan-and-pine-nuts-51243810,garlic,other
+Lemony Salsa Verde,3.75,https://www.epicurious.com/recipes/food/views/lemony-salsa-verde-56389680,lemon,other
+3-Ingredient Chicken Breasts Stuffed With Ham and Cheese,0.0,https://www.epicurious.com/recipes/food/views/3-ingredient-chicken-breasts-stuffed-with-ham-and-cheese,cheese|chicken,dinner
+Diner-Style French Toast,5.0,https://www.epicurious.com/recipes/food/views/diner-style-french-toast,bread,breakfast
+Crab Cake BLT,5.0,https://www.epicurious.com/recipes/food/views/crab-cake-blt-51237620,bacon|lettuce|tomato,other
+Arepas,3.75,https://www.epicurious.com/recipes/food/views/arepas-51245240,cheese,other
+Spiced Carrot Salad,3.75,https://www.epicurious.com/recipes/food/views/spiced-carrot-salad-51243440,carrot|garlic|ginger,other
+Roasted Carrots and Red Onions With Fennel and Mint,5.0,https://www.epicurious.com/recipes/food/views/ba-syn-roasted-carrots-and-red-onions-with-fennel-and-mint,carrot|onion,other
+Seafood Chowder with Bacon and Thyme,3.75,https://www.epicurious.com/recipes/food/views/seafood-chowder-with-bacon-and-thyme-51254410,bacon|fish|potato,other
+Sangria,5.0,https://www.epicurious.com/recipes/food/views/sangria,lemon,other
+Nancy's Falafel Pistachios,0.0,https://www.epicurious.com/recipes/food/views/nancys-falafel-pistachios,chile pepper|garlic,other
+Roasted Poultry Stock,5.0,https://www.epicurious.com/recipes/food/views/roasted-poultry-stock-51255620,turkey,other
+Crispy Gnocchi With Littleneck Clams,0.0,https://www.epicurious.com/recipes/food/views/crispy-gnocchi-with-littleneck-clams,pasta|potato,dinner
+Squash with Dates and Thyme,3.75,https://www.epicurious.com/recipes/food/views/squash-with-dates-and-thyme-51252730,garlic,other
+Rhubarb Compote,4.375,https://www.epicurious.com/recipes/food/views/easy-rhubarb-compote,lemon,other
+Antipasto Salad,4.375,https://www.epicurious.com/recipes/food/views/antipasto-salad,pepper,other
+Chicken Soup,3.75,https://www.epicurious.com/recipes/food/views/chicken-noodle-soup,carrot|chicken,other
+Green Tomato Toast with Ricotta Salata and Lemon,0.0,https://www.epicurious.com/recipes/food/views/green-tomato-toast-with-ricotta-salata-and-lemon-56389823,tomato,lunch
+Moroccan Lamb Stew,3.75,https://www.epicurious.com/recipes/food/views/moroccan-lamb-stew,ginger|onion,dinner
+Earl Grey–Bourbon Punch,5.0,https://www.epicurious.com/recipes/food/views/earl-grey-tea-bourbon-punch,honey,other
+Grilled Corn on the Cob with Glove-Box Recado,0.0,https://www.epicurious.com/recipes/food/views/grilled-corn-on-the-cob-with-glove-box-recado-51249420,corn,other
+Cosmopolitan Cocktail,4.375,https://www.epicurious.com/recipes/food/views/cosmopolitan-cocktail-200608,vodka,other
+Espresso Chocolate Sablés,0.0,https://www.epicurious.com/recipes/food/views/espresso-chocolate-sables,chocolate,other
+Toasted Orecchiette With Veal Meatballs,5.0,https://www.epicurious.com/recipes/food/views/toasted-orecchiette-with-veal-meatballs,bacon|garlic|mushroom|pasta,dinner
+Chocolate Coconut Date Bars,4.375,https://www.epicurious.com/recipes/food/views/chocolate-coconut-date-bars-51260430,coconut,breakfast
+Lemon-Chile Green Bean Pickles,0.0,https://www.epicurious.com/recipes/food/views/lemon-chile-green-bean-pickles-56389919,chile pepper|garlic,other
+Egg and Bacon Muffin Cups,2.5,https://www.epicurious.com/recipes/food/views/egg-and-bacon-muffin-cups-51262470,egg,breakfast
+"Carrot, Yellow Beet, and Apple Slaw with Caraway Seed Dressing",5.0,https://www.epicurious.com/recipes/food/views/carrot-yellow-beet-and-apple-slaw-with-caraway-seed-dressing-56389807,apple|carrot,other
+Brothy Beans,5.0,https://www.epicurious.com/recipes/food/views/brothy-beans,carrot|onion,other
+Stuffed Portobello Mushrooms,4.375,https://www.epicurious.com/recipes/food/views/stuffed-marinated-portobello-mushrooms,cheese|mushroom|spinach,other
+"Provencal Chicken with Tomatoes, Olives, and Basil",4.375,https://www.epicurious.com/recipes/food/views/provencal-chicken-with-tomatoes-olives-and-basil-238795,basil|chicken|garlic|tomato,dinner
+Yogurt Marinated Chicken Skewers With Toum Garlic Sauce,3.75,https://www.epicurious.com/recipes/food/views/yogurt-marinated-chicken-skewers-with-toum-garlic-sauce,chicken|garlic|yogurt,dinner
+Strawberry Shortcakes,4.375,https://www.epicurious.com/recipes/food/views/strawberry-shortcake,lemon|strawberry|milk,other
+Carrot Cake Smoothie,5.0,https://www.epicurious.com/recipes/food/views/carrot-cake-smoothie-51257340,carrot|coconut,breakfast
+Frisée and Carrot Ribbon Salad with Za'atar-Lemon Vinaigrette,5.0,https://www.epicurious.com/recipes/food/views/frisee-and-carrot-ribbon-salad-with-zaatar-lemon-vinaigrette-56390157,carrot|lemon,other
+Matcha Affogato With Green Tea Ice Cream,0.0,https://www.epicurious.com/recipes/food/views/matcha-affogato-with-green-tea-ice-cream,almond,other
+"Simple Shrimp, Coconut and Eggplant Curry",4.375,https://www.epicurious.com/recipes/food/views/simple-shrimp-coconut-and-eggplant-curry,coconut|eggplant|shrimp,dinner
+Anchoiade,3.75,https://www.epicurious.com/recipes/food/views/anchoiade,almond|fish|garlic|tomato,other
+Quick Raspberry Charlotte,3.75,https://www.epicurious.com/recipes/food/views/quick-raspberry-charlotte-241747,milk,other
+Steamed Savoy Cabbage and Mustard Greens with Bacon,3.75,https://www.epicurious.com/recipes/food/views/steamed-savoy-cabbage-and-mustard-greens-with-bacon-15700,bacon|garlic,other
+Crown Roast of Pork with Lady Apples and Shallots,5.0,https://www.epicurious.com/recipes/food/views/ba-syn-crown-roast-of-pork-with-lady-apples-and-shallots,apple|bacon|garlic,dinner
+Homemade Squid Ink Pasta,0.0,https://www.epicurious.com/recipes/food/views/homemade-squid-ink-pasta-51244010,pasta,other
+Grilled Iceberg Wedges with Buttermilk-Basil Dressing,3.75,https://www.epicurious.com/recipes/food/views/grilled-iceberg-wedges-with-buttermilk-basil-dressing-51237080,bacon|basil|lettuce,other
+Marinated Tofu with Peanuts and Charred Bean Sprouts,4.375,https://www.epicurious.com/recipes/food/views/marinated-tofu-with-peanuts-and-charred-bean-sprouts-51245230,ginger,other
+Ratatouille,4.375,https://www.epicurious.com/recipes/food/views/ba-syn-one-pot-ratatouille,eggplant|tomato,other
+Raspberry Cream Cheese Brownies,4.375,https://www.epicurious.com/recipes/food/views/raspberry-cream-cheese-brownies-51256870,chocolate,other
+Cumin-Chile Lamb Kebabs With Garlic Yogurt,5.0,https://www.epicurious.com/recipes/food/views/cumin-chile-lamb-kebabs-with-garlic-yogurt,garlic|yogurt,other
+Cucumber and Raisin Relish with Mustard Seeds,5.0,https://www.epicurious.com/recipes/food/views/cucumber-and-raisin-relish-with-mustard-seeds,cucumber,other
+Spinach Shakshuka,4.375,https://www.epicurious.com/recipes/food/views/spinach-shakshuka,egg|spinach,breakfast
+Gluten-Free Citrus Sugar Cookies,5.0,https://www.epicurious.com/recipes/food/views/gluten-free-citrus-sugar-cookies-51259030,lemon|lime,other
+Cider-Braised Chicken With Apples and Kale,4.375,https://www.epicurious.com/recipes/food/views/cider-braised-chicken-with-apples-and-kale,apple|chicken,dinner
+Shellfish Mixed Grill,5.0,https://www.epicurious.com/recipes/food/views/shellfish-mixed-grill-51241450,shrimp,other
+"Mango, Mint, and Pineapple Smoothie",0.0,https://www.epicurious.com/recipes/food/views/mango-mint-and-pineapple-smoothie,yogurt,breakfast
+Sea Breeze,5.0,https://www.epicurious.com/recipes/food/views/sea-breeze-drink,vodka,other
+Grilled Stone Fruit Sangria,0.0,https://www.epicurious.com/recipes/food/views/grilled-stone-fruit-sangria,wine,other
+Garlic-Curry Chicken Thighs With Yogurt Sauce,4.375,https://www.epicurious.com/recipes/food/views/garlic-curry-chicken-thighs-with-yogurt-sauce-56389736,chicken|yogurt,other
+"Roasted Chicken Thighs with White Beans, Lemon, and Capers",5.0,https://www.epicurious.com/recipes/food/views/roasted-chicken-thighs-with-white-beans-lemon-and-capers-56389497,chicken|lemon,dinner
+"Angel Hair with Lemon, Kale, and Pecans",5.0,https://www.epicurious.com/recipes/food/views/angel-hair-pasta-lemon-kale-pecans,lemon|pasta,dinner
+Lemongrass Pork Patties With Vietnamese Dipping Sauce,5.0,https://www.epicurious.com/recipes/food/views/lemongrass-pork-patties-with-vietnamese-dipping-sauce-51237010,ginger,other
+Chile Jam Chicken With Caramelized Sweet Potatoes and Peaches,5.0,https://www.epicurious.com/recipes/food/views/chile-jam-chicken-with-caramelized-sweet-potatoes-and-peaches,chicken|chile pepper|onion,dinner
+Hold-The-Lime Guacamole,4.375,https://www.epicurious.com/recipes/food/views/hold-the-lime-guacamole-56389663,avocado,other
+Dark Ginger Rye Cake With Yogurt and Honey,0.0,https://www.epicurious.com/recipes/food/views/dark-ginger-rye-cake-with-yogurt-and-honey,cinnamon|ginger|honey|yogurt,other
+Shredded Sweet Potato and Carrot Fritters (Ukoy),5.0,https://www.epicurious.com/recipes/food/views/shredded-sweet-potato-and-carrot-fritters-ukoy,carrot|shrimp,other
+Coconut Chicken Curry With Turmeric and Lemongrass,4.375,https://www.epicurious.com/recipes/food/views/coconut-chicken-curry-with-turmeric-and-lemongrass,chicken|cinnamon|coconut,dinner
+Hearts of Palm and Artichoke Aguachile Negro,0.0,https://www.epicurious.com/recipes/food/views/hearts-of-palm-and-artichoke-aguachile-negro-51264500,chile pepper|tomato,lunch
+Iced Horchata Latte,0.0,https://www.epicurious.com/recipes/food/views/iced-horchata-latte,almond|cinnamon|rice,other
+Roasted Citrus Relish,0.0,https://www.epicurious.com/recipes/food/views/roasted-citrus-relish-51255290,lemon,other
+Halvah Mille-Feuilles,3.75,https://www.epicurious.com/recipes/food/views/halvah-mille-feuilles-51250900,honey,other
+Apple and Fig Custard,5.0,https://www.epicurious.com/recipes/food/views/ba-syn-apple-and-fig-custard,apple,breakfast
+Lemon and Parsley Skillet-Roasted Fingerling Potatoes,5.0,https://www.epicurious.com/recipes/food/views/lemon-and-parsley-skillet-roasted-fingerling-potatoes,potato,other
+Green Goddess Cocktail,0.0,https://www.epicurious.com/recipes/food/views/green-goddess-cocktail-56389526,cucumber|lemon|vodka,other
+Breakfast Banh Mi Sandwich with Eggs and Sausage,4.375,https://www.epicurious.com/recipes/food/views/breakfast-banh-mi-sandwich-with-eggs-and-sausage-51252290,egg,breakfast
+"Detox Pho with Beef, Mushrooms, and Kale",3.75,https://www.epicurious.com/recipes/food/views/detox-pho-with-beef-mushrooms-and-kale-51260370,beef,other
+Purslane and Avocado Tacos with Pico de Gallo,5.0,https://www.epicurious.com/recipes/food/views/purslane-and-avocado-tacos-with-pico-de-gallo-51240610,avocado|garlic|tomato,other
+Stir-Fried Black Rice with Fried Egg and Roasted Broccoli,0.0,https://www.epicurious.com/recipes/food/views/stir-fried-black-rice-with-fried-egg,egg|rice,breakfast
+"Pork, Vegetable, and Tamarind Stew",3.75,https://www.epicurious.com/recipes/food/views/pork-vegetable-and-tamarind-stew,eggplant|garlic|mushroom|pepper,dinner
+Irish Weekend Fry-Up,4.375,https://www.epicurious.com/recipes/food/views/irish-weekend-fry-up-51145610,egg|tomato,breakfast
+"Corn, Tomato, and Lobster Salad",5.0,https://www.epicurious.com/recipes/food/views/corn-tomato-and-lobster-salad,corn|tomato,lunch
+Sweet Potato Bread with Caramel and Aleppo-Spiced Pecans,5.0,https://www.epicurious.com/recipes/food/views/sweet-potato-bread-with-caramel-and-aleppo-spiced-pecans-51249830,bread,breakfast
+Chickpeas and Chard with Poached Eggs,4.375,https://www.epicurious.com/recipes/food/views/chickpeas-and-chard-with-poached-eggs-51260670,egg,breakfast
+Mixed Berry Pie Bars,3.75,https://www.epicurious.com/recipes/food/views/mixed-berry-pie-bars,strawberry,other
+Egg Salad Tartines With Mixed Herbs,0.0,https://www.epicurious.com/recipes/food/views/ba-syn-egg-salad-tartines-with-mixed-herbs,basil|egg|lemon,lunch
+Roast Chicken with Potatoes and Olives,4.375,https://www.epicurious.com/recipes/food/views/roast-chicken-with-potatoes-and-olives-51252610,chicken|potato,dinner
+Semolina–Lemon Syrup Cakes,4.375,https://www.epicurious.com/recipes/food/views/semolina-lemon-syrup-cakes,almond|lemon,other
+Chocolate-Raspberry Soufflé,5.0,https://www.epicurious.com/recipes/food/views/chocolate-raspberry-souffle,chocolate|egg|milk,other
+"Chocolate, Pecan, and Pumpkin Seed Pie With Gingersnap Crust",3.125,https://www.epicurious.com/recipes/food/views/chocolate-pecan-and-pumpkin-seed-pie-with-gingersnap-crust-56390158,chocolate,other
+Ceviche Clásico (Classic Ceviche),2.5,https://www.epicurious.com/recipes/food/views/ceviche-clasico-classic-ceviche-56389772,chile pepper|fish|lime|onion,other
+Salted Chocolate Caramel Tart,3.75,https://www.epicurious.com/recipes/food/views/salted-chocolate-caramel-tart-51252880,chocolate,other
+No-Bake Butterscotch-Coconut Cookies,5.0,https://www.epicurious.com/recipes/food/views/no-bake-butterscotch-coconut-cookies,chocolate|coconut,other
+Glazed Japanese Chicken Meatballs on Skewers,4.375,https://www.epicurious.com/recipes/food/views/glazed-japanese-chicken-meatballs-on-skewers-51237210,chicken|ginger,other
+Tarragon and Lemon Roast Chicken,3.75,https://www.epicurious.com/recipes/food/views/tarragon-and-lemon-roast-chicken-56390090,chicken,dinner
+Caramel-Nut Tart,5.0,https://www.epicurious.com/recipes/food/views/caramel-nut-tart-15701,almond|honey,other
+Citrus-Stuffed Branzini,0.0,https://www.epicurious.com/recipes/food/views/citrus-stuffed-branzini,fish,dinner
+Colcannon,4.375,https://www.epicurious.com/recipes/food/views/ba-syn-colcannon,potato|milk,other
+"Farro with Pistachios, Mixed Herbs, and Golden Raisins",4.375,https://www.epicurious.com/recipes/food/views/farro-with-pistachios-mixed-herbs-and-golden-raisins,chile pepper|rice,other
+Eggs Baked in Crispy Prosciutto Baskets,4.375,https://www.epicurious.com/recipes/food/views/eggs-baked-in-crispy-prosciutto-baskets-recipe,cheese|egg,breakfast
+Forager Sandwich,3.125,https://www.epicurious.com/recipes/food/views/forager-sandwich-51248210,bread|egg|mushroom,other
+"Squid Salad with Cucumber, Watercress, and Cilantro",3.75,https://www.epicurious.com/recipes/food/views/squid-salad-with-cucumber-watercress-and-cilantro-56389674,cucumber,lunch
+Lebkuchen Spice Mix (Lebkuchengewurz),0.0,https://www.epicurious.com/recipes/food/views/lebkuchengewurz-lebkuchen-spice-mix,cinnamon|ginger,other
+Porcini-Rubbed Beef Rib Roast,0.0,https://www.epicurious.com/recipes/food/views/porcini-rubbed-beef-rib-roast,beef|mushroom,other
+Tri-Tip With Chimichurri,4.375,https://www.epicurious.com/recipes/food/views/tri-tip-with-chimichurri,beef,dinner
+Arnie’s Gimlet Slush,0.0,https://www.epicurious.com/recipes/food/views/arnies-gimlet-slush,vodka,other
+"Iceberg with Tomatoes, Blue Cheese, and Bacon",4.375,https://www.epicurious.com/recipes/food/views/iceberg-with-tomatoes-blue-cheese-and-bacon,bacon|lettuce|tomato,lunch
+Blueberry Lemon Cream Tarts,4.375,https://www.epicurious.com/recipes/food/views/blueberry-lemon-cream-tarts-108364,lemon|vanilla,other
+Glazed Vegetables,0.0,https://www.epicurious.com/recipes/food/views/honey-glazed-vegetables,carrot|honey,other
+3-Ingredient Pork Chops With Roasted Apples and Sage,1.25,https://www.epicurious.com/recipes/food/views/3-ingredient-pork-chops-with-roasted-apples-and-sage,apple,dinner
+Chocolate “Creme Egg” Tart,3.75,https://www.epicurious.com/recipes/food/views/chocolate-creme-egg-tart,chocolate,other
+Trenton Tomato Pie Pizza,5.0,https://www.epicurious.com/recipes/food/views/trenton-tomato-pie-pizza,cheese|tomato,dinner
+Coconut Beef Curry,3.125,https://www.epicurious.com/recipes/food/views/coconut-beef-curry,beef|coconut|ginger|potato|rice,dinner
+Mixed Berry Crumble With Oats and Almonds,3.75,https://www.epicurious.com/recipes/food/views/mixed-berry-crumble-with-oats-and-almonds,almond,other
+"Tropical Carrot, Turmeric, and Ginger Smoothie",4.375,https://www.epicurious.com/recipes/food/views/tropical-carrot-turmeric-and-ginger-smoothie,carrot|coconut|ginger,other
+Long Island Iced Tea,1.25,https://www.epicurious.com/recipes/food/views/long-island-iced-tea,gin|vodka,other
+Tofu Yum-Yum Rice Bowl,5.0,https://www.epicurious.com/recipes/food/views/tofu-yum-yum-rice-bowl-56389364,rice,lunch
+Clams Casino,2.5,https://www.epicurious.com/recipes/food/views/clams-casino-with-bacon-and-bell-pepper,bacon|onion,other
+"Chilled Beet Soup With Buttermilk, Cucumbers, and Dill (Chlodnik)",4.375,https://www.epicurious.com/recipes/food/views/chilled-beet-soup-with-buttermilk-cucumbers-and-dill-chlodnik,egg,lunch
+My Mother's Brisket,4.375,https://www.epicurious.com/recipes/food/views/my-mothers-brisket-13482,beef|onion,other
+"Pasta with 15-Minute Garlic, Oil, and Anchovy Sauce",4.375,https://www.epicurious.com/recipes/food/views/pasta-with-15-minute-garlic-oil-and-anchovy-sauce-56390061,pasta,other
+Hot Slaw a la Greyhound Grill,0.0,https://www.epicurious.com/recipes/food/views/hot-slaw-a-la-greyhound-grill,bacon,other
+"Ham, Gruyère, and Tomato Toast with Dijon Mustard",0.0,https://www.epicurious.com/recipes/food/views/ham-gruyere-and-tomato-toast-with-dijon-mustard-56389820,cheese|tomato,lunch
+Buttermilk Ice Cream,5.0,https://www.epicurious.com/recipes/food/views/buttermilk-ice-cream,milk,other
+"Fettuccine with Shredded Zucchini, Fresh Ricotta, and Lemon Zest",4.375,https://www.epicurious.com/recipes/food/views/fettuccine-with-shredded-zucchini-fresh-ricotta-and-lemon-zest-51189620,cheese|garlic|lemon|pasta|zucchini,lunch
+Salt-and-Vinegar Rösti,5.0,https://www.epicurious.com/recipes/food/views/salt-and-vinegar-rosti,potato,other
+Grilled Brined Vegetables,0.0,https://www.epicurious.com/recipes/food/views/grilled-brined-vegetables,carrot,dinner
+Microwave Egg Sandwich With Cheddar and Avocado,5.0,https://www.epicurious.com/recipes/food/views/microwave-egg-sandwich-with-cheddar-and-avocado,avocado|cheese|egg,breakfast
+Chicken Marbella,5.0,https://www.epicurious.com/recipes/food/views/chicken-marbella-56389452,chicken,dinner
+The Ruby Diamond,0.0,https://www.epicurious.com/recipes/food/views/the-ruby-diamond-56390143,gin,other
+Zucchini Fritters,4.375,https://www.epicurious.com/recipes/food/views/ba-syn-zucchini-fritters-2,zucchini,other
+Egg Wash,0.0,https://www.epicurious.com/recipes/food/views/egg-wash-51256660,egg|milk,other
+Linguine with Green Olive Sauce and Zesty Breadcrumbs,5.0,https://www.epicurious.com/recipes/food/views/linguine-with-green-olive-sauce-and-zesty-breadcrumbs-56389646,basil|pasta,other
+Dorade With Potatoes and Burst Tomato Sauce,5.0,https://www.epicurious.com/recipes/food/views/dorade-fish-with-potatoes-and-burst-tomato-sauce,fish|lemon|potato|tomato,dinner
+3-Ingredient Hazelnut Cookies,0.0,https://www.epicurious.com/recipes/food/views/3-ingredient-hazelnut-cookies,egg,other
+Dairy-Free Lemon Crèmes With Oat-Thyme Crumble,0.0,https://www.epicurious.com/recipes/food/views/dairy-free-lemon-cremes-with-oat-thyme-crumble-51238460,lemon,other
+Homemade Coconut Yogurt,0.0,https://www.epicurious.com/recipes/food/views/homemade-coconut-yogurt-56389461,coconut|yogurt,lunch
+Cherry and Coconut Granola with Yogurt,5.0,https://www.epicurious.com/recipes/food/views/cherry-and-coconut-granola-with-yogurt-51244620,coconut|honey,breakfast
+Spiced Brown Butter Linzer Cookies,0.0,https://www.epicurious.com/recipes/food/views/spiced-brown-butter-linzer-cookies,jam,other
+Garlic-Herb Naan,3.75,https://www.epicurious.com/recipes/food/views/garlic-herb-naan,bread,other
+"My Cobb Salad: Iceberg, Tomato, Avocado, Bacon, and Blue Cheese",0.0,https://www.epicurious.com/recipes/food/views/cobb-salad-iceberg-tomato-avocado-bacon-and-blue-cheese,avocado|bacon|lettuce|tomato,lunch
+Rigatoni with Marinara Sauce and Ricotta,0.0,https://www.epicurious.com/recipes/food/views/rigatoni-with-marinara-sauce-and-ricotta-51250610,pasta|tomato,other
+"Baked Eggs with Merguez Sausage, Tomatoes, and Smoky Paprika",3.125,https://www.epicurious.com/recipes/food/views/baked-eggs-with-merguez-sausage-tomatoes-and-smoky-paprika-51244050,egg|tomato,breakfast
+Homemade Ginger Ale,4.375,https://www.epicurious.com/recipes/food/views/homemade-ginger-ale,ginger,other
+Quinoa-Mushroom Frittata With Fresh Herbs,3.125,https://www.epicurious.com/recipes/food/views/quinoa-mushroom-frittata-with-fresh-herbs,egg|mushroom,dinner
+Mashed Baked Potatoes With Chives,0.0,https://www.epicurious.com/recipes/food/views/mashed-baked-potatoes-with-chives,garlic|potato|milk,other
+Asparagus Gremolata,0.0,https://www.epicurious.com/recipes/food/views/asparagus-gremolata,chile pepper,other
+"Gluten-Free Shells with Beets, Ricotta, and Pistachios",0.0,https://www.epicurious.com/recipes/food/views/gluten-free-shells-with-beets-ricotta-and-pistachios-51263910,pasta,other
+Broccoli and Brussels Sprouts Slaw,4.375,https://www.epicurious.com/recipes/food/views/broccoli-and-brussels-sprouts-slaw,broccoli,other
+Grilled Cheese Tacos,0.0,https://www.epicurious.com/recipes/food/views/grilled-cheese-tacos,avocado|cheese|corn,dinner
+Marinated Feta With Roasted Lemon,0.0,https://www.epicurious.com/recipes/food/views/ba-syn-marinated-feta-with-roasted-lemon,lemon,other
+Salted Caramel Ice Cream,5.0,https://www.epicurious.com/recipes/food/views/salted-caramel-ice-cream,egg|vanilla|milk,other
+Sweet and Sour Strawberry Semifreddo with Black Sesame,5.0,https://www.epicurious.com/recipes/food/views/sweet-and-sour-strawberry-semifreddo-with-black-sesame-56389534,chocolate|yogurt|milk,other
+Diner-Style Patty Melt,3.75,https://www.epicurious.com/recipes/food/views/diner-style-patty-melt,cheese|onion,lunch
+3-Ingredient Lemony Green Beans With Frizzled Leeks,3.125,https://www.epicurious.com/recipes/food/views/3-ingredient-lemony-green-beans-with-frizzled-leeks,lemon,other
+The Elvis,0.0,https://www.epicurious.com/recipes/food/views/the-elvis-51236220,gin,other
+Homemade Cheese Spread With Garlic and Herbs,5.0,https://www.epicurious.com/recipes/food/views/homemade-cheese-with-garlic-and-herbs,cheese|garlic,other
+Porchetta-Style Roast Turkey Breast,5.0,https://www.epicurious.com/recipes/food/views/ba-syn-porchetta-style-roast-turkey-breast,bacon|turkey,dinner
+Mint Chip Ice Cream,5.0,https://www.epicurious.com/recipes/food/views/mint-chip-ice-cream-56389914,chocolate|milk,other
+Yellow Rice Pilaf,4.375,https://www.epicurious.com/recipes/food/views/ba-syn-yellow-rice-pilaf,onion|rice,other
+"Pasta With Rock Shrimp, Chile, and Lemon",3.75,https://www.epicurious.com/recipes/food/views/pasta-with-rock-shrimp-chile-and-lemon,lemon|pasta|shrimp,dinner
+"Cauliflower ""Couscous"" With Dried Fruit and Almonds",0.0,https://www.epicurious.com/recipes/food/views/cauliflower-couscous-with-dried-fruit-and-almonds,almond,other
+Build-Your-Own Thanksgiving Pie Bar,0.0,https://www.epicurious.com/recipes/food/views/build-your-own-thanksgiving-pie-bar,apple,other
+Spinach Ohitashi,0.0,https://www.epicurious.com/recipes/food/views/spinach-ohitashi,fish|spinach,other
+Pasta With Mushrooms and Prosciutto,5.0,https://www.epicurious.com/recipes/food/views/pasta-with-mushrooms-and-prosciutto,mushroom|pasta,dinner
+Fridge-Dive Pesto Pasta,3.75,https://www.epicurious.com/recipes/food/views/fridge-dive-pesto-pasta,garlic|pasta,dinner
+Beef and Potato Pasties,4.375,https://www.epicurious.com/recipes/food/views/beef-and-potato-pasties,beef|potato,other
+Grilled Broccoli and Arugula Salad,3.75,https://www.epicurious.com/recipes/food/views/grilled-broccoli-and-arugula-salad,broccoli,other
+Mediterranean Eggplant and Barley Salad,5.0,https://www.epicurious.com/recipes/food/views/mediterranean-eggplant-and-barley-salad-235753,eggplant|onion|tomato,other
+Creamy Chia Coconut Ginger-Carrot Soup,5.0,https://www.epicurious.com/recipes/food/views/creamy-chia-coconut-ginger-carrot-soup-51250210,carrot|coconut,lunch
+Braised Swiss Chard With Bacon and Hot Sauce,5.0,https://www.epicurious.com/recipes/food/views/braised-swiss-chard-with-bacon-and-hot-sauce,bacon|garlic,other
+Spiced Lamb Patties with Nutty Garlic Sauce,4.375,https://www.epicurious.com/recipes/food/views/spiced-lamb-patties-with-nutty-garlic-sauce-51255480,garlic,other
+Salmon Chowder,4.375,https://www.epicurious.com/recipes/food/views/salmon-chowder,bacon|fish|potato|salmon|milk,other
+Japanese-Style Fried Rice (Chahan),0.0,https://www.epicurious.com/recipes/food/views/japanese-style-fried-rice-chahan,egg|mushroom|rice|shrimp,dinner
+Slow-Cooker Asparagus and Zucchini Frittata,0.0,https://www.epicurious.com/recipes/food/views/slow-cooker-asparagus-and-zucchini-frittata,egg|zucchini,other
+Dark Chocolate Pretzel Cake,2.5,https://www.epicurious.com/recipes/food/views/dark-chocolate-pretzel-cake-56390079,chocolate,other
+Orange Chicken,3.75,https://www.epicurious.com/recipes/food/views/chinese-orange-chicken-51168000,chicken,dinner
+Roasted Red Pepper Harissa,0.0,https://www.epicurious.com/recipes/food/views/roasted-red-pepper-harissa,chile pepper,other
+Beets Don't Kale My Vibe Salad,5.0,https://www.epicurious.com/recipes/food/views/beets-dont-kale-my-vibe-salad-56389570,chicken,lunch
+Tequila and Lime Chicken Tacos,5.0,https://www.epicurious.com/recipes/food/views/slow-cooker-tequila-lime-chicken-tacos-recipe,chicken|chile pepper,dinner
+Rosemary-Balsamic Onions,5.0,https://www.epicurious.com/recipes/food/views/rosemary-balsamic-onions-51239760,onion,other
+"Sunflower Seed ""Risotto"" With Squash and Mushrooms",0.0,https://www.epicurious.com/recipes/food/views/sunflower-seed-risotto-with-squash-and-mushrooms,garlic,dinner
+Mâitre d'Hôtel Butter,0.0,https://www.epicurious.com/recipes/food/views/maitre-dhotel-butter-56389549,butter,other
+Ditalini Risotto,5.0,https://www.epicurious.com/recipes/food/views/ditalini-risotto,pasta,lunch
+Coconut-Vegetable Slaw,0.0,https://www.epicurious.com/recipes/food/views/coconut-vegetable-slaw,carrot|chile pepper|coconut,other
+Shaved Cauliflower Salad,4.375,https://www.epicurious.com/recipes/food/views/shaved-cauliflower-salad,lettuce,other
+Persian-Style Carrots and Black-Eyed Peas,0.0,https://www.epicurious.com/recipes/food/views/persian-style-carrots-and-black-eyed-peas,carrot|saffron,other
+Slow Cooker Bone Broth,0.0,https://www.epicurious.com/recipes/food/views/slow-cooker-bone-broth-56389474,beef|carrot|onion,other
+Pantry Pasta,2.5,https://www.epicurious.com/recipes/food/views/pantry-pasta,basil|pasta|tomato,dinner
+Little Gem Lettuce With Green Goddess Dressing,0.0,https://www.epicurious.com/recipes/food/views/little-gem-lettuce-with-green-goddess-dressing,lettuce,other
+Grilled Butterflied Prawns with Sriracha-Lemongrass Butter,3.75,https://www.epicurious.com/recipes/food/views/grilled-butterflied-prawns-with-sriracha-lemongrass-butter-51239010,garlic|ginger|shrimp,other
+Minty Blueberry Shake,0.0,https://www.epicurious.com/recipes/food/views/minty-blueberry-shake,banana|yogurt,breakfast
+Cantaloupe and Pancetta Cream Sauce for Pasta,5.0,https://www.epicurious.com/recipes/food/views/cantaloupe-and-pancetta-cream-sauce-for-pasta,pasta|milk,dinner
+Moroccan Roasted Chicken,3.125,https://www.epicurious.com/recipes/food/views/moroccan-roasted-chicken-56390035,chicken|cinnamon|potato,dinner
+Lemony Brussels Sprouts With Bacon and Breadcrumbs,0.0,https://www.epicurious.com/recipes/food/views/ba-syn-lemony-brussels-sprouts-with-bacon-and-breadcrumbs,bacon|chile pepper,other
+Homemade Montreal Steak Seasoning,5.0,https://www.epicurious.com/recipes/food/views/homemade-montreal-steak-seasoning,garlic|pepper,other
+Kid Friendly Puttanesca,0.0,https://www.epicurious.com/recipes/food/views/kid-friendly-puttanesca-56389887,onion|tomato,lunch
+Boston Cream Pie,3.125,https://www.epicurious.com/recipes/food/views/boston-cream-pie,chocolate|egg|vanilla|milk,other
+Jerk Spice–Rubbed Chicken Legs,3.75,https://www.epicurious.com/recipes/food/views/jerk-spice-rubbed-chicken-legs,chicken|cinnamon,dinner
+Tomato-Cheddar Pie,4.375,https://www.epicurious.com/recipes/food/views/tomato-cheddar-pie-56389874,onion|tomato,lunch
+Hot and Sour Shrimp Soup (Tom Yum Kung),0.0,https://www.epicurious.com/recipes/food/views/slow-cooker-hot-and-sour-shrimp-soup-tom-yum-kung-recipe,mushroom|shrimp,dinner
+"Lamb Meatballs with Escarole, Cipollini Onions, and Cranberry Beans",0.0,https://www.epicurious.com/recipes/food/views/lamb-meatballs-with-escarole-cipollini-onions-and-cranberry-beans,onion,dinner
+Rosemary Olive Oil Bread,0.0,https://www.epicurious.com/recipes/food/views/rosemary-olive-oil-bread,bread,other
+Classic Cabbage Kimchi,0.0,https://www.epicurious.com/recipes/food/views/classic-cabbage-kimchi-56389571,garlic|ginger,other
+Slow-Grilled Leg of Lamb with Mint Yogurt and Salsa Verde,0.0,https://www.epicurious.com/recipes/food/views/slow-grilled-leg-of-lamb-with-mint-yogurt-and-salsa-verde-56389667,yogurt,other
+"Quick Sweet Potato, Mushroom, and Black Bean Burrito",5.0,https://www.epicurious.com/recipes/food/views/quick-sweet-potato-mushroom-and-black-bean-burrito,mushroom,lunch
+Barbecue Spice-Brined Grilled Turkey,5.0,https://www.epicurious.com/recipes/food/views/barbecue-spice-brined-grilled-turkey,turkey,dinner
+Cardamom Ambrosia Salad with Blue Cheese Dressing,0.0,https://www.epicurious.com/recipes/food/views/cardamom-ambrosia-salad-with-blue-cheese-dressing-56389769,almond,lunch
+3-Ingredient Ice Cream French Toast,0.0,https://www.epicurious.com/recipes/food/views/3-ingredient-ice-cream-french-toast,bread,breakfast
+Mojo Pork Tacos With Sweet Apple Slaw,4.375,https://www.epicurious.com/recipes/food/views/mojo-pork-tacos-with-sweet-apple-slaw,apple|garlic,lunch
+Buckwheat Banana Cake With Yogurt-Espresso Frosting,0.0,https://www.epicurious.com/recipes/food/views/ba-syn-buckwheat-banana-cake-with-yogurt-espresso-frosting,banana|bread|yogurt,breakfast
+Grilled Corn,4.375,https://www.epicurious.com/recipes/food/views/grilled-corn-51238240,corn,other
+Kabocha Squash Pilaf With Coconut,2.5,https://www.epicurious.com/recipes/food/views/kabocha-squash-pilaf-with-coconut,coconut|rice,other
+Extra-Buttery Mashed Spuds,4.375,https://www.epicurious.com/recipes/food/views/extra-buttery-mashed-spuds-51255540,potato,other
+Diner-Style Bacon for a Crowd,1.875,https://www.epicurious.com/recipes/food/views/diner-style-bacon-for-a-crowd,bacon,breakfast
+Skirt Steak and Horseradish Potato Salad,4.375,https://www.epicurious.com/recipes/food/views/skirt-steak-and-horseradish-potato-salad-354291,beef|potato,lunch
+Paleo Granola With Coconut and Almonds,4.375,https://www.epicurious.com/recipes/food/views/paleo-granola-with-coconut-and-almonds,almond|coconut,breakfast
+One-of-Each Soup,3.75,https://www.epicurious.com/recipes/food/views/one-of-each-soup-105905,apple|banana|onion|potato|milk,other
+Pistachio Ice Cream,3.125,https://www.epicurious.com/recipes/food/views/pistachio-ice-cream-5902,egg|milk,other
+Breakfast Cookies,4.375,https://www.epicurious.com/recipes/food/views/breakfast-cookies-56389472,cinnamon|coconut,breakfast
+Lime-Pickled Red Onion,0.0,https://www.epicurious.com/recipes/food/views/lime-pickled-red-onion,onion,other
+Plum-Blackberry Streusel Pie,5.0,https://www.epicurious.com/recipes/food/views/plum-blackberry-streusel-pie-354233,butter,other
+"Campanelle with White Beans, Lemon, and Burrata",3.75,https://www.epicurious.com/recipes/food/views/campanelle-with-white-beans-lemon-and-burrata-56389795,cheese|pasta,other
+Tiki Cantaloupe-Coconut Cocktail,0.0,https://www.epicurious.com/recipes/food/views/tiki-cantaloupe-coconut-cocktail,coconut,other
+"Avocado, Kale, Pineapple, and Coconut Smoothie",0.0,https://www.epicurious.com/recipes/food/views/avocado-kale-pineapple-and-coconut-smoothie,avocado|coconut,other
+Huevos Rancheros With Jalapeños and Garlic,0.0,https://www.epicurious.com/recipes/food/views/huevos-rancheros-with-jalapenos-and-garlic,egg|garlic|tomato,breakfast
+Spicy Lamb and Lentils with Herbs,4.375,https://www.epicurious.com/recipes/food/views/spicy-lamb-and-lentils-with-herbs-51264050,yogurt,lunch
+Braised Lamb With Rosemary and Garlic,5.0,https://www.epicurious.com/recipes/food/views/braised-lamb-with-rosemary-and-garlic,chile pepper|garlic,other
+Kimchi-Braised Chicken With Bacon,0.0,https://www.epicurious.com/recipes/food/views/kimchi-braised-chicken-with-bacon,bacon|chicken,dinner
+Mussels With Spicy Tomato Oil and Grilled Bread,5.0,https://www.epicurious.com/recipes/food/views/mussels-with-spicy-tomato-oil-and-grilled-bread,tomato,dinner
+Carrot Tart With Ricotta and Almond Filling,2.5,https://www.epicurious.com/recipes/food/views/carrot-tart-with-ricotta-and-almond-filling,almond|carrot,other
+Raspberry & Banana No-Knead Breakfast Loaf,3.75,https://www.epicurious.com/recipes/food/views/raspberry-and-banana-no-knead-breakfast-loaf,banana|bread,other
+"Red Rice Salad with Pecans, Fennel, and Herbs",4.375,https://www.epicurious.com/recipes/food/views/red-rice-salad-with-pecans-fennel-and-herbs-51260290,rice,lunch
+Coffee-Rubbed Steak,5.0,https://www.epicurious.com/recipes/food/views/coffee-rubbed-steak,chile pepper,dinner
+The World of Rice Salads,0.0,https://www.epicurious.com/recipes/food/views/the-world-of-rice-salads,rice,other
+"Spelt Spaghetti, Vine Tomatoes & Baked Ricotta",5.0,https://www.epicurious.com/recipes/food/views/spelt-spaghetti-vine-tomatoes-and-baked-ricotta,pasta|tomato,other
+Chicken Meatballs With Ginger and Miso,4.375,https://www.epicurious.com/recipes/food/views/chicken-meatballs-with-ginger-and-miso,chicken|ginger,other
+Quick-Marinated Skirt Steak with Sriracha Potatoes and Spinach,4.375,https://www.epicurious.com/recipes/food/views/quick-marinated-skirt-steak-with-sriracha-potatoes-and-spinach-51261040,potato|spinach,dinner
+Spaghetti with Crab and Tomatoes,5.0,https://www.epicurious.com/recipes/food/views/spaghetti-with-crab-and-tomatoes-56389805,pasta|tomato,lunch
+Roasted Apricot Chicken with Mint and Sage Butternut Squash,5.0,https://www.epicurious.com/recipes/food/views/roasted-apricot-chicken-with-mint-and-sage-butternut-squash,chicken,dinner
+"Bacon, Egg, and Tomato Toast",3.75,https://www.epicurious.com/recipes/food/views/bacon-egg-and-tomato-toast-56389817,bacon|tomato,breakfast
+Lemon-Blueberry Poke Cake,3.75,https://www.epicurious.com/recipes/food/views/lemon-blueberry-poke-cake,lemon,breakfast
+Matzo-Stuffed Roast Chicken for Passover,0.0,https://www.epicurious.com/recipes/food/views/matzo-stuffed-roast-chicken-for-passover,chicken,other
+Turkey Jook,5.0,https://www.epicurious.com/recipes/food/views/turkey-jook,turkey,dinner
+Chocolate Spoonful Cake,3.75,https://www.epicurious.com/recipes/food/views/chocolate-spoonful-cake-14310,chocolate|egg|vanilla|milk,other
+3-Ingredient Tomato Soup,3.75,https://www.epicurious.com/recipes/food/views/3-ingredient-tomato-soup,onion|tomato|milk,dinner
+Pork Sausage with Coconut-Chile Sauce and Lychees,4.375,https://www.epicurious.com/recipes/food/views/pork-sausage-with-coconut-chile-sauce-and-lychees-51247810,basil|chile pepper|coconut,other
+Apple Pie with Cheddar Crust,3.75,https://www.epicurious.com/recipes/food/views/apple-pie-with-cheddar-cheese-crust,apple|cheese,other
+Sweet Potato Julius,0.0,https://www.epicurious.com/recipes/food/views/sweet-potato-julius,almond,other
+Pico de Gallo,4.375,https://www.epicurious.com/recipes/food/views/ba-syn-pico-de-gallo-2,onion|tomato,other
+Harissa Shrimp And Summer Vegetable Sauté,3.75,https://www.epicurious.com/recipes/food/views/harissa-shrimp-and-summer-vegetable-saute-51238270,shrimp|zucchini,lunch
+"Oat Shortcakes with Sautéed Apples, Cinnamon, and Whipped Cream",0.0,https://www.epicurious.com/recipes/food/views/oat-shortcakes-with-sauteed-apples-cinnamon-and-whipped-cream-51262930,apple|milk,other
+Ember-Grilled Steak with Bay Leaf Browned Butter,0.0,https://www.epicurious.com/recipes/food/views/ember-grilled-steak-with-bay-leaf-browned-butter,butter,dinner
+Pad Thai,4.375,https://www.epicurious.com/recipes/food/views/ba-syn-pad-thai-recipe,shrimp,dinner
+Thousand Flavor Syrup,0.0,https://www.epicurious.com/recipes/food/views/thousand-flavor-syrup-56389768,vanilla,other
+Sweet and Tangy Roasted Tomatoes,0.0,https://www.epicurious.com/recipes/food/views/sweet-and-tangy-roasted-tomatoes-56389650,tomato,other
+"Matzo Ball Soup with Cardamom, Turmeric, and Lime",0.0,https://www.epicurious.com/recipes/food/views/matzo-ball-soup-with-cardamom-turmeric-and-lime,garlic|lime,other
+Quark (Sour Fresh Cheese),0.0,https://www.epicurious.com/recipes/food/views/quark-sour-fresh-cheese,cheese,breakfast
+Calzones With Chorizo and Kale,3.75,https://www.epicurious.com/recipes/food/views/calzones-with-chorizo-and-kale,mushroom,dinner
+Creamy Jalapeño Sauce,5.0,https://www.epicurious.com/recipes/food/views/creamy-jalapeno-sauce-56389516,garlic,other
+Sazerac,3.75,https://www.epicurious.com/recipes/food/views/ba-syn-sazerac-2,lemon,other
+Iced Chocolate Soda,0.0,https://www.epicurious.com/recipes/food/views/iced-chocolate-soda,chocolate,other
+Iceberg Wedges with Grilled Bacon and Croutons,5.0,https://www.epicurious.com/recipes/food/views/iceberg-wedges-with-grilled-bacon-and-croutons-56389651,bacon|lettuce,lunch
+Quick Pork Pho,4.375,https://www.epicurious.com/recipes/food/views/quick-pork-pho-51252620,cinnamon,lunch
+Banana and Blueberry Overnight Oats,1.25,https://www.epicurious.com/recipes/food/views/banana-and-blueberry-overnight-oats,almond|banana|yogurt,breakfast
+Frozen Peaches With Strawberries and Mint,5.0,https://www.epicurious.com/recipes/food/views/frozen-peaches-with-strawberries-and-mint,strawberry,other
+Hoisin-Glazed Pork and Turkey Meat Loaf,0.0,https://www.epicurious.com/recipes/food/views/hoisin-glazed-pork-and-turkey-meat-loaf,ginger|turkey,dinner
+Hot Chocolate Baked French Toast,4.375,https://www.epicurious.com/recipes/food/views/hot-chocolate-baked-french-toast,bread|chocolate,breakfast
+Combo Reuben,0.0,https://www.epicurious.com/recipes/food/views/combo-reuben-51200630,beef,lunch
+Lime Cordial,5.0,https://www.epicurious.com/recipes/food/views/lime-cordial,lime,other
+Roasted Tomato–Cashew Salsa,0.0,https://www.epicurious.com/recipes/food/views/roasted-tomato-cashew-salsa,chile pepper|tomato,other
+"Paprika-Roasted Chicken, Potatoes, and Radishes With Salsa Verde",3.125,https://www.epicurious.com/recipes/food/views/paprika-roasted-chicken-potatoes-and-radishes-with-salsa-verde,chicken|potato,dinner
+Orange Sweet Rolls,5.0,https://www.epicurious.com/recipes/food/views/orange-sweet-rolls,bread,breakfast
+Sour Cream Mashed Potatoes With Paprika,0.0,https://www.epicurious.com/recipes/food/views/sour-cream-mashed-potatoes-with-paprika,potato,other
+Pastrami-Style Grilled Turkey Breast,0.0,https://www.epicurious.com/recipes/food/views/pastrami-style-grilled-turkey-breast,pepper|turkey,dinner
+Caramelized Chipotle Chicken,4.375,https://www.epicurious.com/recipes/food/views/caramelized-chipotle-chicken-354980,chicken|chile pepper|cinnamon|garlic|onion,dinner
+Danish Salted-Butter Cookies,0.0,https://www.epicurious.com/recipes/food/views/danish-salted-butter-cookies,butter|vanilla,other
+Yellowtail Crudo With Citrus and Avocado,0.0,https://www.epicurious.com/recipes/food/views/yellowtail-crudo-with-citrus-and-avocado,avocado|fish|ginger|lime,other
+Homemade Turkey Stock,5.0,https://www.epicurious.com/recipes/food/views/homemade-turkey-stock,turkey,other
+Thai Grilled Chicken Wings,0.0,https://www.epicurious.com/recipes/food/views/thai-grilled-chicken-wings-56389543,chicken,dinner
+Grilled Eggplant with Fresh Hot Sauce and Crispy Eggs,3.75,https://www.epicurious.com/recipes/food/views/grilled-eggplant-with-fresh-hot-sauce-and-crispy-eggs-56389859,egg|eggplant,lunch
+"Peach, Ginger, and Bourbon",3.75,https://www.epicurious.com/recipes/food/views/peach-ginger-and-bourbon-51240260,ginger,other
+Chermoula With Red Chile,0.0,https://www.epicurious.com/recipes/food/views/chermoula-with-red-chile,chile pepper|garlic,other
+Double Chocolate Espresso Cookies,0.0,https://www.epicurious.com/recipes/food/views/double-chocolate-espresso-cookies,chocolate,other
+Shrimp With Mustard-Lime Dipping Sauce,5.0,https://www.epicurious.com/recipes/food/views/shrimp-with-mustard-lime-dipping-sauce-51236210,shrimp,lunch
+Crudités Salad with Farro and Pecans,5.0,https://www.epicurious.com/recipes/food/views/crudites-salad-with-farro-and-pecans-56389669,almond|tomato|zucchini,lunch
+Spring Minestrone Verde with Pistachio Pesto,3.125,https://www.epicurious.com/recipes/food/views/spring-minestrone-soup-with-pistachio-pesto,basil,dinner
+Citrus and Chile Braised Short Ribs,4.375,https://www.epicurious.com/recipes/food/views/citrus-and-chile-braised-short-ribs-51264420,carrot|onion,dinner
+"Lamb Chops Scottadito
+                With Charred Cherry Tomatoes",0.0,https://www.epicurious.com/recipes/food/views/grilled-lamb-chops-scottadito-with-charred-cherry-tomatoes,garlic|tomato,dinner
+Bourbon and Brown Sugar Glazed Turkey,5.0,https://www.epicurious.com/recipes/food/views/bourbon-and-brown-sugar-glazed-turkey,garlic|turkey,dinner
+Spiced Chicken Stew with Carrots,3.75,https://www.epicurious.com/recipes/food/views/spiced-chicken-stew-with-carrots-56389612,carrot|chicken,dinner
+Cream Cheese Frosting,3.75,https://www.epicurious.com/recipes/food/views/ba-syn-cream-cheese-frosting,cheese|coconut,other
+Mini Frozen Key Lime Pies,5.0,https://www.epicurious.com/recipes/food/views/mini-frozen-key-lime-pies,lime|milk,other
+Salsa de Chile Morita,0.0,https://www.epicurious.com/recipes/food/views/salsa-de-chile-morita-51264510,chile pepper|tomato,other
+Easy Roast Turkey With No-Roux Gravy,5.0,https://www.epicurious.com/recipes/food/views/ba-syn-easy-roast-turkey-with-no-roux-gravy,turkey,dinner
+Spaghetti With Tomato and Walnut Pesto,4.375,https://www.epicurious.com/recipes/food/views/spaghetti-with-tomato-and-walnut-pesto,basil|cheese|pasta|tomato,dinner
+Smoked Oyster Caesar,0.0,https://www.epicurious.com/recipes/food/views/smoked-oyster-caesar-salad,cheese|egg|fish|lettuce,dinner
+Stuffing Fried Rice,0.0,https://www.epicurious.com/recipes/food/views/stuffing-fried-rice,mushroom|rice,dinner
+Potato Chip–Crusted Magic Bars,2.5,https://www.epicurious.com/recipes/food/views/potato-chip-crusted-magic-bars-recipe,almond|chocolate|coconut|potato,other
+"Blue Cheese, Apple, and Sage-Honey Crostini",3.75,https://www.epicurious.com/recipes/food/views/blue-cheese-apple-and-sage-honey-crostini-51255310,apple|honey,other
+Potato Salad with Grilled Kale,0.0,https://www.epicurious.com/recipes/food/views/potato-salad-with-grilled-kale-56389898,potato,other
+Sour Cream Biscuits With Sausage Gravy,0.0,https://www.epicurious.com/recipes/food/views/sour-cream-biscuits-with-sausage-gravy-56390132,bread,other
+Skillet Chicken Pot Pie With Butternut Squash,5.0,https://www.epicurious.com/recipes/food/views/skillet-chicken-pot-pie-with-butternut-squash-51143240,chicken|onion,dinner
+Blueberry Lemon Corn Muffins,3.75,https://www.epicurious.com/recipes/food/views/blueberry-lemon-corn-muffins-15255,bread|lemon,breakfast
+Eggs with Pickled Shallot and Parsley,0.0,https://www.epicurious.com/recipes/food/views/eggs-with-pickled-shallot-and-parsley,egg,other
+Spring Pea And Pea Shoot Omelet,2.5,https://www.epicurious.com/recipes/food/views/spring-pea-and-pea-shoot-omelet-51238280,egg,breakfast
+Tostadas with Creamy Roasted Poblanos and Corn,4.375,https://www.epicurious.com/recipes/food/views/tostadas-with-creamy-roasted-poblanos-and-corn-56389834,chile pepper,lunch
+Danish Pastry Braid,5.0,https://www.epicurious.com/recipes/food/views/danish-pastry-braid,almond,other
+Classic Spinach-Artichoke Dip with Mozzarella and Parmesan,4.375,https://www.epicurious.com/recipes/food/views/classic-spinach-artichoke-dip-with-mozzarella-and-parmesan,spinach,other
+Blueberry Compote,5.0,https://www.epicurious.com/recipes/food/views/blueberry-compote,lemon,other
+Pan-Roasted Carrots with Miso-Butter,5.0,https://www.epicurious.com/recipes/food/views/pan-roasted-carrots-with-miso-butter-51252750,carrot,other
+Fresh Pasta With Clams And Hot Italian Sausage,4.375,https://www.epicurious.com/recipes/food/views/fresh-pasta-with-clams-and-hot-italian-sausage,pasta,dinner
+Radicchio Salad With Caramelized Carrots and Onions,4.375,https://www.epicurious.com/recipes/food/views/radicchio-salad-with-caramelized-carrots-and-onions,almond|carrot,dinner
+Bucatini All'Amatriciana,4.375,https://www.epicurious.com/recipes/food/views/bucatini-allamatriciana,pasta,dinner
+Dill-Pickled Vegetables,5.0,https://www.epicurious.com/recipes/food/views/dill-pickled-vegetables-13417,carrot|onion,other
+Soy and Sesame Short Ribs,3.125,https://www.epicurious.com/recipes/food/views/soy-and-sesame-short-ribs-51239910,jam,other
+Kohlrabi Pickles With Chile Oil,0.0,https://www.epicurious.com/recipes/food/views/kohlrabi-pickles-with-chile-oil,chile pepper|lime,other
+Apple and Nut-Butter Puff Pastry Tarts,0.0,https://www.epicurious.com/recipes/food/views/apple-and-nut-butter-puff-pastry-tarts,apple,other
+Frozen Iced Coffee With Coffee Jelly,4.375,https://www.epicurious.com/recipes/food/views/frozen-iced-coffee-with-coffee-jelly,milk,other
+Plantain Flatbread With Poached Egg and Honey Drizzle,0.0,https://www.epicurious.com/recipes/food/views/plantain-flatbread-with-poached-egg-and-honey-drizzle,egg,breakfast
+Spiced and Steamed Couscous With Brown Butter,0.0,https://www.epicurious.com/recipes/food/views/spiced-and-steamed-couscous-with-brown-butter,butter|cinnamon,other
+Maraschino Cherry Parfaits,0.0,https://www.epicurious.com/recipes/food/views/maraschino-cherry-parfaits,almond|yogurt,other
+Steamed Japanese Rice,0.0,https://www.epicurious.com/recipes/food/views/steamed-japanese-rice,rice,other
+Chicken with Lemons and Olives Emshmel,5.0,https://www.epicurious.com/recipes/food/views/chicken-with-lemons-and-olives-emshmel-231572,chicken|lemon,other
+Turkey Congee With Crispy Shiitake Mushrooms,0.0,https://www.epicurious.com/recipes/food/views/turkey-congee-with-crispy-shiitake-mushrooms,ginger|mushroom|rice|turkey,dinner
+Crispy Chicken Sandwich with Buttermilk Slaw and Herbed Mayo,4.375,https://www.epicurious.com/recipes/food/views/fried-chicken-cutlet-sandwich-with-buttermilk-slaw-and-herbed-mayo-56390155,chicken,lunch
+Farro Spaghetti with Mushrooms and Hazelnuts,0.0,https://www.epicurious.com/recipes/food/views/farro-spaghetti-with-mushrooms-and-hazelnuts-51263920,cheese|mushroom|pasta,lunch
+Beet Risotto,4.375,https://www.epicurious.com/recipes/food/views/beet-risotto-56389492,onion|rice,lunch
+Potato Salad with 7-Minute Eggs and Mustard Vinaigrette,3.75,https://www.epicurious.com/recipes/food/views/potato-salad-with-7-minute-eggs-and-mustard-vinaigrette-56389652,egg|potato,other
+Passion Fruit “Crumble”,0.0,https://www.epicurious.com/recipes/food/views/passion-fruit-crumble,coconut,other
+Blueberry-Lemon Icebox Cake,4.375,https://www.epicurious.com/recipes/food/views/blueberry-lemon-icebox-cake,yogurt|milk,other
+Steamed Mussels with Tomato and Chorizo Broth,5.0,https://www.epicurious.com/recipes/food/views/steamed-mussels-with-tomato-and-chorizo-broth-56389715,tomato,dinner
+"Banana, Coffee, Cashew, and Cocoa Smoothie",5.0,https://www.epicurious.com/recipes/food/views/banana-coffee-cashew-and-cocoa-smoothie,banana,other
+"Fava Bean, Radish, and Corn Salad",0.0,https://www.epicurious.com/recipes/food/views/fava-bean-radish-and-corn-salad,corn,other
+Chana Masala,4.375,https://www.epicurious.com/recipes/food/views/ba-syn-chana-masala,onion|tomato,dinner
+Citrus-Cured Salmon,0.0,https://www.epicurious.com/recipes/food/views/citrus-cured-salmon,fish|salmon,other
+Rhubarb-Fennel Gin Cocktail,0.0,https://www.epicurious.com/recipes/food/views/rhubarb-fennel-gin-cocktail,gin,other
+Skordalia (Garlic Dip),5.0,https://www.epicurious.com/recipes/food/views/skordalia-garlic-dip,bread|garlic,other
+Ginger-Curry Sugar Cookies,4.375,https://www.epicurious.com/recipes/food/views/ginger-curry-sugar-cookies-51254210,ginger,other
+Beef and Squash Chili,5.0,https://www.epicurious.com/recipes/food/views/beef-and-squash-chili-51259220,beef,dinner
+Salty Dog,5.0,https://www.epicurious.com/recipes/food/views/salty-dog-cocktail,vodka,other
+Spiced Zucchini Bread,5.0,https://www.epicurious.com/recipes/food/views/spiced-zucchini-bread,bread|cinnamon|zucchini,breakfast
+Roasted Zucchini Lasagna,1.25,https://www.epicurious.com/recipes/food/views/roasted-zucchini-lasagna,spinach|zucchini,dinner
+Winter White Salad With Endive and Pomegranate,3.125,https://www.epicurious.com/recipes/food/views/winter-white-salad,cheese,lunch
+Tajín-Seasoned Vegetable Spears,0.0,https://www.epicurious.com/recipes/food/views/tajin-seasoned-vegetable-spears,chile pepper|cucumber|lime,other
+"Cider, Bacon, and Golden Raisin Stuffing",5.0,https://www.epicurious.com/recipes/food/views/cider-bacon-and-golden-raisin-stuffing,bacon,other
+Caramelized Shallot Yogurt,0.0,https://www.epicurious.com/recipes/food/views/caramelized-shallot-yogurt,yogurt,other
+Roast Turkey with Country Ham Stuffing and Giblet Gravy,4.375,https://www.epicurious.com/recipes/food/views/roast-turkey-with-country-ham-stuffing-and-giblet-gravy-13347,turkey,other
+White Kimchi,0.0,https://www.epicurious.com/recipes/food/views/white-kimchi-56389903,garlic,other
+Spice-Rubbed Sustainable Fish Sliders,0.0,https://www.epicurious.com/recipes/food/views/spice-rubbed-sustainable-fish-sliders,fish,other
+Fastest Chicken Parm,0.0,https://www.epicurious.com/recipes/food/views/fastest-chicken-parm,basil|chicken|tomato,dinner
+Tagliatelle with Asparagus and Parmesan Fonduta,5.0,https://www.epicurious.com/recipes/food/views/tagliatelle-with-asparagus-and-parmesan-fonduta-56389514,pasta,dinner
+Dark-Chocolate Mousse,5.0,https://www.epicurious.com/recipes/food/views/dark-chocolate-mousse-56389988,chocolate|milk,other
+Succotash,4.375,https://www.epicurious.com/recipes/food/views/succotash-103725,corn,other
+Mushroom and Burrata Lasagnette,2.5,https://www.epicurious.com/recipes/food/views/mushroom-and-burrata-lasagnette-56390115,mushroom|pasta|milk,dinner
+Rigatoni With Lemon-Chile Pesto and Grated Egg,3.75,https://www.epicurious.com/recipes/food/views/rigatoni-with-lemon-chile-pesto-and-grated-egg-51264110,egg|mushroom|pasta,lunch
+Lobster Fra Diavolo,3.75,https://www.epicurious.com/recipes/food/views/lobster-fra-diavolo,pasta|tomato,dinner
+Gochujang Pork Shoulder Steaks,3.75,https://www.epicurious.com/recipes/food/views/gochujang-pork-shoulder-steaks-51239730,garlic|ginger,other
+Relish Tray With D.I.Y. Eggs,0.0,https://www.epicurious.com/recipes/food/views/relish-tray-with-diy-eggs,egg,other
+Greyhound,5.0,https://www.epicurious.com/recipes/food/views/greyhound-drink-recipe,vodka,other
+Potato Salad,3.75,https://www.epicurious.com/recipes/food/views/best-potato-salad,apple|egg|potato,other
+Chicken Nuggets with Mango and Avocado Salsa,3.75,https://www.epicurious.com/recipes/food/views/chicken-nuggets-with-mango-and-avocado-salsa-56389602,avocado|chicken|lettuce,lunch
+Roasted Sardines With Carrot-Fennel Slaw,0.0,https://www.epicurious.com/recipes/food/views/roasted-sardines-with-carrot-fennel-slaw-51238870,carrot,lunch
+"Head-On Prawns with Chile, Garlic, and Parsley",0.0,https://www.epicurious.com/recipes/food/views/head-on-prawns-with-chile-garlic-and-parsley-56389675,shrimp,other
+Crudités With Bacon XO Sauce,0.0,https://www.epicurious.com/recipes/food/views/crudites-with-bacon-xo-sauce,bacon|chile pepper|garlic|mushroom,other
+Sausage Meatball Sandwiches,4.375,https://www.epicurious.com/recipes/food/views/sausage-meatball-sandwiches,garlic|tomato,lunch
+Mashed Potato Skordalia,0.0,https://www.epicurious.com/recipes/food/views/mashed-potato-skordalia,potato,other
+Apple Slaw,0.0,https://www.epicurious.com/recipes/food/views/apple-slaw,apple,other
+Leafy Greens With Spicy Garlic Oil,0.0,https://www.epicurious.com/recipes/food/views/leafy-greens-with-spicy-garlic-oil,chile pepper|garlic,dinner
+Blood Orange Jell-O Shots,0.0,https://www.epicurious.com/recipes/food/views/blood-orange-jell-o-shots,lemon|vodka,other
+Grilled Soy-Tamarind Denver Steaks,5.0,https://www.epicurious.com/recipes/food/views/grilled-soy-tamarind-denver-steaks-51238320,ginger,other
+Habanero Jam,0.0,https://www.epicurious.com/recipes/food/views/habanero-jam,chile pepper|jam,other
+Lemongrass-Ginger-Carrot Soup,3.75,https://www.epicurious.com/recipes/food/views/lemongrass-ginger-carrot-soup,carrot|chicken,other
+Dill Pickles,0.0,https://www.epicurious.com/recipes/food/views/mission-chinese-dill-pickles,cucumber|onion,other
+Hanger Steak With Tangy Tomato Relish,5.0,https://www.epicurious.com/recipes/food/views/hanger-steak-with-tangy-tomato-relish,tomato,dinner
+Fudgy Gluten-Free Cream Cheese Brownies,5.0,https://www.epicurious.com/recipes/food/views/fudgy-gluten-free-cream-cheese-brownies,chocolate,other
+Mocha Berry-Almond Smoothie,0.0,https://www.epicurious.com/recipes/food/views/mocha-berry-almond-smoothie-51258020,banana,breakfast
+Dulce de Leche Brownies,0.0,https://www.epicurious.com/recipes/food/views/dulce-de-leche-brownies,chocolate,other
+Roast Koji Chicken,0.0,https://www.epicurious.com/recipes/food/views/roast-koji-chicken,chicken,dinner
+Lemon Herb Chicken Burgers with Thousand Island Dressing,1.875,https://www.epicurious.com/recipes/food/views/lemon-herb-chicken-burgers-with-thousand-island-dressing-56389605,chicken,other
+Rustic Canyon Family Meal Fried Chicken,0.0,https://www.epicurious.com/recipes/food/views/rustic-canyon-family-meal-fried-chicken,chicken|garlic|ginger,dinner
+Homemade Ginger Beer,4.375,https://www.epicurious.com/recipes/food/views/homemade-ginger-beer,ginger,other
+"Yogurt with Fresh Figs, Honey, and Pine Nuts",0.0,https://www.epicurious.com/recipes/food/views/yogurt-with-fresh-figs-honey-and-pine-nuts-51239840,honey|yogurt,other
+Banana Oatmeal Chocolate Chip Cookies,1.25,https://www.epicurious.com/recipes/food/views/banana-oatmeal-chocolate-chip-cookies-51262820,banana|chocolate,other
+Braised Chicken With Chickpeas and Swiss Chard,5.0,https://www.epicurious.com/recipes/food/views/braised-chicken-with-chickpeas-and-swiss-chard,chicken|chile pepper|cinnamon|ginger|tomato,dinner
+Aviation,4.375,https://www.epicurious.com/recipes/food/views/aviation-cocktail,gin,other
+Simple Garlic Confit with Herbs,5.0,https://www.epicurious.com/recipes/food/views/simple-garlic-confit-with-herbs-56389753,garlic,other
+Broccoli Rabe Pasta with Golden Garlic,5.0,https://www.epicurious.com/recipes/food/views/broccoli-rabe-pasta-with-golden-garlic-51237060,garlic|pasta,other
+Pan-Fried Fishcakes,0.0,https://www.epicurious.com/recipes/food/views/pan-fried-fishcakes,fish|lime,dinner
+Coconut Cream Pie,5.0,https://www.epicurious.com/recipes/food/views/coconut-cream-pie,coconut|milk,other
+"Baked Peas with Tarragon, Yogurt, and Pistachios",3.75,https://www.epicurious.com/recipes/food/views/baked-peas-with-tarragon-yogurt-and-pistachios,yogurt,other
+Giant Chocolate Caramel Cookie Bars,0.0,https://www.epicurious.com/recipes/food/views/giant-chocolate-caramel-cookie-bars,chocolate,other
+"Summer Chef's Salad with Grilled Pork, Chicken, and Chimichurri Ranch Dressing",5.0,https://www.epicurious.com/recipes/food/views/summer-chefs-salad-with-grilled-pork-chicken-and-chimichurri-ranch-dressing-56389620,avocado|chicken|cucumber|lettuce|tomato,other
+Spicy Peanut Sauce,5.0,https://www.epicurious.com/recipes/food/views/spicy-peanut-sauce-10602,garlic,other
+Alt-Grain Porridge With Kimchi and Jammy Eggs,0.0,https://www.epicurious.com/recipes/food/views/alt-grain-porridge-with-kimchi-and-jammy-eggs,egg,dinner
+Banana Cream Pie,3.75,https://www.epicurious.com/recipes/food/views/banana-cream-pie,banana|milk,other
+Zucchini Pizza Crust With Lemony Pea Pesto,3.75,https://www.epicurious.com/recipes/food/views/zucchini-pizza-crust-with-lemony-pea-pesto,zucchini,dinner
+Blue Cheese Dressing,3.125,https://www.epicurious.com/recipes/food/views/ba-syn-blue-cheese-dressing,cheese,other
+Cured Salmon with Fennel and Carrot Salad,0.0,https://www.epicurious.com/recipes/food/views/cured-salmon-with-fennel-and-carrot-salad-51236420,carrot|salmon,lunch
+Coconut-Date Power Breakfast Bars,3.125,https://www.epicurious.com/recipes/food/views/coconut-date-power-breakfast-bars,almond|coconut,breakfast
+Carnation Lemon Bars,0.0,https://www.epicurious.com/recipes/food/views/carnation-lemon-bars,lemon|milk,other
+Sweet and Spicy Bacon Kebabs With Scallion-Ginger Relish,0.0,https://www.epicurious.com/recipes/food/views/sweet-and-spicy-grilled-bacon-kebabs-with-scallion-ginger-relish,bacon|chile pepper|ginger,other
+Vietnamese Chicken Soup With Rice,4.375,https://www.epicurious.com/recipes/food/views/vietnamese-chicken-soup-with-rice,chicken|rice,dinner
+Chile-Cumin Lamb Meatballs with Yogurt and Cucumber,4.375,https://www.epicurious.com/recipes/food/views/chile-cumin-lamb-meatballs-with-yogurt-and-cucumber-56389403,garlic|onion,lunch
+Salt-Baked Salmon with Citrus and Herbs,3.75,https://www.epicurious.com/recipes/food/views/salt-baked-salmon-with-citrus-and-herbs-51259460,salmon,dinner
+Three Onion Dip,2.5,https://www.epicurious.com/recipes/food/views/three-onion-dip-51245410,onion|yogurt,other
+Cranberry Relish,4.375,https://www.epicurious.com/recipes/food/views/cranberry-relish-with-pineapple-and-orange,ginger,dinner
+Spiced Carrot Cauliflower Soup,4.375,https://www.epicurious.com/recipes/food/views/spiced-carrot-cauliflower-soup-51262700,carrot|onion,lunch
+Carrot Salad with Yogurt and Coriander,0.0,https://www.epicurious.com/recipes/food/views/carrot-salad-with-yogurt-and-coriander-51238480,carrot,lunch
+Crispy Peanut Butter Snack Cake,3.125,https://www.epicurious.com/recipes/food/views/crispy-peanut-butter-snack-cake,chocolate|potato,other
+Chocolate Mousse Pie,5.0,https://www.epicurious.com/recipes/food/views/chocolate-mousse-pie-2687,chocolate|milk,other
+"Cherry, Pistachio & Coconut Cake",5.0,https://www.epicurious.com/recipes/food/views/cherry-pistachio-coconut-cake-56389614,almond|coconut,other
+Jalapeño-Pickled Peppers,0.0,https://www.epicurious.com/recipes/food/views/jalapeno-pickled-peppers,chile pepper,other
+Avocado-Lime Ice Pops,0.0,https://www.epicurious.com/recipes/food/views/avocado-lime-ice-pops,avocado,other
+Roast Chicken With Harissa And Schmaltz,5.0,https://www.epicurious.com/recipes/food/views/roast-chicken-with-harissa-and-schmaltz,chicken|chile pepper,dinner
+Sunshine Cake,3.75,https://www.epicurious.com/recipes/food/views/sunshine-cake,almond,other
+Asparagus and Goat Cheese Frittata,0.0,https://www.epicurious.com/recipes/food/views/asparagus-and-goat-cheese-frittata-56389575,egg,breakfast
+Herbed Chickpeas,5.0,https://www.epicurious.com/recipes/food/views/ba-syn-herbed-chickpeas,garlic,other
+"Smoked Salmon Quiche With Kale and Basil, and Sesame Seed Crust",0.0,https://www.epicurious.com/recipes/food/views/smoked-salmon-quiche-with-kale-and-basil-and-sesame-seed-crust,basil|salmon|yogurt,breakfast
+Roast Chicken With Lemon and Butter,0.0,https://www.epicurious.com/recipes/food/views/anthony-bourdain-roast-chicken-with-lemon-and-butter,butter|chicken|lemon,dinner
+Chicken Caesar Salad With Crispy Kale,0.0,https://www.epicurious.com/recipes/food/views/chicken-caesar-salad-with-crispy-kale,chicken|garlic|spinach,dinner
+Cucumber and Tomato Tzatziki,4.375,https://www.epicurious.com/recipes/food/views/cucumber-and-tomato-tzatziki-5403,cucumber|tomato|yogurt,other
+Yeasted Apple Coffee Cake,0.0,https://www.epicurious.com/recipes/food/views/yeasted-apple-coffee-cake,apple|cinnamon,breakfast
+"Champagne Punch With Ginger, Lemon, and Sage",3.75,https://www.epicurious.com/recipes/food/views/champagne-punch-with-ginger-lemon-and-sage,gin|ginger|wine,other
+Ramos Gin Fizz,5.0,https://www.epicurious.com/recipes/food/views/ramos-gin-fizz,egg|gin|lime|milk,other
+"Beets With Pecorino, Pecans, and Shishito Peppers",0.0,https://www.epicurious.com/recipes/food/views/beets-with-pecorino-pecans-and-shishito-peppers,cheese|chile pepper,other
+Pickled Hot Chiles,3.75,https://www.epicurious.com/recipes/food/views/ba-syn-pickled-hot-chiles,garlic,other
+Béarnaise Sauce,5.0,https://www.epicurious.com/recipes/food/views/bearnaise-sauce-395049,butter|egg,other
+3-Ingredient Mussels With White Wine and Pesto,0.0,https://www.epicurious.com/recipes/food/views/3-ingredient-mussels-with-white-wine-and-pesto,wine,dinner
+Radicchio Salad with Pickled Grapes and Goat Cheese,5.0,https://www.epicurious.com/recipes/food/views/radicchio-salad-with-pickled-grapes-and-goat-cheese-56390058,almond,other
+Clover Club,0.0,https://www.epicurious.com/recipes/food/views/clover-club,egg|gin|lime,other
+"Poached Chicken, Crunchy Vegetables, and Herb Dressing",0.0,https://www.epicurious.com/recipes/food/views/poached-chicken-crunchy-vegetables-and-herb-dressing,chicken,dinner
+Spiced Chocolate Torte Wrapped in Chocolate Ribbons,0.0,https://www.epicurious.com/recipes/food/views/spiced-chocolate-torte-wrapped-in-chocolate-ribbons,chocolate|cinnamon,other
+3-Ingredient Curried Chicken Thighs,0.0,https://www.epicurious.com/recipes/food/views/3-ingredient-curried-chicken-thighs,chicken|yogurt,dinner
+Beet Cured Lox,0.0,https://www.epicurious.com/recipes/food/views/beet-cured-lox-51237050,fish|salmon,breakfast
+Charred Jalapeño Mayonnaise,0.0,https://www.epicurious.com/recipes/food/views/charred-jalapeno-mayonnaise-56389683,egg,other
+Sparkling Lemon Cocktail,0.0,https://www.epicurious.com/recipes/food/views/sparkling-lemon-cocktail,lemon|wine,other
+Salmon with Sriracha Sauce and Lime,5.0,https://www.epicurious.com/recipes/food/views/salmon-with-sriracha-sauce-and-lime-51238260,salmon,lunch
+"Melon, Basil, and Feta Salad With Balsamic–Red Wine Reduction",3.75,https://www.epicurious.com/recipes/food/views/melon-basil-and-feta-salad-with-balsamicred-wine-reduction,basil|tomato,other
+Honey-Roasted Carrots with Tahini Yogurt,5.0,https://www.epicurious.com/recipes/food/views/honey-roasted-carrots-with-tahini-yogurt-51254840,carrot,lunch
+Blueberry Crumble Pie,5.0,https://www.epicurious.com/recipes/food/views/blueberry-crumble-pie-366429,cinnamon,other
+Mushroom-Thyme Pot Pies,0.0,https://www.epicurious.com/recipes/food/views/mushroom-thyme-pot-pies,mushroom|onion,dinner
+Pimm's Royale Punch,0.0,https://www.epicurious.com/recipes/food/views/pimms-royale-punch-56389839,cucumber,other
+Strawberries With Balsamic Toffee,0.0,https://www.epicurious.com/recipes/food/views/strawberries-with-balsamic-toffee,basil|vanilla|yogurt,other
+Yellow Pepper and Corn Salad With Turmeric Dressing,5.0,https://www.epicurious.com/recipes/food/views/yellow-pepper-and-corn-salad-with-turmeric-dressing,corn|garlic|ginger|tomato,other
+Soba With Green Chile Pesto,1.25,https://www.epicurious.com/recipes/food/views/soba-noodles-with-green-chile-pesto,basil|chile pepper,other
+Butter-Roasted Turkey Breasts,4.375,https://www.epicurious.com/recipes/food/views/butter-roasted-turkey-breasts-51198510,butter|turkey,dinner
+Caramel Apple Pastis,3.75,https://www.epicurious.com/recipes/food/views/caramel-apple-pastis-231011,almond|apple|honey,other
+Baked-Potato Buttermilk Biscuits,2.5,https://www.epicurious.com/recipes/food/views/baked-potato-buttermilk-biscuits,cheese|potato,other
+Muhammara,4.375,https://www.epicurious.com/recipes/food/views/muhammara,garlic|pepper,other
+Anything Goes Donabe,5.0,https://www.epicurious.com/recipes/food/views/anything-goes-donabe,chicken|fish|mushroom|shrimp,other
+Puffed Rice and Coconut Crunchies,5.0,https://www.epicurious.com/recipes/food/views/puffed-rice-and-coconut-crunchies,coconut,other
+Brined and Roasted Rosemary-Chile Almonds,2.5,https://www.epicurious.com/recipes/food/views/brined-and-roasted-rosemary-chile-almonds-51252840,almond,other
+Sardine Toasts With Tomato Mayonnaise and Fennel,0.0,https://www.epicurious.com/recipes/food/views/sardine-toasts-with-tomato-mayonnaise-and-fennel,bread|fish|tomato,other
+Emerald Isle,3.75,https://www.epicurious.com/recipes/food/views/emerald-isle,gin,other
+Wild Blueberry Pie with Almond Crumble Topping,4.375,https://www.epicurious.com/recipes/food/views/wild-blueberry-pie-with-almond-crumble-topping-238822,almond,other
+Almond and Jam Tart,0.0,https://www.epicurious.com/recipes/food/views/gluten-free-almond-and-jam-tart,almond|cinnamon|rice|strawberry|vanilla,other
+Green Pico de Gallo,0.0,https://www.epicurious.com/recipes/food/views/green-pico-de-gallo-salsa,onion,other
+Barley-Stuffed Peppers,4.375,https://www.epicurious.com/recipes/food/views/barley-stuffed-peppers-56390145,mushroom|pepper,dinner
+Dirty Fried Rice,5.0,https://www.epicurious.com/recipes/food/views/dirty-fried-rice-51248620,shrimp,other
+Chicken Salad with Grapes and Walnuts,4.375,https://www.epicurious.com/recipes/food/views/chicken-salad,chicken,lunch
+Ayran,5.0,https://www.epicurious.com/recipes/food/views/ayran-201053,yogurt,other
+Skillet Corn Cake With Stewed Cherries,0.0,https://www.epicurious.com/recipes/food/views/skillet-corn-cake-with-stewed-cherries,lemon,other
+Amaro-Spiked Mocha With Caramelized Brioche,0.0,https://www.epicurious.com/recipes/food/views/amaro-spiked-mocha-with-caramelized-brioche,chocolate|milk,other
+Fully Salted Roast Chicken,5.0,https://www.epicurious.com/recipes/food/views/fully-salted-roast-chicken,chicken,dinner
+Maple Sweet Potato Bread,0.0,https://www.epicurious.com/recipes/food/views/vegan-maple-sweet-potato-bread,almond|bread,breakfast
+"Skillet Roast Chicken with Fennel, Parsnips, and Scallions",4.375,https://www.epicurious.com/recipes/food/views/skillet-roast-chicken-with-fennel-parsnips-and-scallions-51259610,chicken,dinner
+"Baked Snapper with Harissa, New Potatoes, and Spring Onions",5.0,https://www.epicurious.com/recipes/food/views/baked-snapper-with-harissa-new-potatoes-and-spring-onions-56389529,onion|potato,dinner
+Protein Bars,3.125,https://www.epicurious.com/recipes/food/views/protein-bars-51262650,almond,breakfast
+Mai Tai,5.0,https://www.epicurious.com/recipes/food/views/ba-syn-mai-tai,almond,other
+Pasta alla Norma,4.375,https://www.epicurious.com/recipes/food/views/ba-syn-pasta-alla-norma-recipe,cheese|eggplant|pasta|tomato,lunch
+Tomato Olive Caper Compote,0.0,https://www.epicurious.com/recipes/food/views/tomato-olive-caper-compote-56389886,onion|tomato,other
+Fennel-Rubbed Chick-etta,5.0,https://www.epicurious.com/recipes/food/views/fennel-rubbed-chick-etta,bacon|chicken|garlic|lemon,dinner
+Spaghetti With Ramps,3.75,https://www.epicurious.com/recipes/food/views/ba-syn-spaghetti-with-ramps,lemon|pasta,dinner
+"Chocolate, Pistachio, and Tahini Truffles",0.0,https://www.epicurious.com/recipes/food/views/dark-chocolate-tahini-truffles,chocolate|cinnamon,other
+Whole Corn on the Grill,1.25,https://www.epicurious.com/recipes/food/views/ba-syn-whole-corn-on-the-grill,butter|chile pepper|corn,other
+Carla's Tomato Soup,0.0,https://www.epicurious.com/recipes/food/views/carlas-tomato-soup,tomato,dinner
+Zucchini Noodles with Anchovy Butter,4.375,https://www.epicurious.com/recipes/food/views/zucchini-noodles-with-anchovy-butter-56389802,butter|zucchini,lunch
+Roasted Veg With Nutritional Yeast,5.0,https://www.epicurious.com/recipes/food/views/ba-syn-roasted-veg-with-nutritional-yeast,coconut,other
+Ramen with Smoked Turkey Broth,3.125,https://www.epicurious.com/recipes/food/views/ramen-with-smoked-turkey-broth-56389976,pasta|turkey,other
+"Honeydew, Cucumber, and Mint Soda",5.0,https://www.epicurious.com/recipes/food/views/honeydew-cucumber-and-mint-soda,cucumber,other
+Cassoulet in the Style of Toulouse (Cassoulet de Toulouse),0.0,https://www.epicurious.com/recipes/food/views/cassoulet-in-the-style-of-toulouse-cassoulet-de-toulouse,garlic,other
+Coconut Milk Custard With Strawberry-Rhubarb Compote,0.0,https://www.epicurious.com/recipes/food/views/coconut-milk-custard-with-strawberry-rhubarb-compote-56389341,coconut|strawberry,other
+Jersey Cakes,0.0,https://www.epicurious.com/recipes/food/views/jersey-cakes,bacon,breakfast
+Classic Lemon Cheesecake,4.375,https://www.epicurious.com/recipes/food/views/classic-lemon-cheesecake-56390075,lemon,other
+Lefse,0.0,https://www.epicurious.com/recipes/food/views/lefse-51259350,bread|potato,other
+Strawberry Lemonade,0.0,https://www.epicurious.com/recipes/food/views/strawberry-lemonade-51262830,strawberry,other
+Grilled Halibut Niçoise With Market Vegetables,5.0,https://www.epicurious.com/recipes/food/views/ba-syn-grilled-halibut-nicoise-with-market-vegetables,egg|fish|potato|tomato,dinner
+Blueberry and Cinnamon Breakfast Oaty Muffins,1.25,https://www.epicurious.com/recipes/food/views/gluten-free-blueberry-and-cinnamon-breakfast-oat-muffins,cinnamon,breakfast
+Radish Yogurt With Pine Nuts,3.75,https://www.epicurious.com/recipes/food/views/radish-yogurt-with-pine-nuts,cucumber|yogurt,other
+Croque Madame With Cranberry-Mustard Relish,0.0,https://www.epicurious.com/recipes/food/views/ba-syn-croque-madame-with-cranberry-mustard-relish,egg,breakfast
+3-Ingredient Cinnamon-Sugar Twists,0.0,https://www.epicurious.com/recipes/food/views/3-ingredient-cinnamon-sugar-twists,bread|cinnamon,other
+Plum Freezer Jam With Cardamom and Ginger,5.0,https://www.epicurious.com/recipes/food/views/plum-freezer-jam-with-cardamom-and-ginger-56390136,ginger,other
+Picadillo,3.125,https://www.epicurious.com/recipes/food/views/ba-syn-picadillo,onion|pepper|tomato,other
+Shrimp Olivier,3.75,https://www.epicurious.com/recipes/food/views/shrimp-olivier-51259620,onion|potato|shrimp,dinner
+Double-Dark Chicken Noodle Soup,0.0,https://www.epicurious.com/recipes/food/views/double-dark-chicken-noodle-soup-51264240,carrot|chicken|onion,lunch
+Crispy Cornmeal-Bacon Waffles,3.75,https://www.epicurious.com/recipes/food/views/crispy-cornmeal-bacon-waffles-109154,bacon,breakfast
+Ham Steaks With Curry Sauce (Jambon Le Tout Paris),3.75,https://www.epicurious.com/recipes/food/views/ham-steaks-with-curry-sauce-jambon-le-tout-paris,butter|milk,dinner
+Chicken Piccata,4.375,https://www.epicurious.com/recipes/food/views/chicken-piccata,chicken|lemon,other
+Herb-Crusted Rack of Lamb,4.375,https://www.epicurious.com/recipes/food/views/rack-of-lamb-with-garlic-and-herbs-1222178,cheese,other
+Italian Kale Caesar Salad,5.0,https://www.epicurious.com/recipes/food/views/italian-kale-caesar-salad,bread|cheese|egg,other
+Tarocco Spritz,0.0,https://www.epicurious.com/recipes/food/views/tarocco-spritz,gin|vanilla,other
+Roasted Red Peppers and Cherry Tomatoes With Ricotta,4.375,https://www.epicurious.com/recipes/food/views/roasted-red-peppers-and-cherry-tomatoes-with-ricotta,tomato,lunch
+Egg and Avocado Breakfast Sandwich,3.75,https://www.epicurious.com/recipes/food/views/egg-and-avocado-breakfast-sandwich-51252350,avocado|egg,breakfast
+Mojito,5.0,https://www.epicurious.com/recipes/food/views/ba-syn-mojito,lime,other
+Microwave Chicken Piccata,1.25,https://www.epicurious.com/recipes/food/views/microwave-chicken-breast-piccata,chicken|lemon,dinner
+Creamy Coleslaw,3.75,https://www.epicurious.com/recipes/food/views/creamy-coleslaw-recipe,carrot,other
+Smoked Swordfish Tostaditas,0.0,https://www.epicurious.com/recipes/food/views/smoked-swordfish-tostaditas-51264480,tomato,other
+Broiled Salmon With Scallions and Sesame,5.0,https://www.epicurious.com/recipes/food/views/broiled-salmon-with-scallions-and-sesame,chile pepper|fish|salmon,dinner
+Chicken and Caraway Schnitzel with Buttermilk Spaetzle,4.375,https://www.epicurious.com/recipes/food/views/chicken-and-caraway-schnitzel-with-buttermilk-spaetzle-56390068,chicken,dinner
+Pumpkin Pie–Spice Whipped Cream,0.0,https://www.epicurious.com/recipes/food/views/pumpkin-piespice-whipped-cream,cinnamon|ginger|milk,other
+Dark Chocolate Avocado Brownies,4.375,https://www.epicurious.com/recipes/food/views/dark-chocolate-avocado-brownies-56389787,chocolate,other
+Shredded Cabbage Salad With Pomegranate and Tomatoes,4.375,https://www.epicurious.com/recipes/food/views/shredded-cabbage-salad-with-pomegranate-and-tomatoes-56390059,onion|tomato,lunch
+Pan-Fried Hawaiian Pizza,0.0,https://www.epicurious.com/recipes/food/views/pan-fried-hawaiian-pizza-56390039,tomato,other
+"Cornbread, Sausage, and Fennel Dressing",0.0,https://www.epicurious.com/recipes/food/views/cornbread-sausage-and-fennel-dressing-51256710,bread,other
+Green Posole with Cod and Cilantro,4.375,https://www.epicurious.com/recipes/food/views/green-posole-with-cod-and-cilantro-56390057,chile pepper,other
+Persian Spice Mix,0.0,https://www.epicurious.com/recipes/food/views/persian-spice-mix,cinnamon|pepper,other
+Herby Ricotta-Poblano Tacos,3.125,https://www.epicurious.com/recipes/food/views/herby-ricotta-poblano-tacos,cheese|chile pepper,lunch
+Fresh Corn Quiche,4.375,https://www.epicurious.com/recipes/food/views/fresh-corn-quiche-103754,corn|milk,breakfast
+Herb Salad with Pickled Red Onion and Preserved Lemon,0.0,https://www.epicurious.com/recipes/food/views/herb-salad-with-pickled-red-onion-and-preserved-lemon,onion,lunch
+Quick Cider-Mulled Wine,4.375,https://www.epicurious.com/recipes/food/views/quick-cider-mulled-wine,cinnamon|wine,other
+Blackberry and Blueberry–Ginger Yogurt Pots,0.0,https://www.epicurious.com/recipes/food/views/blackberry-and-blueberry-ginger-yogurt-pots,ginger|yogurt,breakfast
+Our Favorite French Onion Soup,5.0,https://www.epicurious.com/recipes/food/views/french-onion-soup,onion,lunch
+Grilled Wild Salmon With Garlic Scape Pesto and Summer Squash,0.0,https://www.epicurious.com/recipes/food/views/grilled-wild-salmon-with-garlic-scape-pesto-and-summer-squash,fish|salmon,dinner
+Garlic-and-Rosemary Grilled Chicken with Scallions,5.0,https://www.epicurious.com/recipes/food/views/garlic-and-rosemary-grilled-chicken-with-scallions-51241910,chicken,dinner
+Penne Without the Vodka,0.0,https://www.epicurious.com/recipes/food/views/penne-without-the-vodka,basil|pasta|tomato|vodka|milk,other
+Vegetable Kimchi,0.0,https://www.epicurious.com/recipes/food/views/vegetable-kimchi,carrot|cucumber,other
+Cornmeal Bao With Turkey and Black Pepper Sauce,0.0,https://www.epicurious.com/recipes/food/views/cornmeal-bao-with-turkey-and-black-pepper-sauce,chile pepper|turkey,dinner
+Curried Ground Shrimp and Noodles,5.0,https://www.epicurious.com/recipes/food/views/curried-ground-shrimp-and-noodles-51263620,shrimp,lunch
+Apple and Calvados Tart,4.375,https://www.epicurious.com/recipes/food/views/apple-and-calvados-tart-107610,apple|lemon|milk,other
+Green Vegetable Salad,5.0,https://www.epicurious.com/recipes/food/views/green-vegetable-salad,yogurt,other
+Poached Fish with Spinach in Chili-Tomato Sauce,5.0,https://www.epicurious.com/recipes/food/views/poached-fish-with-spinach-in-chili-tomato-sauce,chile pepper|fish|spinach,dinner
+Pasta e Fagioli With Escarole,5.0,https://www.epicurious.com/recipes/food/views/pasta-e-fagioli-with-escarole,pasta|tomato,other
+Lavash,4.375,https://www.epicurious.com/recipes/food/views/lavash,bread|cheese|garlic,other
+Seafood Stew for Two,5.0,https://www.epicurious.com/recipes/food/views/seafood-stew-for-two-56390116,shrimp|tomato,dinner
+Lime-and-Cilantro-Stuffed Black Bass,0.0,https://www.epicurious.com/recipes/food/views/lime-and-cilantro-stuffed-black-bass-56389676,lime,other
+"Coconut, Beet, and Ginger Soup",3.125,https://www.epicurious.com/recipes/food/views/coconut-beet-and-ginger-soup,coconut|ginger,other
+BLT Casserole,4.375,https://www.epicurious.com/recipes/food/views/blt-casserole,bacon|bread|lettuce|tomato,dinner
+Coconut Water and Lime Rickey,0.0,https://www.epicurious.com/recipes/food/views/coconut-water-and-lime-rickey-56389512,coconut|lime,other
+"Berry, Beet, Mint, Lime, and Chia Seed Smoothie",0.0,https://www.epicurious.com/recipes/food/views/berry-beet-mint-lime-and-chia-seed-smoothie,almond|honey,other
+Perfect Coddled Egg,0.0,https://www.epicurious.com/recipes/food/views/perfect-coddled-egg,egg|milk,breakfast
+Fritto Misto,5.0,https://www.epicurious.com/recipes/food/views/-fritto-misto-51252640,fish|shrimp,dinner
+Our Favorite Latkes,5.0,https://www.epicurious.com/recipes/food/views/our-favorite-latkes-51259720,potato,other
+Pasta with 10-Minute Pesto,3.125,https://www.epicurious.com/recipes/food/views/pasta-with-10-minute-pesto-56390062,basil|pasta,other
+Nana's Butter Cookies with Milk-Jam Filling,0.0,https://www.epicurious.com/recipes/food/views/nanas-butter-cookies-with-milk-jam-filling-51248640,butter,other
+PBJ Crepes,0.0,https://www.epicurious.com/recipes/food/views/pbj-crepes-56389879,jam,lunch
+"Butterflied Trout with Spicy Lettuce, Celery, and Herbs",5.0,https://www.epicurious.com/recipes/food/views/butterflied-trout-with-spicy-lettuce-celery-and-herbs-56389767,lettuce,other
+Farmers' Market Quinoa Salad,5.0,https://www.epicurious.com/recipes/food/views/ba-syn-farmers-market-quinoa-salad,broccoli,lunch
+Skillet Cornbread With Chives,0.0,https://www.epicurious.com/recipes/food/views/skillet-cornbread-with-chives,bread,dinner
+Bite-Size Stollen (Stollenkonfekt),0.0,https://www.epicurious.com/recipes/food/views/bite-size-stollen-stollenkonfekt,almond|bread,other
+D.I.Y. Apple Mille-Feuille,0.0,https://www.epicurious.com/recipes/food/views/d-i-y-apple-mille-feuille-56390112,apple,other
+Braised Birria,5.0,https://www.epicurious.com/recipes/food/views/mexican-braised-lamb-birrieria,chile pepper,dinner
+Chocolate Pecan Pie,3.75,https://www.epicurious.com/recipes/food/views/chocolate-pecan-pie-alice-medrich,chocolate,other
+Smoked Salmon 7-Layer Dip,5.0,https://www.epicurious.com/recipes/food/views/smoked-salmon-7-layer-dip,fish|salmon,other
+Gluten-Free Lacy Oat Sandwich Cookies,3.75,https://www.epicurious.com/recipes/food/views/gluten-free-lacy-oat-sandwich-cookies-51259010,chocolate,other
+Grilled Rib Eye with Paprika Vinaigrette,3.75,https://www.epicurious.com/recipes/food/views/grilled-rib-eye-with-paprika-vinaigrette-51239880,beef,other
+Goddess Guacamole,4.375,https://www.epicurious.com/recipes/food/views/goddess-guacamole-56389913,avocado|tomato,other
+Apple Gingerbread Cake With Cream,4.375,https://www.epicurious.com/recipes/food/views/ba-syn-apple-gingerbread-cake-with-cream,apple|cinnamon|ginger,other
+Pickled Vegetable Lettuce Cups,5.0,https://www.epicurious.com/recipes/food/views/pickled-vegetable-lettuce-cups,lettuce,other
+"Rigatoni With Brussels Sprouts, Parmesan, Lemon, and Leek",3.125,https://www.epicurious.com/recipes/food/views/rigatoni-with-brussels-sprouts-parmesan-lemon-and-leek,lemon|pasta,lunch
+Vegan Pasta Alfredo With Two Stroganoff Variations,0.0,https://www.epicurious.com/recipes/food/views/vegan-pasta-alfredo-with-stroganoff,mushroom|pasta,dinner
+"Asparagus, Ham, and Poached Egg Salad",0.0,https://www.epicurious.com/recipes/food/views/asparagus-ham-and-poached-egg-salad,egg|lettuce,lunch
+Crispy Potato-Leek Kugel,3.125,https://www.epicurious.com/recipes/food/views/crispy-potato-leek-kugel-56389339,egg|potato,other
+Chicken Fricassée with Lemon Mustard Sauce,3.75,https://www.epicurious.com/recipes/food/views/chicken-fricassee-with-lemon-mustard-sauce-109106,chicken|lemon|milk,dinner
+Spiced Cranberry-Pear Sundaes,5.0,https://www.epicurious.com/recipes/food/views/spiced-cranberry-pear-sundaes-51258460,cinnamon,other
+Stir-Fried Chicken With Black Beans,0.0,https://www.epicurious.com/recipes/food/views/stir-fried-chicken-with-black-beans,chicken|garlic|ginger,dinner
+Clam and Cod Chowder,5.0,https://www.epicurious.com/recipes/food/views/clam-and-cod-chowder-51264450,potato,lunch
+Soy-Basted Chicken Kebabs With Sesame-Citrus Sprinkle,4.375,https://www.epicurious.com/recipes/food/views/soy-sauce-chicken-kebabs-with-sesame-lemon-sprinkle,chicken,dinner
+Frozen Margarita,1.25,https://www.epicurious.com/recipes/food/views/frozen-margarita,lime,other
+Butternut Squash and Creamed-Spinach Gratin,4.375,https://www.epicurious.com/recipes/food/views/butternut-squash-and-creamed-spinach-gratin-236374,cheese|garlic|onion|spinach|milk,other
+Citrus and Endive with Walnut Gremolata,3.125,https://www.epicurious.com/recipes/food/views/citrus-and-endive-with-walnut-gremolata-51255170,lemon,other
+Spiced Hazelnut-Pear Cake With Chocolate Sauce,3.125,https://www.epicurious.com/recipes/food/views/spiced-hazelnut-pear-cake-with-chocolate-sauce,chocolate|cinnamon|wine,other
+Meat Loaf With Mushroom Gravy,2.5,https://www.epicurious.com/recipes/food/views/meat-loaf-with-mushroom-gravy,beef|mushroom,dinner
+Lamb Chops with Everything-Bagel Yogurt and Chickpeas,5.0,https://www.epicurious.com/recipes/food/views/lamb-chops-with-everything-bagel-yogurt-and-chickpeas-51248810,carrot|yogurt,other
+Shakshuka,3.75,https://www.epicurious.com/recipes/food/views/shakshuka,egg|tomato,breakfast
+Earl Grey Tea Ice Cream,4.375,https://www.epicurious.com/recipes/food/views/earl-grey-tea-ice-cream-56389790,egg|milk,other
+Absinthe's Golden Yogurt Cake,5.0,https://www.epicurious.com/recipes/food/views/absinthes-golden-yogurt-cake-56389457,lemon|yogurt|milk,other
+Squid and Fennel Pasta with Lemon and Herbs,5.0,https://www.epicurious.com/recipes/food/views/squid-and-fennel-pasta-with-lemon-and-herbs-56389530,pasta,dinner
+Seared Scallops With Pan Sauce,1.25,https://www.epicurious.com/recipes/food/views/seared-scallops-with-pan-sauce,butter,dinner
+Cheesy Sausage and Sage Stuffing,5.0,https://www.epicurious.com/recipes/food/views/cheesy-sausage-and-sage-stuffing,cheese|milk,other
+Handmade Orecchiette With Mortadella and Pea Sauce,5.0,https://www.epicurious.com/recipes/food/views/handmade-orecchiette-with-mortadella-and-pea-sauce,pasta,dinner
+Sesame Chicken Drumettes,4.375,https://www.epicurious.com/recipes/food/views/sesame-chicken-drumettes-33,chicken,other
+Banana Cupcakes with Peanut Butter Frosting,4.375,https://www.epicurious.com/recipes/food/views/banana-cupcakes-with-peanut-butter-frosting-358240,banana|egg,breakfast
+Food Processor Pizza Dough,3.75,https://www.epicurious.com/recipes/food/views/food-processor-pizza-dough,bread,other
+Broccoli Slaw with Miso-Ginger Dressing,3.75,https://www.epicurious.com/recipes/food/views/broccoli-slaw-with-miso-ginger-dressing-56389809,basil|broccoli|carrot|coconut|ginger,other
+Tartar Sauce,5.0,https://www.epicurious.com/recipes/food/views/tartar-sauce,lemon|onion,other
+3-Ingredient Creamy Pumpkin Pasta,0.0,https://www.epicurious.com/recipes/food/views/3-ingredient-creamy-pumpkin-pasta,pasta|milk,dinner
+Herbed Rice With Tomatoes and Feta,3.75,https://www.epicurious.com/recipes/food/views/herbed-rice-with-tomatoes-and-feta-56389737,rice|tomato,other
+Fancy Grilled Cheese With A Fried Egg,0.0,https://www.epicurious.com/recipes/food/views/fancy-grilled-cheese-with-a-fried-egg-56389998,cheese|egg,breakfast
+Kimchi Udon With Scallions,5.0,https://www.epicurious.com/recipes/food/views/kimchi-udon-with-scallions,egg,dinner
+Spiced Coconut Chicken and Rice,5.0,https://www.epicurious.com/recipes/food/views/spiced-coconut-chicken-and-rice,chicken|coconut|rice,other
+Chocolate-Nut Rugelach,2.5,https://www.epicurious.com/recipes/food/views/chocolate-nut-rugelach,chocolate,other
+"Kale, Apple, Walnut and Sumac Onion Tabbouleh",5.0,https://www.epicurious.com/recipes/food/views/kale-apple-walnut-and-sumac-onion-tabbouleh-56390142,apple,other
+Tuna Noodle Casserole,4.375,https://www.epicurious.com/recipes/food/views/tuna-noodle-casserole,mushroom|onion|pasta|milk,other
+Pasta with Anchovy Butter and Broccoli Rabe,5.0,https://www.epicurious.com/recipes/food/views/pasta-with-anchovy-butter-and-broccoli-rabe-51260230,pasta,lunch
+Rosemary Garlic Potato Bread,2.5,https://www.epicurious.com/recipes/food/views/rosemary-garlic-potato-bread,bread|potato,other
+Cucumber-Lime Paletas,0.0,https://www.epicurious.com/recipes/food/views/cucumber-lime-paletas-51236650,cucumber|ginger,other
+Hot Sauce Brown Butter,0.0,https://www.epicurious.com/recipes/food/views/hot-sauce-brown-butter,butter|chile pepper|lemon,other
+Wine-Braised Brisket With Butternut Squash,2.5,https://www.epicurious.com/recipes/food/views/white-wine-braised-brisket-butternut-squash-gefilte-manifesto-recipe,beef|wine,dinner
+Grits Aligot,0.0,https://www.epicurious.com/recipes/food/views/grits-aligot,cheese|milk,breakfast
+Blistered Green Beans With Garlic and Miso,4.375,https://www.epicurious.com/recipes/food/views/blistered-green-beans-with-garlic-and-miso,garlic,dinner
+Moroccan Chicken Brochettes,5.0,https://www.epicurious.com/recipes/food/views/moroccan-chicken-brochettes-51239640,chicken|garlic,other
+Lemon-Ginger Electrolyte Drink,4.375,https://www.epicurious.com/recipes/food/views/lemon-ginger-electrolyte-drink,ginger,other
+"Marinated Mushroom, Tomato, and Scallion Skewers",0.0,https://www.epicurious.com/recipes/food/views/marinated-mushroom-tomato-and-scallion-skewers-56389758,mushroom|tomato,other
+"Rice Cakes With Salted Shanghainese Greens, Bamboo Shoots, and Green Soybeans",0.0,https://www.epicurious.com/recipes/food/views/chinese-rice-cakes-with-greens-bamboo-shoots-and-soybeans,rice,other
+Hasselback Butternut Squash With Bay Leaves,3.75,https://www.epicurious.com/recipes/food/views/hasselback-butternut-squash-with-bay-leaves,chile pepper,dinner
+Blueberry-Buttermilk Chess Pie,0.0,https://www.epicurious.com/recipes/food/views/blueberry-buttermilk-chess-pie,egg,other
+Gramma Pandolfi's Pasta Sauce with Meatballs,0.0,https://www.epicurious.com/recipes/food/views/gramma-pandolfis-pasta-sauce-with-meatballs-56389749,pasta|tomato,dinner
+Stuffed Onions with Spiced Lamb and Pomegranate,5.0,https://www.epicurious.com/recipes/food/views/stuffed-onions-with-spiced-lamb-and-pomegranate-51251810,onion,other
+Spinach and Sorrel Spanakopita,0.0,https://www.epicurious.com/recipes/food/views/spinach-and-sorrel-spanakopita-51240810,spinach,other

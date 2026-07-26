@@ -1,6 +1,12 @@
 # Prerequisites
 *.d
 
+# Python and local QA artifacts
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.codex-doc-review/
+
 # Object files
 *.o
 *.ko
